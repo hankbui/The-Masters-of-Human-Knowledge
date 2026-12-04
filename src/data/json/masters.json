@@ -85,42 +85,6 @@
           "practical-wisdom"
         ],
         "verificationStatus": "verified"
-      },
-      {
-        "id": "hylomorphism",
-        "name": "Hylomorphism (Form & Matter)",
-        "description": "Substances are composites of form (structure/essence) and matter (potentiality) — explains change, identity, and the natural world.",
-        "conceptIds": [
-          "form",
-          "matter",
-          "potentiality",
-          "actuality",
-          "substance"
-        ],
-        "verificationStatus": "verified"
-      },
-      {
-        "id": "political-animals",
-        "name": "Man is a Political Animal",
-        "description": "Humans naturally live in polis (city-state); the state exists by nature for the good life. Citizenship requires virtue and participation.",
-        "conceptIds": [
-          "polis",
-          "citizenship",
-          "constitution",
-          "justice"
-        ],
-        "verificationStatus": "verified"
-      },
-      {
-        "id": "golden-mean",
-        "name": "The Golden Mean",
-        "description": "Virtue lies between excess and deficiency — courage between cowardice and rashness, generosity between stinginess and wastefulness.",
-        "conceptIds": [
-          "moderation",
-          "virtue",
-          "practical-wisdom"
-        ],
-        "verificationStatus": "verified"
       }
     ],
     "books": [
@@ -151,44 +115,6 @@
               "Jonathan Barnes"
             ],
             "year": 1982,
-            "verifiedAt": "2024-12-04T00:00:00Z"
-          }
-        ],
-        "confidence": 0.95,
-        "verifiedAt": "2024-12-04T00:00:00Z"
-      },
-      {
-        "targetId": "alexander-the-great",
-        "targetType": "master",
-        "relationshipType": "teacher-of",
-        "description": "Tutored Alexander (343-340 BCE); influenced his vision of Hellenistic synthesis.",
-        "sources": [
-          {
-            "id": "src-ar-2",
-            "title": "Alexander the Great",
-            "authors": [
-              "Robin Lane Fox"
-            ],
-            "year": 1973,
-            "verifiedAt": "2024-12-04T00:00:00Z"
-          }
-        ],
-        "confidence": 0.9,
-        "verifiedAt": "2024-12-04T00:00:00Z"
-      },
-      {
-        "targetId": "thomas-aquinas",
-        "targetType": "master",
-        "relationshipType": "influenced",
-        "description": "Aquinas synthesized Aristotelian philosophy with Christian theology (Scholasticism); called Aristotle 'The Philosopher.'",
-        "sources": [
-          {
-            "id": "src-ar-3",
-            "title": "Aquinas",
-            "authors": [
-              "F.C. Copleston"
-            ],
-            "year": 1955,
             "verifiedAt": "2024-12-04T00:00:00Z"
           }
         ],
@@ -247,13 +173,6 @@
         "url": "https://plato.stanford.edu/entries/aristotle/",
         "caption": "Stanford Encyclopedia of Philosophy: Aristotle",
         "credit": "SEP"
-      },
-      {
-        "id": "arlr2",
-        "type": "document",
-        "url": "https://www.perseus.tufts.edu/hopper/",
-        "caption": "Perseus Digital Library (Aristotle texts)",
-        "credit": "Tufts University"
       }
     ],
     "portraits": [
@@ -277,18 +196,6 @@
         ],
         "publisher": "Oxford University Press",
         "year": 1982,
-        "verifiedAt": "2024-12-04T00:00:00Z"
-      },
-      {
-        "id": "src-ar-s2",
-        "title": "The Complete Works of Aristotle (2 vols.)",
-        "type": "book",
-        "authors": [
-          "Aristotle"
-        ],
-        "editor": "Jonathan Barnes",
-        "publisher": "Princeton University Press",
-        "year": 1984,
         "verifiedAt": "2024-12-04T00:00:00Z"
       }
     ],
@@ -383,44 +290,6 @@
           "self-archetype"
         ],
         "verificationStatus": "scholarly-interpretation"
-      },
-      {
-        "id": "psychological-types",
-        "name": "Psychological Types",
-        "description": "A theory of personality based on two attitudes (extraversion/introversion) and four functions (thinking, feeling, sensation, intuition) — eight types that became the basis for MBTI and modern personality assessment.",
-        "conceptIds": [
-          "extraversion",
-          "introversion",
-          "psychological-functions"
-        ],
-        "verificationStatus": "verified"
-      },
-      {
-        "id": "synchronicity",
-        "name": "Synchronicity",
-        "description": "An acausal connecting principle — meaningful coincidences that cannot be explained by cause and effect, suggesting an underlying unity between psyche and matter. Developed with physicist Wolfgang Pauli.",
-        "conceptIds": [
-          "synchronicity"
-        ],
-        "verificationStatus": "disputed"
-      },
-      {
-        "id": "shadow",
-        "name": "Shadow",
-        "description": "The repressed, denied, or unknown aspects of personality — both negative traits and undeveloped positive potentials. Integrating the shadow is essential for psychological wholeness.",
-        "conceptIds": [
-          "shadow"
-        ],
-        "verificationStatus": "scholarly-interpretation"
-      },
-      {
-        "id": "persona",
-        "name": "Persona",
-        "description": "The social mask or role one presents to the world — a necessary adaptation that becomes problematic when identified with the whole personality.",
-        "conceptIds": [
-          "persona"
-        ],
-        "verificationStatus": "verified"
       }
     ],
     "books": [
@@ -477,43 +346,6 @@
           }
         ],
         "confidence": 0.9,
-        "verifiedAt": "2024-12-04T00:00:00Z"
-      },
-      {
-        "targetId": "alfred-adler",
-        "targetType": "master",
-        "relationshipType": "contemporary-of",
-        "description": "Both early members of Vienna Psychoanalytic Society; both broke with Freud to found their own schools (Individual Psychology, Analytical Psychology).",
-        "sources": [
-          {
-            "id": "src-3",
-            "title": "The Freud/Jung Letters",
-            "type": "book",
-            "year": 1974,
-            "verifiedAt": "2024-12-04T00:00:00Z"
-          }
-        ],
-        "confidence": 0.8,
-        "verifiedAt": "2024-12-04T00:00:00Z"
-      },
-      {
-        "targetId": "erich-fromm",
-        "targetType": "master",
-        "relationshipType": "influenced",
-        "description": "Fromm integrated Jung's archetypal ideas into his humanistic psychoanalysis and social psychology.",
-        "sources": [
-          {
-            "id": "src-4",
-            "title": "The Greatness and Limitations of Freud's Thought",
-            "type": "book",
-            "authors": [
-              "Erich Fromm"
-            ],
-            "year": 1979,
-            "verifiedAt": "2024-12-04T00:00:00Z"
-          }
-        ],
-        "confidence": 0.7,
         "verifiedAt": "2024-12-04T00:00:00Z"
       }
     ],
@@ -697,7 +529,6 @@
         ],
         "publisher": "Pantheon Books",
         "year": 1962,
-        "url": "https://www.penguinrandomhouse.com/books/204674/memories-dreams-reflections-by-c-g-jung/",
         "verifiedAt": "2024-12-04T00:00:00Z"
       },
       {
@@ -709,28 +540,6 @@
         ],
         "publisher": "Princeton University Press",
         "year": 1953,
-        "verifiedAt": "2024-12-04T00:00:00Z"
-      },
-      {
-        "id": "src-j3",
-        "title": "Jung: A Biography",
-        "type": "book",
-        "authors": [
-          "Deirdre Bair"
-        ],
-        "publisher": "Little, Brown",
-        "year": 2003,
-        "verifiedAt": "2024-12-04T00:00:00Z"
-      },
-      {
-        "id": "src-j4",
-        "title": "The Jung Cult: Origins of a Charismatic Movement",
-        "type": "book",
-        "authors": [
-          "Richard Noll"
-        ],
-        "publisher": "Princeton University Press",
-        "year": 1994,
         "verifiedAt": "2024-12-04T00:00:00Z"
       }
     ],
@@ -831,39 +640,6 @@
           "hindsight-bias"
         ],
         "verificationStatus": "verified"
-      },
-      {
-        "id": "loss-aversion",
-        "name": "Loss Aversion",
-        "description": "The pain of losing is psychologically ~2x the pleasure of gaining the same amount — explains risk aversion, status quo bias, endowment effect.",
-        "conceptIds": [
-          "loss-aversion",
-          "endowment-effect",
-          "status-quo-bias"
-        ],
-        "verificationStatus": "verified"
-      },
-      {
-        "id": "peak-end-rule",
-        "name": "Peak-End Rule",
-        "description": "Retrospective evaluation of experiences depends on peak intensity and final moment, not duration — explains medical procedure memories, vacation satisfaction.",
-        "conceptIds": [
-          "peak-end-rule",
-          "duration-neglect",
-          "experienced-vs-remembered-utility"
-        ],
-        "verificationStatus": "verified"
-      },
-      {
-        "id": "focusing-illusion",
-        "name": "Focusing Illusion",
-        "description": "Nothing in life is as important as you think it is while you are thinking about it — attention magnifies importance, distorts life satisfaction judgments.",
-        "conceptIds": [
-          "focusing-illusion",
-          "attention",
-          "life-satisfaction"
-        ],
-        "verificationStatus": "verified"
       }
     ],
     "books": [
@@ -890,25 +666,6 @@
           }
         ],
         "confidence": 0.95,
-        "verifiedAt": "2024-12-04T00:00:00Z"
-      },
-      {
-        "targetId": "richard-thaler",
-        "targetType": "master",
-        "relationshipType": "influenced",
-        "description": "Thaler applied Kahneman/Tversky insights to economics (mental accounting, nudge); Nobel 2017. Thaler: 'Danny is the father of behavioral economics.'",
-        "sources": [
-          {
-            "id": "src-dk-2",
-            "title": "Misbehaving: The Making of Behavioral Economics",
-            "authors": [
-              "Richard Thaler"
-            ],
-            "year": 2015,
-            "verifiedAt": "2024-12-04T00:00:00Z"
-          }
-        ],
-        "confidence": 0.9,
         "verifiedAt": "2024-12-04T00:00:00Z"
       }
     ],
@@ -1106,18 +863,6 @@
         "name": "Identity-Based Habits",
         "description": "True behavior change is identity change. Every action votes for who you want to become. 'I'm a runner' > 'I want to run a marathon.'",
         "verificationStatus": "verified"
-      },
-      {
-        "id": "two-minute-rule",
-        "name": "Two-Minute Rule",
-        "description": "New habits should take <2 minutes. Standardize before you optimize. Decisive moments shape the day.",
-        "verificationStatus": "verified"
-      },
-      {
-        "id": "habit-stacking",
-        "name": "Habit Stacking",
-        "description": "After [current habit], I will [new habit]. Leverages existing neural pathways (Duhigg's habit loop + implementation intentions).",
-        "verificationStatus": "verified"
       }
     ],
     "books": [
@@ -1216,13 +961,6 @@
         "url": "https://jamesclear.com/",
         "caption": "James Clear website & newsletter",
         "credit": "James Clear"
-      },
-      {
-        "id": "jclr2",
-        "type": "video",
-        "url": "https://www.youtube.com/@JamesClear",
-        "caption": "YouTube channel",
-        "credit": "James Clear"
       }
     ],
     "portraits": [
@@ -1245,13 +983,6 @@
         ],
         "publisher": "Avery",
         "year": 2018,
-        "verifiedAt": "2024-12-04T00:00:00Z"
-      },
-      {
-        "id": "src-jc-s2",
-        "title": "James Clear website",
-        "type": "website",
-        "url": "https://jamesclear.com/",
         "verifiedAt": "2024-12-04T00:00:00Z"
       }
     ],
@@ -1336,18 +1067,6 @@
         "verificationStatus": "scholarly-interpretation"
       },
       {
-        "id": "psychosexual-development",
-        "name": "Psychosexual Development",
-        "description": "Five stages (oral, anal, phallic, latency, genital) where libido fixates on erogenous zones; unresolved conflicts create adult personality traits and pathologies.",
-        "conceptIds": [
-          "oral-stage",
-          "anal-stage",
-          "phallic-stage",
-          "oedipus-complex"
-        ],
-        "verificationStatus": "disputed"
-      },
-      {
         "id": "structural-model",
         "name": "Structural Model (Id, Ego, Superego)",
         "description": "The psyche as three interacting systems: id (instinctual drives), ego (reality-mediated), superego (internalized moral standards) — replacing earlier topographic model.",
@@ -1357,29 +1076,6 @@
           "superego"
         ],
         "verificationStatus": "scholarly-interpretation"
-      },
-      {
-        "id": "defense-mechanisms",
-        "name": "Defense Mechanisms",
-        "description": "Unconscious psychological strategies (repression, projection, displacement, sublimation, rationalization, etc.) that protect ego from anxiety — systematized by Anna Freud.",
-        "conceptIds": [
-          "repression",
-          "projection",
-          "displacement",
-          "sublimation",
-          "rationalization"
-        ],
-        "verificationStatus": "verified"
-      },
-      {
-        "id": "transference",
-        "name": "Transference & Countertransference",
-        "description": "Patient's unconscious redirection of feelings from past figures onto analyst (transference); analyst's emotional response (countertransference) — central to psychoanalytic process.",
-        "conceptIds": [
-          "transference",
-          "countertransference"
-        ],
-        "verificationStatus": "verified"
       }
     ],
     "books": [
@@ -1406,7 +1102,7 @@
         "description": "Freud was Jung's mentor and designated successor (1907-1913); called him 'crown prince' of psychoanalysis.",
         "sources": [
           {
-            "id": "src-f1",
+            "id": "src-fj-1",
             "title": "The Freud/Jung Letters",
             "type": "book",
             "authors": [
@@ -1418,253 +1114,103 @@
         ],
         "confidence": 0.95,
         "verifiedAt": "2024-12-04T00:00:00Z"
-      },
-      {
-        "targetId": "alfred-adler",
-        "targetType": "master",
-        "relationshipType": "rival-of",
-        "description": "Adler broke with Freud in 1911 over the role of sexuality vs. striving for superiority; founded Individual Psychology.",
-        "sources": [
-          {
-            "id": "src-f2",
-            "title": "Freud and Adler: The Origins of Psychoanalysis",
-            "type": "book",
-            "year": 1979,
-            "verifiedAt": "2024-12-04T00:00:00Z"
-          }
-        ],
-        "confidence": 0.9,
-        "verifiedAt": "2024-12-04T00:00:00Z"
-      },
-      {
-        "targetId": "anna-freud",
-        "targetType": "master",
-        "relationshipType": "student-of",
-        "description": "Freud's youngest daughter, became leading child psychoanalyst, systematized defense mechanisms, founded Hampstead Child Therapy Clinic.",
-        "sources": [
-          {
-            "id": "src-f3",
-            "title": "The Writings of Anna Freud",
-            "type": "book",
-            "year": 1973,
-            "verifiedAt": "2024-12-04T00:00:00Z"
-          }
-        ],
-        "confidence": 0.95,
-        "verifiedAt": "2024-12-04T00:00:00Z"
       }
     ],
     "timeline": [
       {
-        "id": "tf1",
+        "id": "sf1",
         "date": "1856-05-06",
         "datePrecision": "day",
         "type": "birth",
         "title": "Born in Freiberg, Moravia"
       },
       {
-        "id": "tf2",
+        "id": "sf2",
         "date": "1881",
         "datePrecision": "year",
         "type": "education",
         "title": "MD from University of Vienna"
       },
       {
-        "id": "tf3",
-        "date": "1885-1886",
-        "datePrecision": "year",
-        "type": "education",
-        "title": "Studies with Charcot at Salpêtrière, Paris"
-      },
-      {
-        "id": "tf4",
-        "date": "1886",
-        "datePrecision": "year",
-        "type": "career",
-        "title": "Opens private practice in Vienna; marries Martha Bernays"
-      },
-      {
-        "id": "tf5",
+        "id": "sf3",
         "date": "1895",
         "datePrecision": "year",
         "type": "publication",
-        "title": "Studies on Hysteria (with Josef Breuer)"
+        "title": "Studies on Hysteria (with Breuer)"
       },
       {
-        "id": "tf6",
-        "date": "1896",
-        "datePrecision": "year",
-        "type": "event",
-        "title": "First uses term 'psychoanalysis'"
-      },
-      {
-        "id": "tf7",
-        "date": "1899",
-        "datePrecision": "year",
-        "type": "publication",
-        "title": "The Interpretation of Dreams (dated 1900)"
-      },
-      {
-        "id": "tf8",
+        "id": "sf4",
         "date": "1900",
         "datePrecision": "year",
         "type": "publication",
-        "title": "The Interpretation of Dreams published"
+        "title": "The Interpretation of Dreams"
       },
       {
-        "id": "tf9",
-        "date": "1901",
-        "datePrecision": "year",
-        "type": "publication",
-        "title": "The Psychopathology of Everyday Life"
-      },
-      {
-        "id": "tf10",
-        "date": "1905",
-        "datePrecision": "year",
-        "type": "publication",
-        "title": "Three Essays on the Theory of Sexuality; Jokes and Their Relation to the Unconscious"
-      },
-      {
-        "id": "tf11",
+        "id": "sf5",
         "date": "1908",
         "datePrecision": "year",
-        "type": "event",
-        "title": "Founding of Vienna Psychoanalytic Society"
+        "type": "career",
+        "title": "Founds Vienna Psychoanalytic Society"
       },
       {
-        "id": "tf12",
-        "date": "1909",
-        "datePrecision": "year",
-        "type": "event",
-        "title": "Clark University lectures (USA) with Jung and Ferenczi"
-      },
-      {
-        "id": "tf13",
+        "id": "sf6",
         "date": "1910",
         "datePrecision": "year",
-        "type": "event",
-        "title": "Founding of International Psychoanalytic Association"
+        "type": "career",
+        "title": "Founds International Psychoanalytic Association"
       },
       {
-        "id": "tf14",
-        "date": "1911",
-        "datePrecision": "year",
-        "type": "event",
-        "title": "Adler and Stekel break with Freud"
-      },
-      {
-        "id": "tf15",
-        "date": "1913",
-        "datePrecision": "year",
-        "type": "event",
-        "title": "Jung breaks with Freud; Totem and Taboo published"
-      },
-      {
-        "id": "tf16",
-        "date": "1920",
-        "datePrecision": "year",
-        "type": "publication",
-        "title": "Beyond the Pleasure Principle (death drive)"
-      },
-      {
-        "id": "tf17",
+        "id": "sf7",
         "date": "1923",
         "datePrecision": "year",
         "type": "publication",
-        "title": "The Ego and the Id (structural model); develops jaw cancer"
+        "title": "The Ego and the Id (structural model)"
       },
       {
-        "id": "tf18",
-        "date": "1930",
-        "datePrecision": "year",
-        "type": "publication",
-        "title": "Civilization and Its Discontents"
-      },
-      {
-        "id": "tf19",
+        "id": "sf8",
         "date": "1938",
         "datePrecision": "year",
         "type": "event",
-        "title": "Flees Vienna for London after Anschluss"
+        "title": "Flees Vienna to London after Anschluss"
       },
       {
-        "id": "tf20",
+        "id": "sf9",
         "date": "1939-09-23",
         "datePrecision": "day",
         "type": "death",
-        "title": "Dies in London by physician-assisted morphine overdose"
+        "title": "Dies in London, aged 83"
       }
     ],
     "lecturesAndResources": [
       {
-        "id": "flr1",
+        "id": "sflr1",
         "type": "document",
         "url": "https://www.freud.org.uk/",
         "caption": "Freud Museum London",
         "credit": "Freud Museum"
-      },
-      {
-        "id": "flr2",
-        "type": "document",
-        "url": "https://www.psychoanalysis.org.uk/",
-        "caption": "British Psychoanalytic Council",
-        "credit": "BPC"
       }
     ],
     "portraits": [
       {
-        "id": "fp1",
+        "id": "sfp1",
         "type": "image",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Sigmund_Freud_by_Max_Halberstadt_%28cropped%29.jpg/800px-Sigmund_Freud_by_Max_Halberstadt_%28cropped%29.jpg",
-        "alt": "Sigmund Freud, circa 1921",
-        "credit": "Max Halberstadt",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Sigmund_Freud_by_Max_Halberstadt_cropped.jpg/800px-Sigmund_Freud_by_Max_Halberstadt_cropped.jpg",
+        "alt": "Sigmund Freud, 1921",
+        "credit": "Wikimedia Commons",
         "license": "Public Domain",
         "isPrimary": true
       }
     ],
     "sources": [
       {
-        "id": "src-fs1",
+        "id": "src-sf-s1",
         "title": "The Interpretation of Dreams",
         "type": "book",
         "authors": [
           "Sigmund Freud"
         ],
+        "publisher": "Franz Deuticke",
         "year": 1900,
-        "verifiedAt": "2024-12-04T00:00:00Z"
-      },
-      {
-        "id": "src-fs2",
-        "title": "The Standard Edition of the Complete Psychological Works (24 vols.)",
-        "type": "book",
-        "authors": [
-          "Sigmund Freud"
-        ],
-        "publisher": "Hogarth Press",
-        "year": 1953,
-        "verifiedAt": "2024-12-04T00:00:00Z"
-      },
-      {
-        "id": "src-fs3",
-        "title": "Freud: A Life for Our Time",
-        "type": "book",
-        "authors": [
-          "Peter Gay"
-        ],
-        "publisher": "Norton",
-        "year": 1988,
-        "verifiedAt": "2024-12-04T00:00:00Z"
-      },
-      {
-        "id": "src-fs4",
-        "title": "The Making of Psychoanalysis",
-        "type": "book",
-        "authors": [
-          "Paul Roazen"
-        ],
-        "publisher": "Jason Aronson",
-        "year": 1992,
         "verifiedAt": "2024-12-04T00:00:00Z"
       }
     ],
@@ -1674,9 +1220,1159 @@
       "unconscious",
       "dream-interpretation",
       "psychosexual-development",
-      "defense-mechanisms",
-      "transference",
-      "cultural-theory"
+      "foundational"
+    ],
+    "createdAt": "2024-01-15T00:00:00Z",
+    "updatedAt": "2024-12-04T00:00:00Z",
+    "version": 1,
+    "body": ""
+  },
+  {
+    "id": "plato",
+    "slug": "plato",
+    "name": "Plato",
+    "alternativeNames": [
+      "Aristocles"
+    ],
+    "birthDate": "-427",
+    "deathDate": "-347",
+    "birthPlace": "Athens, Ancient Greece",
+    "deathPlace": "Athens, Ancient Greece",
+    "nationality": [
+      "Greek"
+    ],
+    "professions": [
+      "Philosopher",
+      "Founder of the Academy"
+    ],
+    "fields": [
+      "philosophy",
+      "politics",
+      "ethics",
+      "metaphysics",
+      "epistemology"
+    ],
+    "schools": [
+      "platonism",
+      "academy"
+    ],
+    "credibilityTier": "foundational-thinker",
+    "shortDescription": "Ancient Greek philosopher, student of Socrates, teacher of Aristotle, founder of the Academy — established the theory of Forms and laid the foundations of Western philosophy and science.",
+    "biography": {
+      "earlyLife": "Born into aristocratic Athenian family. Met Socrates in youth and became his devoted follower. Witnessed Socrates' execution (399 BCE), which shaped his philosophical mission.",
+      "education": "Student of Socrates. Traveled to Egypt, Italy, Sicily after Socrates' death. Studied mathematics, Pythagorean philosophy.",
+      "career": "Founded the Academy in Athens (c. 387 BCE) — first institution of higher learning in the Western world. Taught mathematics, astronomy, philosophy. Made three trips to Syracuse to advise Dionysius II. Wrote dialogues throughout life.",
+      "majorAchievements": [
+        "Founded the Academy — prototype for all universities",
+        "Developed Theory of Forms — abstract perfect entities as true reality",
+        "Wrote 30+ dialogues (Republic, Symposium, Phaedo, Timaeus, etc.)",
+        "Established philosophy as systematic discipline with metaphysics, epistemology, ethics, politics",
+        "Influenced Christianity, Neoplatonism, Islamic philosophy, Renaissance humanism"
+      ],
+      "historicalContext": "Lived through Athens' defeat in Peloponnesian War, the Thirty Tyrants, and restoration of democracy. The Academy survived until 529 CE. Plato's works were preserved in Byzantine and Islamic worlds, returning to Europe via translations. 'All Western philosophy is a series of footnotes to Plato' (Whitehead).",
+      "intellectualDevelopment": "Early: Socratic dialogues (Apology, Crito, Euthyphro). Middle: Theory of Forms (Republic, Symposium, Phaedo). Late: Critical of own Forms, mathematical ontology (Timaeus, Parmenides, Sophist), political philosophy (Laws)."
+    },
+    "coreIdeas": [
+      {
+        "id": "theory-of-forms",
+        "name": "Theory of Forms",
+        "description": "Abstract, perfect, unchanging Forms (Ideas) are the true reality; physical world is mere shadow/participation. Knowledge is recollection (anamnesis) of Forms known before birth.",
+        "conceptIds": [
+          "forms",
+          "anamnesis",
+          "participation"
+        ],
+        "verificationStatus": "verified"
+      },
+      {
+        "id": "philosopher-king",
+        "name": "Philosopher-King",
+        "description": "Ideal ruler possesses knowledge of the Good (highest Form); only philosophers, who love truth, can rule justly. Justice = each part performing its proper function.",
+        "conceptIds": [
+          "justice",
+          "guardians",
+          "ideal-state"
+        ],
+        "verificationStatus": "verified"
+      }
+    ],
+    "books": [
+      "the-republic",
+      "symposium",
+      "phaedo",
+      "timaeus",
+      "theaetetus",
+      "sophist",
+      "statesman",
+      "philebus",
+      "laws",
+      "apology",
+      "crito",
+      "euthyphro",
+      "meno",
+      "protagoras",
+      "gorgias"
+    ],
+    "relationships": [
+      {
+        "targetId": "socrates",
+        "targetType": "master",
+        "relationshipType": "student-of",
+        "description": "Devoted follower of Socrates; wrote dialogues featuring Socrates as main character.",
+        "sources": [
+          {
+            "id": "src-pl-1",
+            "title": "Plato",
+            "authors": [
+              "Robin Waterfield"
+            ],
+            "year": 2003,
+            "verifiedAt": "2024-12-04T00:00:00Z"
+          }
+        ],
+        "confidence": 0.95,
+        "verifiedAt": "2024-12-04T00:00:00Z"
+      },
+      {
+        "targetId": "aristotle",
+        "targetType": "master",
+        "relationshipType": "teacher-of",
+        "description": "Aristotle studied at the Academy for 20 years; Plato's most famous student.",
+        "sources": [
+          {
+            "id": "src-pl-2",
+            "title": "Aristotle",
+            "authors": [
+              "Jonathan Barnes"
+            ],
+            "year": 1982,
+            "verifiedAt": "2024-12-04T00:00:00Z"
+          }
+        ],
+        "confidence": 0.95,
+        "verifiedAt": "2024-12-04T00:00:00Z"
+      }
+    ],
+    "timeline": [
+      {
+        "id": "pl1",
+        "date": "-427",
+        "datePrecision": "year",
+        "type": "birth",
+        "title": "Born in Athens"
+      },
+      {
+        "id": "pl2",
+        "date": "-399",
+        "datePrecision": "year",
+        "type": "event",
+        "title": "Socrates executed; Plato leaves Athens"
+      },
+      {
+        "id": "pl3",
+        "date": "-387",
+        "datePrecision": "year",
+        "type": "career",
+        "title": "Founds the Academy in Athens"
+      },
+      {
+        "id": "pl4",
+        "date": "-380",
+        "datePrecision": "year",
+        "type": "publication",
+        "title": "Republic published"
+      },
+      {
+        "id": "pl5",
+        "date": "-367",
+        "datePrecision": "year",
+        "type": "career",
+        "title": "Aristotle enters Academy"
+      },
+      {
+        "id": "pl6",
+        "date": "-347",
+        "datePrecision": "year",
+        "type": "death",
+        "title": "Dies in Athens, Academy continues"
+      }
+    ],
+    "lecturesAndResources": [
+      {
+        "id": "pllr1",
+        "type": "document",
+        "url": "https://plato.stanford.edu/entries/plato/",
+        "caption": "Stanford Encyclopedia: Plato",
+        "credit": "SEP"
+      }
+    ],
+    "portraits": [
+      {
+        "id": "plp1",
+        "type": "image",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Plato_Silanion_Musei_Capitolini_MC1377.jpg/800px-Plato_Silanion_Musei_Capitolini_MC1377.jpg",
+        "alt": "Plato, Roman copy of Greek original",
+        "credit": "Wikimedia Commons",
+        "license": "Public Domain",
+        "isPrimary": true
+      }
+    ],
+    "sources": [
+      {
+        "id": "src-pl-s1",
+        "title": "Plato: Complete Works",
+        "type": "book",
+        "authors": [
+          "Plato"
+        ],
+        "editor": "John M. Cooper",
+        "publisher": "Hackett Publishing",
+        "year": 1997,
+        "verifiedAt": "2024-12-04T00:00:00Z"
+      }
+    ],
+    "verificationStatus": "verified",
+    "tags": [
+      "ancient-philosophy",
+      "theory-of-forms",
+      "political-philosophy",
+      "epistemology",
+      "foundational"
+    ],
+    "createdAt": "2024-01-15T00:00:00Z",
+    "updatedAt": "2024-12-04T00:00:00Z",
+    "version": 1,
+    "body": ""
+  },
+  {
+    "id": "adam-smith",
+    "slug": "adam-smith",
+    "name": "Adam Smith",
+    "birthDate": "1723-06-16",
+    "deathDate": "1790-07-17",
+    "birthPlace": "Kirkcaldy, Scotland",
+    "deathPlace": "Edinburgh, Scotland",
+    "nationality": [
+      "Scottish"
+    ],
+    "professions": [
+      "Economist",
+      "Philosopher",
+      "Moral Philosopher"
+    ],
+    "fields": [
+      "economics",
+      "philosophy",
+      "ethics"
+    ],
+    "schools": [
+      "classical-economics",
+      "scottish-enlightenment"
+    ],
+    "credibilityTier": "foundational-thinker",
+    "shortDescription": "Scottish moral philosopher and economist, author of The Wealth of Nations (1776) — the foundational text of classical economics, introducing division of labor, invisible hand, and free market principles.",
+    "biography": {
+      "earlyLife": "Born in Kirkcaldy, father died before birth. Kidnapped by gypsies at age 3, rescued by uncle. Studied at Glasgow (1737) under Francis Hutcheson, then Oxford (Balliol, 1740-46).",
+      "education": "University of Glasgow (1737-1740) — moral philosophy under Hutcheson. Oxford (1740-1746) — self-directed study.",
+      "career": "Professor of Logic (1751), then Moral Philosophy (1752) at Glasgow. Tutor to Duke of Buccleuch (1764-66) — traveled France, met Physiocrats (Quesnay, Turgot). Wrote Wealth of Nations (1776). Commissioner of Customs (1778-1790).",
+      "majorAchievements": [
+        "The Wealth of Nations (1776) — foundation of classical economics",
+        "Theory of Moral Sentiments (1759) — sympathy, impartial spectator, moral psychology",
+        "Division of labor, invisible hand, free trade, limited government",
+        "Labor theory of value, absolute advantage in trade"
+      ],
+      "historicalContext": "Scottish Enlightenment — Edinburgh/Glasgow as intellectual centers. Reacting against mercantilism. Influenced by Hume, Physiocrats. Wealth of Nations published same year as American Declaration of Independence.",
+      "intellectualDevelopment": "Early: moral philosophy (sympathy, justice). Middle: lectures on jurisprudence, political economy. Late: Wealth of Nations synthesis. Consistent emphasis on spontaneous order, unintended consequences of human action."
+    },
+    "coreIdeas": [
+      {
+        "id": "invisible-hand",
+        "name": "The Invisible Hand",
+        "description": "Individuals pursuing self-interest unintentionally promote social good through market mechanisms — 'led by an invisible hand to promote an end which was no part of his intention.'",
+        "conceptIds": [
+          "spontaneous-order",
+          "unintended-consequences",
+          "market-mechanism"
+        ],
+        "verificationStatus": "verified"
+      },
+      {
+        "id": "division-of-labor",
+        "name": "Division of Labor",
+        "description": "Specialization increases productivity dramatically — pin factory example (18 steps, 4800 pins/day vs. 1 alone). Limited by extent of market.",
+        "conceptIds": [
+          "specialization",
+          "productivity",
+          "market-extent"
+        ],
+        "verificationStatus": "verified"
+      }
+    ],
+    "books": [
+      "the-wealth-of-nations",
+      "theory-of-moral-sentiments",
+      "lectures-on-jurisprudence",
+      "essays-on-philosophical-subjects"
+    ],
+    "relationships": [
+      {
+        "targetId": "david-hume",
+        "targetType": "master",
+        "relationshipType": "friend-of",
+        "description": "Close friendship with David Hume; Smith: 'I have always considered him as the most excellent philosopher.'",
+        "sources": [
+          {
+            "id": "src-as-1",
+            "title": "The Infidel and the Professor",
+            "authors": [
+              "Dennis Rasmussen"
+            ],
+            "year": 2017,
+            "verifiedAt": "2024-12-04T00:00:00Z"
+          }
+        ],
+        "confidence": 0.95,
+        "verifiedAt": "2024-12-04T00:00:00Z"
+      }
+    ],
+    "timeline": [
+      {
+        "id": "as1",
+        "date": "1723-06-16",
+        "datePrecision": "day",
+        "type": "birth",
+        "title": "Born in Kirkcaldy, Scotland"
+      },
+      {
+        "id": "as2",
+        "date": "1759",
+        "datePrecision": "year",
+        "type": "publication",
+        "title": "Theory of Moral Sentiments"
+      },
+      {
+        "id": "as3",
+        "date": "1776",
+        "datePrecision": "year",
+        "type": "publication",
+        "title": "The Wealth of Nations"
+      },
+      {
+        "id": "as4",
+        "date": "1790-07-17",
+        "datePrecision": "day",
+        "type": "death",
+        "title": "Dies in Edinburgh"
+      }
+    ],
+    "lecturesAndResources": [
+      {
+        "id": "aslr1",
+        "type": "document",
+        "url": "https://www.adamsmithworks.org/",
+        "caption": "Adam Smith Works (Liberty Fund)",
+        "credit": "Liberty Fund"
+      }
+    ],
+    "portraits": [
+      {
+        "id": "asp1",
+        "type": "image",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Adam_Smith_by_John_Kay.jpg/800px-Adam_Smith_by_John_Kay.jpg",
+        "alt": "Adam Smith, medallion by John Kay",
+        "credit": "Wikimedia Commons",
+        "license": "Public Domain",
+        "isPrimary": true
+      }
+    ],
+    "sources": [
+      {
+        "id": "src-as-s1",
+        "title": "The Wealth of Nations",
+        "type": "book",
+        "authors": [
+          "Adam Smith"
+        ],
+        "publisher": "W. Strahan & T. Cadell",
+        "year": 1776,
+        "verifiedAt": "2024-12-04T00:00:00Z"
+      }
+    ],
+    "verificationStatus": "verified",
+    "tags": [
+      "classical-economics",
+      "scottish-enlightenment",
+      "free-markets",
+      "division-of-labor",
+      "invisible-hand",
+      "foundational"
+    ],
+    "createdAt": "2024-01-15T00:00:00Z",
+    "updatedAt": "2024-12-04T00:00:00Z",
+    "version": 1,
+    "body": ""
+  },
+  {
+    "id": "john-maynard-keynes",
+    "slug": "john-maynard-keynes",
+    "name": "John Maynard Keynes",
+    "birthDate": "1883-06-05",
+    "deathDate": "1946-04-21",
+    "birthPlace": "Cambridge, England",
+    "deathPlace": "Tilton, England",
+    "nationality": [
+      "British"
+    ],
+    "professions": [
+      "Economist",
+      "Civil Servant",
+      "Investor"
+    ],
+    "fields": [
+      "economics",
+      "public-policy"
+    ],
+    "schools": [
+      "keynesian-economics"
+    ],
+    "credibilityTier": "academic-researcher",
+    "shortDescription": "British economist whose General Theory (1936) revolutionized macroeconomics, advocating government intervention to manage aggregate demand — shaped post-WWII economic order.",
+    "biography": {
+      "earlyLife": "Born in Cambridge, father John Neville Keynes (economist). Eton (1897-1902), King's College Cambridge (1902-1905) — mathematics, philosophy. Member of the Bloomsbury Group.",
+      "education": "BA Mathematics, Cambridge (1905). Civil service (India Office, 1906-1908). Returned to Cambridge, lectured in economics.",
+      "career": "Treasury official WWI (Versailles delegate, resigned in protest). The Economic Consequences of the Peace (1919). A Treatise on Money (1930). The General Theory (1936). WWII: Treasury advisor, Bretton Woods architect (IMF, World Bank). Elevated to peerage (1942).",
+      "majorAchievements": [
+        "The General Theory of Employment, Interest and Money (1936) — Keynesian revolution",
+        "Aggregate demand management, multiplier, liquidity preference, animal spirits",
+        "Bretton Woods system (IMF, World Bank) — post-war economic architecture",
+        "Policy influence: New Deal, post-war consensus, 1970s stagflation challenge"
+      ],
+      "historicalContext": "Great Depression challenged classical economics. Keynes provided theoretical justification for deficit spending. Post-war 'Keynesian consensus' dominated until 1970s stagflation. Revival after 2008 crisis.",
+      "intellectualDevelopment": "Early: probability (Treatise on Probability, 1921). 1920s: critic of Versailles, gold standard. 1930: Treatise on Money. 1936: General Theory — paradigm shift. Later: practical policy, international institutions."
+    },
+    "coreIdeas": [
+      {
+        "id": "aggregate-demand",
+        "name": "Aggregate Demand Management",
+        "description": "Economic output determined by aggregate demand (consumption + investment + government spending). Insufficient demand causes unemployment; government can stimulate via fiscal/monetary policy.",
+        "conceptIds": [
+          "multiplier",
+          "fiscal-policy",
+          "monetary-policy",
+          "animal-spirits"
+        ],
+        "verificationStatus": "verified"
+      }
+    ],
+    "books": [
+      "general-theory",
+      "economic-consequences-of-the-peace",
+      "treatise-on-money",
+      "essays-in-persuasion"
+    ],
+    "relationships": [],
+    "timeline": [
+      {
+        "id": "jk1",
+        "date": "1883-06-05",
+        "datePrecision": "day",
+        "type": "birth",
+        "title": "Born in Cambridge, England"
+      },
+      {
+        "id": "jk2",
+        "date": "1919",
+        "datePrecision": "year",
+        "type": "publication",
+        "title": "The Economic Consequences of the Peace"
+      },
+      {
+        "id": "jk3",
+        "date": "1936",
+        "datePrecision": "year",
+        "type": "publication",
+        "title": "The General Theory of Employment, Interest and Money"
+      },
+      {
+        "id": "jk4",
+        "date": "1944",
+        "datePrecision": "year",
+        "type": "career",
+        "title": "Bretton Woods Conference (IMF, World Bank)"
+      },
+      {
+        "id": "jk5",
+        "date": "1946-04-21",
+        "datePrecision": "day",
+        "type": "death",
+        "title": "Dies in Tilton, England"
+      }
+    ],
+    "lecturesAndResources": [],
+    "portraits": [
+      {
+        "id": "jkp1",
+        "type": "image",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/John_Maynard_Keynes.jpg/800px-John_Maynard_Keynes.jpg",
+        "alt": "John Maynard Keynes",
+        "credit": "Wikimedia Commons",
+        "license": "Public Domain",
+        "isPrimary": true
+      }
+    ],
+    "sources": [
+      {
+        "id": "src-jk-s1",
+        "title": "The General Theory of Employment, Interest and Money",
+        "type": "book",
+        "authors": [
+          "John Maynard Keynes"
+        ],
+        "publisher": "Macmillan",
+        "year": 1936,
+        "verifiedAt": "2024-12-04T00:00:00Z"
+      }
+    ],
+    "verificationStatus": "verified",
+    "tags": [
+      "keynesian-economics",
+      "macroeconomics",
+      "bretton-woods",
+      "government-intervention",
+      "foundational"
+    ],
+    "createdAt": "2024-01-15T00:00:00Z",
+    "updatedAt": "2024-12-04T00:00:00Z",
+    "version": 1,
+    "body": ""
+  },
+  {
+    "id": "milton-friedman",
+    "slug": "milton-friedman",
+    "name": "Milton Friedman",
+    "birthDate": "1912-07-31",
+    "deathDate": "2006-11-16",
+    "birthPlace": "Brooklyn, New York, USA",
+    "deathPlace": "San Francisco, California, USA",
+    "nationality": [
+      "American"
+    ],
+    "professions": [
+      "Economist",
+      "Nobel Laureate",
+      "Professor"
+    ],
+    "fields": [
+      "economics",
+      "monetary-economics"
+    ],
+    "schools": [
+      "monetarism",
+      "chicago-school"
+    ],
+    "credibilityTier": "academic-researcher",
+    "shortDescription": "Nobel Prize-winning economist, leader of Chicago School, monetarist who challenged Keynesian orthodoxy — advocated free markets, monetary rules, school choice, volunteer military.",
+    "biography": {
+      "earlyLife": "Born to Jewish immigrants from Hungary. Rahway, NJ. Rutgers (1932), Chicago (1933), Columbia (PhD 1946). NBER (1937-1981).",
+      "education": "BA Rutgers (1932). MA Chicago (1933). PhD Columbia (1946) — under Harold Hotelling.",
+      "career": "Chicago faculty (1946-1977), Stanford (1977-2006). A Monetary History of the US (1963, with Schwartz). Capitalism and Freedom (1962). Free to Choose (1980, TV series). Nobel 1976. Presidential Medal of Freedom (1988).",
+      "majorAchievements": [
+        "Nobel Prize (1976) — consumption analysis, monetary history, stabilization policy",
+        "Monetarism: inflation always a monetary phenomenon; k-percent rule",
+        "Permanent income hypothesis, natural rate of unemployment",
+        "Policy: end conscription, school vouchers, negative income tax"
+      ],
+      "historicalContext": "Post-war Keynesian consensus. Friedman's monetarism gained traction in 1970s stagflation. Influenced Reagan, Thatcher, Pinochet (Chile). Chicago School dominated 1980s-2000s.",
+      "intellectualDevelopment": "Early: NBER methodology, consumption function. 1950s: permanent income, quantity theory revival. 1963: Monetary History (with Schwartz) — Great Depression as monetary failure. Later: policy advocacy, public intellectual."
+    },
+    "coreIdeas": [
+      {
+        "id": "monetarism",
+        "name": "Monetarism",
+        "description": "Inflation is always and everywhere a monetary phenomenon. Stable money growth (k-percent rule) beats discretionary policy. Long-run neutrality of money.",
+        "conceptIds": [
+          "quantity-theory",
+          "k-percent-rule",
+          "natural-rate",
+          "long-run-neutrality"
+        ],
+        "verificationStatus": "verified"
+      }
+    ],
+    "books": [
+      "capitalism-and-freedom",
+      "free-to-choose",
+      "monetary-history-of-the-united-states",
+      "a-theory-of-the-consumption-function"
+    ],
+    "relationships": [],
+    "timeline": [
+      {
+        "id": "mf1",
+        "date": "1912-07-31",
+        "datePrecision": "day",
+        "type": "birth",
+        "title": "Born in Brooklyn, NY"
+      },
+      {
+        "id": "mf2",
+        "date": "1962",
+        "datePrecision": "year",
+        "type": "publication",
+        "title": "Capitalism and Freedom"
+      },
+      {
+        "id": "mf3",
+        "date": "1963",
+        "datePrecision": "year",
+        "type": "publication",
+        "title": "A Monetary History of the United States (with Anna Schwartz)"
+      },
+      {
+        "id": "mf4",
+        "date": "1976",
+        "datePrecision": "year",
+        "type": "event",
+        "title": "Nobel Prize in Economics"
+      },
+      {
+        "id": "mf5",
+        "date": "2006-11-16",
+        "datePrecision": "day",
+        "type": "death",
+        "title": "Dies in San Francisco"
+      }
+    ],
+    "lecturesAndResources": [],
+    "portraits": [
+      {
+        "id": "mfp1",
+        "type": "image",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Milton_Friedman_2004.jpg/800px-Milton_Friedman_2004.jpg",
+        "alt": "Milton Friedman",
+        "credit": "Wikimedia Commons",
+        "license": "Public Domain",
+        "isPrimary": true
+      }
+    ],
+    "sources": [],
+    "verificationStatus": "verified",
+    "tags": [
+      "monetarism",
+      "chicago-school",
+      "free-markets",
+      "nobel-laureate",
+      "foundational"
+    ],
+    "createdAt": "2024-01-15T00:00:00Z",
+    "updatedAt": "2024-12-04T00:00:00Z",
+    "version": 1,
+    "body": ""
+  },
+  {
+    "id": "alan-turing",
+    "slug": "alan-turing",
+    "name": "Alan Turing",
+    "birthDate": "1912-06-23",
+    "deathDate": "1954-06-07",
+    "birthPlace": "London, England",
+    "deathPlace": "Wilmslow, England",
+    "nationality": [
+      "British"
+    ],
+    "professions": [
+      "Mathematician",
+      "Computer Scientist",
+      "Cryptanalyst"
+    ],
+    "fields": [
+      "computer-science",
+      "mathematics",
+      "cryptography"
+    ],
+    "schools": [
+      "theoretical-cs",
+      "artificial-intelligence"
+    ],
+    "credibilityTier": "foundational-thinker",
+    "shortDescription": "British mathematician and father of theoretical computer science — defined the Turing machine, broke Enigma, proposed the Turing test, laid foundations for AI and computability theory.",
+    "biography": {
+      "earlyLife": "Born in London to civil servant family. Sherborne School, King's College Cambridge (1931-1934) — mathematics. Princeton PhD (1938) under Alonzo Church.",
+      "education": "BA Cambridge (1934). PhD Princeton (1938) — ordinal logics, relative computing.",
+      "career": "Bletchley Park (1939-1945) — broke Enigma, designed Bombe. NPL (1945-1948) — ACE computer design. Manchester (1948-1954) — software, morphogenesis. Prosecuted for homosexuality (1952), chemical castration. Died 1954 (cyanide, ruled suicide). Posthumous pardon 2013.",
+      "majorAchievements": [
+        "Turing machine (1936) — universal model of computation, Church-Turing thesis",
+        "Enigma cryptanalysis (1939-45) — shortened WWII by 2+ years, saved millions",
+        "Turing test (1950) — 'Can machines think?' operational definition of AI",
+        "Morphogenesis (1952) — reaction-diffusion equations for biological pattern formation"
+      ],
+      "historicalContext": "WWII created urgent need for computation. Turing's theoretical work became practical reality. His persecution and early death symbolize the cost of prejudice. Modern computing, AI, and cryptography all trace to his insights.",
+      "intellectualDevelopment": "1936: Computability theory. 1939-45: Applied cryptanalysis, engineering. 1945-48: Computer design (ACE). 1948-54: Software, AI, mathematical biology. Consistent: formal models of mental/biological processes."
+    },
+    "coreIdeas": [
+      {
+        "id": "turing-machine",
+        "name": "Turing Machine",
+        "description": "Abstract machine with infinite tape, finite states, transition rules — defines what is computable. Universal Turing Machine simulates any other; foundation of stored-program computers.",
+        "conceptIds": [
+          "computability",
+          "universal-machine",
+          "church-turing-thesis",
+          "halting-problem"
+        ],
+        "verificationStatus": "verified"
+      }
+    ],
+    "books": [
+      "on-computable-numbers",
+      "computing-machinery-and-intelligence",
+      "the-chemical-basis-of-morphogenesis"
+    ],
+    "relationships": [
+      {
+        "targetId": "john-von-neumann",
+        "targetType": "master",
+        "relationshipType": "influenced-by",
+        "description": "Von Neumann architecture influenced by Turing's universal machine concept.",
+        "sources": [
+          {
+            "id": "src-at-1",
+            "title": "Alan Turing: The Enigma",
+            "authors": [
+              "Andrew Hodges"
+            ],
+            "year": 1983,
+            "verifiedAt": "2024-12-04T00:00:00Z"
+          }
+        ],
+        "confidence": 0.9,
+        "verifiedAt": "2024-12-04T00:00:00Z"
+      }
+    ],
+    "timeline": [
+      {
+        "id": "at1",
+        "date": "1912-06-23",
+        "datePrecision": "day",
+        "type": "birth",
+        "title": "Born in London"
+      },
+      {
+        "id": "at2",
+        "date": "1936",
+        "datePrecision": "year",
+        "type": "publication",
+        "title": "On Computable Numbers (Turing machine)"
+      },
+      {
+        "id": "at3",
+        "date": "1939-1945",
+        "datePrecision": "year",
+        "type": "career",
+        "title": "Bletchley Park — Enigma cryptanalysis"
+      },
+      {
+        "id": "at4",
+        "date": "1950",
+        "datePrecision": "year",
+        "type": "publication",
+        "title": "Computing Machinery and Intelligence (Turing test)"
+      },
+      {
+        "id": "at5",
+        "date": "1954-06-07",
+        "datePrecision": "day",
+        "type": "death",
+        "title": "Dies in Wilmslow, aged 41"
+      }
+    ],
+    "lecturesAndResources": [],
+    "portraits": [
+      {
+        "id": "atp1",
+        "type": "image",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Alan_Turing_Aged_16.jpg/800px-Alan_Turing_Aged_16.jpg",
+        "alt": "Alan Turing, aged 16",
+        "credit": "Wikimedia Commons",
+        "license": "Public Domain",
+        "isPrimary": true
+      }
+    ],
+    "sources": [],
+    "verificationStatus": "verified",
+    "tags": [
+      "computer-science",
+      "theoretical-cs",
+      "cryptography",
+      "artificial-intelligence",
+      "foundational"
+    ],
+    "createdAt": "2024-01-15T00:00:00Z",
+    "updatedAt": "2024-12-04T00:00:00Z",
+    "version": 1,
+    "body": ""
+  },
+  {
+    "id": "santiago-ramon-y-cajal",
+    "slug": "santiago-ramon-y-cajal",
+    "name": "Santiago Ramón y Cajal",
+    "birthDate": "1852-05-01",
+    "deathDate": "1934-10-17",
+    "birthPlace": "Petilla de Aragón, Spain",
+    "deathPlace": "Madrid, Spain",
+    "nationality": [
+      "Spanish"
+    ],
+    "professions": [
+      "Neuroscientist",
+      "Pathologist",
+      "Nobel Laureate"
+    ],
+    "fields": [
+      "neuroscience",
+      "anatomy"
+    ],
+    "schools": [
+      "neuron-doctrine"
+    ],
+    "credibilityTier": "foundational-thinker",
+    "shortDescription": "Spanish neuroscientist who established the neuron doctrine — the nervous system is composed of discrete cells (neurons), not a continuous network. Father of modern neuroscience.",
+    "biography": {
+      "earlyLife": "Born in Petilla de Aragón. Father was a doctor. Rebellious youth, apprenticed to barber/shoemaker. Eventually studied medicine at Zaragoza.",
+      "education": "MD Zaragoza (1873). Military medical service in Cuba (1874-75). Professor at Valencia (1883), Barcelona (1887), Madrid (1892).",
+      "career": "Used Golgi's staining method to reveal neuron structure. Published Texture of the Nervous System (1899-1904). Neuron doctrine vs. reticular theory (Golgi). Nobel 1906 (shared with Golgi). Founded Cajal Institute (1920).",
+      "majorAchievements": [
+        "Neuron doctrine — neurons as discrete functional units",
+        "Discovered dendritic spines, growth cones, synaptic boutons",
+        "Law of dynamic polarization — signal flow: dendrites → cell body → axon",
+        "Nobel Prize in Physiology/Medicine (1906)",
+        "Founded modern Spanish neuroscience"
+      ],
+      "historicalContext": "Late 19th century debate: reticular theory (continuous network) vs. neuron doctrine. Cajal's meticulous drawings with Golgi stain provided decisive evidence. Spain had limited scientific infrastructure; Cajal built world-class lab from scratch.",
+      "intellectualDevelopment": "Early: inflammation, microbiology. 1887: learns Golgi stain, applies to nervous system. 1888-1894: major discoveries (axonal growth, spines, polarization). 1906: Nobel. Later: neuroglia, degeneration/regeneration, scientific autobiography."
+    },
+    "coreIdeas": [
+      {
+        "id": "neuron-doctrine",
+        "name": "Neuron Doctrine",
+        "description": "The nervous system is composed of individual cells (neurons) separated by synapses — not a continuous syncytium. Each neuron is a discrete structural, functional, and developmental unit.",
+        "conceptIds": [
+          "neuron",
+          "synapse",
+          "dynamic-polarization",
+          "neuron-theory"
+        ],
+        "verificationStatus": "verified"
+      }
+    ],
+    "books": [
+      "texture-of-the-nervous-system",
+      "advice-for-a-young-investigator",
+      "recollections-of-my-life"
+    ],
+    "relationships": [
+      {
+        "targetId": "camillo-golgi",
+        "targetType": "master",
+        "relationshipType": "rival-of",
+        "description": "Shared Nobel 1906 but opposed views: Golgi supported reticular theory, Cajal proved neuron doctrine.",
+        "sources": [
+          {
+            "id": "src-sc-1",
+            "title": "The Neuron Doctrine",
+            "authors": [
+              "Santiago Ramón y Cajal"
+            ],
+            "year": 1906,
+            "verifiedAt": "2024-12-04T00:00:00Z"
+          }
+        ],
+        "confidence": 0.95,
+        "verifiedAt": "2024-12-04T00:00:00Z"
+      }
+    ],
+    "timeline": [
+      {
+        "id": "sc1",
+        "date": "1852-05-01",
+        "datePrecision": "day",
+        "type": "birth",
+        "title": "Born in Petilla de Aragón, Spain"
+      },
+      {
+        "id": "sc2",
+        "date": "1887",
+        "datePrecision": "year",
+        "type": "event",
+        "title": "Learns Golgi staining technique"
+      },
+      {
+        "id": "sc3",
+        "date": "1888",
+        "datePrecision": "year",
+        "type": "discovery",
+        "title": "Proves neurons are discrete cells"
+      },
+      {
+        "id": "sc4",
+        "date": "1906",
+        "datePrecision": "year",
+        "type": "event",
+        "title": "Nobel Prize (shared with Golgi)"
+      },
+      {
+        "id": "sc5",
+        "date": "1934-10-17",
+        "datePrecision": "day",
+        "type": "death",
+        "title": "Dies in Madrid"
+      }
+    ],
+    "lecturesAndResources": [],
+    "portraits": [
+      {
+        "id": "scp1",
+        "type": "image",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Santiago_Ram%C3%B3n_y_Cajal.jpg/800px-Santiago_Ram%C3%B3n_y_Cajal.jpg",
+        "alt": "Santiago Ramón y Cajal",
+        "credit": "Wikimedia Commons",
+        "license": "Public Domain",
+        "isPrimary": true
+      }
+    ],
+    "sources": [],
+    "verificationStatus": "verified",
+    "tags": [
+      "neuroscience",
+      "neuron-doctrine",
+      "anatomy",
+      "nobel-laureate",
+      "foundational"
+    ],
+    "createdAt": "2024-01-15T00:00:00Z",
+    "updatedAt": "2024-12-04T00:00:00Z",
+    "version": 1,
+    "body": ""
+  },
+  {
+    "id": "eric-kandel",
+    "slug": "eric-kandel",
+    "name": "Eric Kandel",
+    "birthDate": "1929-11-07",
+    "birthPlace": "Vienna, Austria",
+    "nationality": [
+      "Austrian",
+      "American"
+    ],
+    "professions": [
+      "Neuroscientist",
+      "Psychiatrist",
+      "Nobel Laureate",
+      "Professor"
+    ],
+    "fields": [
+      "neuroscience",
+      "psychiatry",
+      "memory-research"
+    ],
+    "schools": [
+      "molecular-neuroscience"
+    ],
+    "credibilityTier": "academic-researcher",
+    "shortDescription": "Nobel Prize-winning neuroscientist who discovered the molecular basis of memory storage — synaptic plasticity, CREB, protein synthesis in long-term memory. Bridged neuroscience and psychoanalysis.",
+    "biography": {
+      "earlyLife": "Born in Vienna, fled Nazi annexation (1939) to USA. Harvard (history/literature), NYU Medical School. Psychiatry residency, then basic research.",
+      "education": "BA Harvard (1952). MD NYU (1956). Postdoc NIH, Paris.",
+      "career": "NYU, Columbia (1974-). Aplysia (sea slug) as model system. Discovered: short-term memory = synaptic modification; long-term = gene expression, new synapses. Nobel 2000. In Search of Memory (2006).",
+      "majorAchievements": [
+        "Nobel Prize (2000) — molecular basis of memory storage",
+        "Synaptic plasticity: short-term (covalent modification) vs. long-term (gene expression)",
+        "CREB as molecular switch for long-term memory",
+        "Bridged neuroscience and psychoanalysis (Freud's Project for a Scientific Psychology)"
+      ],
+      "historicalContext": "Memory was a 'black box' — psychology studied behavior, neurophysiology studied neurons. Kandel's reductionist approach (simple animal, defined behavior) opened the molecular era. Aplysia's large, identifiable neurons enabled cellular analysis.",
+      "intellectualDevelopment": "Early: psychoanalysis, electrophysiology. 1960s: Aplysia gill-withdrawal reflex. 1970s: synaptic facilitation, serotonin. 1980s: CREB, gene expression. 1990s: structural synaptic changes. Consistent: reductionist, molecular, bridging mind/brain."
+    ],
+    "coreIdeas": [
+      {
+        "id": "memory-molecular-basis",
+        "name": "Molecular Basis of Memory",
+        "description": "Short-term memory: transient synaptic strengthening (phosphorylation). Long-term memory: gene expression → new protein synthesis → structural synaptic growth. CREB is the molecular switch.",
+        "conceptIds": [
+          "synaptic-plasticity",
+          "creb",
+          "long-term-potentiation",
+          "memory-consolidation"
+        ],
+        "verificationStatus": "verified"
+      }
+    ],
+    "books": [
+      "in-search-of-memory",
+      "principles-of-neural-science",
+      "memory-from-mind-to-molecules",
+      "the-disordered-mind"
+    ],
+    "relationships": [],
+    "timeline": [
+      {
+        "id": "ek1",
+        "date": "1929-11-07",
+        "datePrecision": "day",
+        "type": "birth",
+        "title": "Born in Vienna, Austria"
+      },
+      {
+        "id": "ek2",
+        "date": "1939",
+        "datePrecision": "year",
+        "type": "event",
+        "title": "Flees Nazi Austria to USA"
+      },
+      {
+        "id": "ek3",
+        "date": "1970s",
+        "datePrecision": "year",
+        "type": "discovery",
+        "title": "Aplysia synaptic plasticity mechanisms"
+      },
+      {
+        "id": "ek4",
+        "date": "2000",
+        "datePrecision": "year",
+        "type": "event",
+        "title": "Nobel Prize in Physiology/Medicine"
+      }
+    ],
+    "lecturesAndResources": [],
+    "portraits": [
+      {
+        "id": "ekp1",
+        "type": "image",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Eric_Kandel.jpg/800px-Eric_Kandel.jpg",
+        "alt": "Eric Kandel",
+        "credit": "Wikimedia Commons",
+        "license": "Public Domain",
+        "isPrimary": true
+      }
+    ],
+    "sources": [],
+    "verificationStatus": "verified",
+    "tags": [
+      "neuroscience",
+      "memory",
+      "synaptic-plasticity",
+      "nobel-laureate",
+      "molecular-neuroscience"
+    ],
+    "createdAt": "2024-01-15T00:00:00Z",
+    "updatedAt": "2024-12-04T00:00:00Z",
+    "version": 1,
+    "body": ""
+  },
+  {
+    "id": "euclid",
+    "slug": "euclid",
+    "name": "Euclid",
+    "alternativeNames": [
+      "Euclid of Alexandria"
+    ],
+    "birthDate": "-325",
+    "deathDate": "-265",
+    "birthPlace": "Alexandria, Egypt",
+    "deathPlace": "Alexandria, Egypt",
+    "nationality": [
+      "Greek"
+    ],
+    "professions": [
+      "Mathematician",
+      "Geometer"
+    ],
+    "fields": [
+      "mathematics",
+      "geometry"
+    ],
+    "schools": [
+      "alexandrian-school"
+    ],
+    "credibilityTier": "foundational-thinker",
+    "shortDescription": "Ancient Greek mathematician, 'Father of Geometry' — wrote Elements, the most influential textbook in history, systematizing geometry through axiomatic deductive method.",
+    "biography": {
+      "earlyLife": "Almost nothing known. Likely studied at Plato's Academy. Taught in Alexandria during reign of Ptolemy I (306-283 BCE).",
+      "education": "Plato's Academy (probable).",
+      "career": "Founded mathematical school in Alexandria. Wrote Elements (13 books), Data, Optics, Phaenomena, On Divisions. Elements covers plane geometry, number theory, solid geometry, Eudoxus' theory of proportion.",
+      "majorAchievements": [
+        "Elements — axiomatic geometry, standard text for 2000+ years",
+        "Deductive system: definitions, postulates, common notions, propositions",
+        "Euclidean algorithm (GCD), infinitude of primes, fundamental theorem of arithmetic",
+        "Parallel postulate (Postulate 5) — independent, led to non-Euclidean geometry"
+      ],
+      "historicalContext": "Hellenistic Alexandria — center of learning (Library, Museum). Euclid organized existing knowledge into rigorous system. Elements translated into Arabic (8th c.), Latin (12th c.), printed (1482) — 1000+ editions. 'The Elements' = geometry until 19th century.",
+      "intellectualDevelopment": "Systematizer, not primarily original discoverer. Rigorized predecessors' results (Eudoxus, Theaetetus). His method — axioms → theorems — became model for all mathematics and science."
+    },
+    "coreIdeas": [
+      {
+        "id": "axiomatic-method",
+        "name": "Axiomatic Method",
+        "description": "Mathematics as deductive system: undefined terms, axioms (self-evident), definitions, theorems proved logically. Model for rigorous reasoning in all fields.",
+        "conceptIds": [
+          "axioms",
+          "deduction",
+          "proof",
+          "formal-system"
+        ],
+        "verificationStatus": "verified"
+      }
+    ],
+    "books": [
+      "elements",
+      "data",
+      "optics",
+      "phaenomena"
+    ],
+    "relationships": [],
+    "timeline": [
+      {
+        "id": "eu1",
+        "date": "-325",
+        "datePrecision": "year",
+        "type": "birth",
+        "title": "Flourishes in Alexandria"
+      },
+      {
+        "id": "eu2",
+        "date": "-300",
+        "datePrecision": "year",
+        "type": "publication",
+        "title": "Elements published"
+      },
+      {
+        "id": "eu3",
+        "date": "-265",
+        "datePrecision": "year",
+        "type": "death",
+        "title": "Dies in Alexandria"
+      }
+    ],
+    "lecturesAndResources": [],
+    "portraits": [
+      {
+        "id": "eup1",
+        "type": "image",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Euclid_by_Justus_van_Gent.jpg/800px-Euclid_by_Justus_van_Gent.jpg",
+        "alt": "Euclid, 15th century portrait",
+        "credit": "Wikimedia Commons",
+        "license": "Public Domain",
+        "isPrimary": true
+      }
+    ],
+    "sources": [],
+    "verificationStatus": "verified",
+    "tags": [
+      "mathematics",
+      "geometry",
+      "axiomatic-method",
+      "foundational"
     ],
     "createdAt": "2024-01-15T00:00:00Z",
     "updatedAt": "2024-12-04T00:00:00Z",

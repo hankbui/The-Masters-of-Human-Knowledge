@@ -1,0 +1,30 @@
+{
+  "ci": {
+    "collect": {
+      "numberOfRuns": 1,
+      "startServerCommand": "npx http-server dist -p 8080",
+      "url": [
+        "http://localhost:8080",
+        "http://localhost:8080/fields/",
+        "http://localhost:8080/masters/",
+        "http://localhost:8080/books/",
+        "http://localhost:8080/schools/",
+        "http://localhost:8080/collections/",
+        "http://localhost:8080/timeline/",
+        "http://localhost:8080/knowledge-graph/",
+        "http://localhost:8080/search/"
+      ]
+    },
+    "assert": {
+      "assertions": {
+        "categories:performance": ["error", { "minScore": 0.8 }],
+        "categories:accessibility": ["error", { "minScore": 0.9 }],
+        "categories:best-practices": ["error", { "minScore": 0.8 }],
+        "categories:seo": ["error", { minScore: 0.8 }]
+      }
+    },
+    "upload": {
+      "target": "temporary-public-storage"
+    }
+  }
+}

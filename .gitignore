@@ -3,6 +3,9 @@ dist/
 # generated types
 .astro/
 
+# project docs (not for deployment)
+IMPLEMENTATION_PLAN.md
+
 # dependencies
 node_modules/
 

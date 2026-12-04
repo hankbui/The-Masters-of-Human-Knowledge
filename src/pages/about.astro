@@ -1,0 +1,252 @@
+---
+/**
+ * THE MASTERS OF HUMAN KNOWLEDGE — About Page
+ * Project vision, methodology, research standards, and contribution guide
+ */
+
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="About — THE MASTERS OF HUMAN KNOWLEDGE"
+  description="Learn about the project vision, research methodology, content standards, and how to contribute to this open knowledge infrastructure."
+>
+  <section class="py-12 lg:py-16" aria-labelledby="about-title">
+    <div class="container mx-auto px-4 max-w-4xl">
+      <header class="text-center mb-12 lg:mb-16">
+        <h1 id="about-title" class="font-display font-semibold text-4xl lg:text-5xl text-text-primary mb-4">
+          About This Project
+        </h1>
+        <p class="text-lg lg:text-xl text-text-secondary max-w-3xl mx-auto">
+          THE MASTERS OF HUMAN KNOWLEDGE is an open knowledge infrastructure — not just a website, but a structured, interconnected digital library designed to grow for decades.
+        </p>
+      </header>
+
+      <!-- Vision -->
+      <section class="mb-12 lg:mb-16" aria-labelledby="vision-heading">
+        <h2 id="vision-heading" class="font-display font-semibold text-2xl lg:text-3xl text-text-primary mb-6 flex items-center gap-3">
+          <span class="w-2 h-8 bg-accent-primary rounded-full"></span>
+          Vision & Purpose
+        </h2>
+        <div class="prose prose-lg max-w-none text-text-secondary">
+          <p class="mb-4">
+            Every great thinker has a body of knowledge. Every book contains ideas. Every idea belongs to one or more fields. Every school of thought connects multiple thinkers. Every thinker may influence, challenge, or build upon another thinker.
+          </p>
+          <p class="mb-4">
+            This platform makes these relationships discoverable. It helps you move naturally from a field to a thinker, from a thinker to their books, from books to ideas, and from ideas to other thinkers.
+          </p>
+          <p class="mb-4">
+            Unlike a typical book review site or author directory, this is a <strong>Knowledge Infrastructure</strong> — a structured, extensible foundation that can grow to contain thousands of masters, tens of thousands of books, and extensive interconnected knowledge across all domains of human inquiry.
+          </p>
+        </div>
+      </section>
+
+      <!-- What Makes This Different -->
+      <section class="mb-12 lg:mb-16" aria-labelledby="different-heading">
+        <h2 id="different-heading" class="font-display font-semibold text-2xl lg:text-3xl text-text-primary mb-6 flex items-center gap-3">
+          <span class="w-2 h-8 bg-accent-primary rounded-full"></span>
+          What Makes This Different
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <article class="p-6 bg-bg-card border border-border-secondary rounded-xl">
+            <h3 class="font-display font-semibold text-xl text-text-primary mb-3">Relationship-First</h3>
+            <p class="text-text-secondary">Masters, books, fields, schools, and concepts are first-class entities with explicit typed relationships — not just tags or categories.</p>
+          </article>
+          <article class="p-6 bg-bg-card border border-border-secondary rounded-xl">
+            <h3 class="font-display font-semibold text-xl text-text-primary mb-3">Sales Data with Integrity</h3>
+            <p class="text-text-secondary">Book sales distinguish between reported copies sold, estimated copies, copies printed, copies distributed, and publisher-reported figures — every number has a source and methodology.</p>
+          </article>
+          <article class="p-6 bg-bg-card border border-border-secondary rounded-xl">
+            <h3 class="font-display font-semibold text-xl text-text-primary mb-3">Credibility Tiers</h3>
+            <p class="text-text-secondary">Thinkers are classified by epistemic credibility: Foundational Thinkers, Academic Researchers, Practical Masters, and Popular Thought Leaders — preventing false equivalence.</p>
+          </article>
+          <article class="p-6 bg-bg-card border border-border-secondary rounded-xl">
+            <h3 class="font-display font-semibold text-xl text-text-primary mb-3">Verification Status</h3>
+            <p class="text-text-secondary">Every claim is tagged: Verified, Scholarly Interpretation, Editorial Opinion, Disputed, Estimated, or Unknown — so you know what's solid and what's not.</p>
+          </article>
+          <article class="p-6 bg-bg-card border border-border-secondary rounded-xl">
+            <h3 class="font-display font-semibold text-xl text-text-primary mb-3">Global & Historical</h3>
+            <p class="text-text-secondary">Covers Ancient Greece, China, India, Persia, Islamic Golden Age, Medieval Europe, Renaissance, Enlightenment, Modern Europe, North America, Japan, Vietnam, and more.</p>
+          </article>
+          <article class="p-6 bg-bg-card border border-border-secondary rounded-xl">
+            <h3 class="font-display font-semibold text-xl text-text-primary mb-3">Open Source & Community-Driven</h3>
+            <p class="text-text-secondary">Built for community contribution from day one. Anyone can submit new masters, books, corrections, and sources via GitHub.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Research Standards -->
+      <section class="mb-12 lg:mb-16" aria-labelledby="standards-heading">
+        <h2 id="standards-heading" class="font-display font-semibold text-2xl lg:text-3xl text-text-primary mb-6 flex items-center gap-3">
+          <span class="w-2 h-8 bg-accent-primary rounded-full"></span>
+          Research & Content Standards
+        </h2>
+        <div class="prose prose-lg max-w-none text-text-secondary">
+          <h3 class="font-display font-semibold text-xl text-text-primary mb-3">Credible Sources</h3>
+          <p class="mb-4">We use university publications, academic books, scholarly journals, reputable publishers, institutional biographies, original publications, official author websites, and verified interviews.</p>
+
+          <h3 class="font-display font-semibold text-xl text-text-primary mb-3">Clear Distinctions</h3>
+          <ul class="list-disc list-inside space-y-2 mb-4">
+            <li><strong>Verified facts</strong> — Confirmed by multiple credible sources</li>
+            <li><strong>Scholarly interpretations</strong> — Academic consensus or significant scholarly views</li>
+            <li><strong>Editorial opinions</strong> — Platform curator assessments</li>
+            <li><strong>Disputed claims</strong> — Contested by credible authorities</li>
+            <li><strong>Estimated figures</strong> — Reasonable approximations with methodology</li>
+            <li><strong>Unknown/Undisclosed</strong> — Explicitly labeled when data is unavailable</li>
+          </ul>
+
+          <h3 class="font-display font-semibold text-xl text-text-primary mb-3">What We Never Do</h3>
+          <ul class="list-disc list-inside space-y-2 mb-4">
+            <li>Invent book sales figures</li>
+            <li>Confuse print runs with actual sales</li>
+            <li>Assume every edition shares the same sales count</li>
+            <li>Fabricate biographical facts, relationships, or publication dates</li>
+            <li>Attribute quotes without verification</li>
+            <li>Treat popular self-help authors as equivalent to foundational academic researchers</li>
+          </ul>
+
+          <h3 class="font-display font-semibold text-xl text-text-primary mb-3">Intellectual Honesty</h3>
+          <p class="mb-4">We allow intellectual criticism and historical context. For example: Carl Jung's influence on psychology is immense, but not all his theories are confirmed by modern science. Napoleon Hill shaped self-help culture, but his historical claims need verification. Andrew Huberman shares neuroscience research, but not all health advice carries equal evidence.</p>
+        </div>
+      </section>
+
+      <!-- Technical Architecture -->
+      <section class="mb-12 lg:mb-16" aria-labelledby="tech-heading">
+        <h2 id="tech-heading" class="font-display font-semibold text-2xl lg:text-3xl text-text-primary mb-6 flex items-center gap-3">
+          <span class="w-2 h-8 bg-accent-primary rounded-full"></span>
+          Technical Architecture
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <article class="p-6 bg-bg-card border border-border-secondary rounded-xl">
+            <h3 class="font-display font-semibold text-xl text-text-primary mb-3">Stack</h3>
+            <ul class="space-y-2 text-text-secondary">
+              <li><strong>Framework:</strong> Astro (static-first, content collections)</li>
+              <li><strong>Language:</strong> TypeScript (strict mode)</li>
+              <li><strong>Styling:</strong> Tailwind CSS v4 (design tokens, dark mode)</li>
+              <li><strong>Interactivity:</strong> React islands (Cytoscape.js for graph)</li>
+              <li><strong>Content:</strong> MDX with Zod validation</li>
+              <li><strong>Search:</strong> Pagefind (client-side, zero-config)</li>
+              <li><strong>Deploy:</strong> GitHub Pages via Actions</li>
+            </ul>
+          </article>
+          <article class="p-6 bg-bg-card border border-border-secondary rounded-xl">
+            <h3 class="font-display font-semibold text-xl text-text-primary mb-3">Data Model</h3>
+            <ul class="space-y-2 text-text-secondary">
+              <li>Normalized, interconnected entities</li>
+              <li>Stable IDs and slugs</li>
+              <li>Explicit many-to-many relationships</li>
+              <li>Separate content from presentation</li>
+              <li>Source provenance on every entity</li>
+              <li>Extensible for multilingual content</li>
+            </ul>
+          </article>
+          <article class="p-6 bg-bg-card border border-border-secondary rounded-xl">
+            <h3 class="font-display font-semibold text-xl text-text-primary mb-3">Quality Gates</h3>
+            <ul class="space-y-2 text-text-secondary">
+              <li>TypeScript compilation</li>
+              <li>Build verification</li>
+              <li>Content schema validation</li>
+              <li>Broken link checking</li>
+              <li>SEO metadata completeness</li>
+              <li>Accessibility audit (axe-core)</li>
+              <li>Performance budgets (Lighthouse CI)</li>
+            </ul>
+          </article>
+          <article class="p-6 bg-bg-card border border-border-secondary rounded-xl">
+            <h3 class="font-display font-semibold text-xl text-text-primary mb-3">Design System</h3>
+            <ul class="space-y-2 text-text-secondary">
+              <li>Centralized design tokens (CSS custom properties)</li>
+              <li>Light & Dark themes</li>
+              <li>Editorial serif + readable sans-serif</li>
+              <li>Modular type scale (1.25 ratio)</li>
+              <li>4px spacing base</li>
+              <li>Layered neutral shadows</li>
+              <li>Responsive: mobile-first to 1440px+</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- Roadmap -->
+      <section class="mb-12 lg:mb-16" aria-labelledby="roadmap-heading">
+        <h2 id="roadmap-heading" class="font-display font-semibold text-2xl lg:text-3xl text-text-primary mb-6 flex items-center gap-3">
+          <span class="w-2 h-8 bg-accent-primary rounded-full"></span>
+          Roadmap
+        </h2>
+        <div class="space-y-4">
+          {[
+            { phase: 'Phase 1 (Current)', title: 'Core Platform', items: ['Fields, Masters, Books, Schools directories', 'Master profiles, Book detail pages', 'Global search, filtering, sorting', 'Responsive design, dark mode', 'GitHub Pages deployment'] },
+            { phase: 'Phase 2', title: 'Advanced Features', items: ['Knowledge Graph visualization', 'Historical Timeline', 'Collections & Reading Paths', 'Compare Masters / Compare Books', 'Related Ideas discovery'] },
+            { phase: 'Phase 3', title: 'Community & Scale', items: ['Contribution workflow & review', 'Personal library & reading progress', 'AI Knowledge Assistant (RAG)', 'Multilingual content support', 'API for external integrations'] },
+            { phase: 'Phase 4', title: 'Long-term Vision', items: ['Mobile apps (iOS/Android)', 'Institutional partnerships', 'Educational integrations', 'Knowledge graph embed widget', 'Decentralized content storage'] },
+          ].map(phase => (
+            <article class="p-6 bg-bg-card border border-border-secondary rounded-xl">
+              <div class="flex items-baseline gap-3 mb-3">
+                <span class="px-3 py-1 text-sm font-medium bg-accent-subtle/30 text-accent-primary border border-accent-subtle rounded-full">{phase.phase}</span>
+                <h3 class="font-display font-semibold text-xl text-text-primary">{phase.title}</h3>
+              </div>
+              <ul class="space-y-1.5 text-text-secondary">
+                {phase.items.map(item => <li key={item} class="flex items-center gap-2"><svg class="w-4 h-4 text-accent-primary flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>{item}</li>)}
+              </ul>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <!-- Contribute -->
+      <section class="mb-12 lg:mb-16" aria-labelledby="contribute-heading">
+        <h2 id="contribute-heading" class="font-display font-semibold text-2xl lg:text-3xl text-text-primary mb-6 flex items-center gap-3">
+          <span class="w-2 h-8 bg-accent-primary rounded-full"></span>
+          Contribute
+        </h2>
+        <div class="prose prose-lg max-w-none text-text-secondary">
+          <p class="mb-4">This is an open project. We welcome contributions of:</p>
+          <ul class="list-disc list-inside space-y-2 mb-6">
+            <li><strong>New Masters</strong> — Thinkers from any tradition, era, or domain</li>
+            <li><strong>New Books</strong> — With editions, sales data, and summaries</li>
+            <li><strong>Corrections</strong> — Fix errors, update verification status, add sources</li>
+            <li><strong>New Fields/Schools</strong> — Expand the taxonomy</li>
+            <li><strong>Relationships</strong> — Document intellectual connections with sources</li>
+            <li><strong>Translations</strong> — Multilingual content support</li>
+          </ul>
+
+          <div class="bg-bg-card border border-border-secondary rounded-xl p-6">
+            <h3 class="font-display font-semibold text-xl text-text-primary mb-4">How to Contribute</h3>
+            <ol class="list-decimal list-inside space-y-3 text-text-secondary">
+              <li>Fork the <a href="https://github.com/hankbui/The-Masters-of-Human-Knowledge" target="_blank" rel="noopener noreferrer" class="text-accent-primary hover:underline">GitHub repository</a></li>
+              <li>Add content as MDX files in <code>src/content/</code> following the schemas</li>
+              <li>Run <code>npm run build</code> to validate</li>
+              <li>Submit a Pull Request with sources cited</li>
+              <li>Community review & merge</li>
+            </ol>
+            <p class="mt-4 text-sm text-text-muted">See <a href="/contributing" class="text-accent-primary hover:underline">CONTRIBUTING.md</a> for detailed guidelines, schema references, and examples.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- License & Credits -->
+      <section class="border-t border-border-secondary pt-10" aria-labelledby="license-heading">
+        <h2 id="license-heading" class="font-display font-semibold text-2xl text-text-primary mb-6">License & Credits</h2>
+        <div class="prose prose-lg max-w-none text-text-secondary">
+          <h3 class="font-display font-semibold text-xl text-text-primary mb-3">Content License</h3>
+          <p class="mb-4">Original content (summaries, descriptions, curated paths) is licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer" class="text-accent-primary hover:underline">CC BY 4.0</a>. Structured data (entity records, relationships) is dedicated to the public domain via <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer" class="text-accent-primary hover:underline">CC0 1.0</a>.</p>
+
+          <h3 class="font-display font-semibold text-xl text-text-primary mb-3">Code License</h3>
+          <p class="mb-4">Source code is licensed under <a href="https://opensource.org/licenses/MIT" target="_blank" rel="noopener noreferrer" class="text-accent-primary hover:underline">MIT License</a>.</p>
+
+          <h3 class="font-display font-semibold text-xl text-text-primary mb-3">Third-Party Resources</h3>
+          <ul class="list-disc list-inside space-y-2 mb-4">
+            <li>Fonts: <a href="https://fonts.google.com/specimen/Cormorant+Garamond" target="_blank" rel="noopener noreferrer" class="text-accent-primary hover:underline">Cormorant Garamond</a> (SIL OFL), <a href="https://fonts.google.com/specimen/Inter" target="_blank" rel="noopener noreferrer" class="text-accent-primary hover:underline">Inter</a> (SIL OFL), <a href="https://fonts.google.com/specimen/JetBrains+Mono" target="_blank" rel="noopener noreferrer" class="text-accent-primary hover:underline">JetBrains Mono</a> (SIL OFL)</li>
+            <li>Icons: Custom SVG, Heroicons (MIT)</li>
+            <li>Graph: Cytoscape.js (MIT), Dagre (MIT)</li>
+            <li>Search: Pagefind (Apache 2.0)</li>
+            <li>Images: Placeholder portraits from public domain / Wikimedia Commons; book covers under fair use for identification</li>
+          </ul>
+
+          <h3 class="font-display font-semibold text-xl text-text-primary mb-3">Acknowledgments</h3>
+          <p>Inspired by the vision of interconnected knowledge from projects like Wikipedia, Goodreads, Are.na, The Great Books, and the intellectual traditions of Mortimer Adler's Syntopicon, Vannevar Bush's Memex, and Ted Nelson's Xanadu.</p>
+        </div>
+      </section>
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,271 @@
+[
+  {
+    "id": "essential-psychology-books",
+    "slug": "essential-psychology-books",
+    "title": "Essential Psychology Books",
+    "subtitle": "50 Foundational Works for Understanding the Human Mind",
+    "description": "A curated reading path through the most important books in psychology — from Freud and Jung to Kahneman and Clear. Organized from foundational classics to modern applications, this collection guides you from core theories to practical wisdom.",
+    "curator": "The Masters Editorial Team",
+    "selectionCriteria": "Books selected for: 1) Foundational impact on the field, 2) Enduring relevance and citation frequency, 3) Accessibility for serious general readers, 4) Representation of major schools (psychoanalysis, behaviorism, humanistic, cognitive, positive, evolutionary), 5) Balance of theory and application. Excludes purely academic textbooks and pop-psychology without evidence base.",
+    "bookIds": [
+      "the-interpretation-of-dreams",
+      "man-and-his-symbols",
+      "psychological-types",
+      "the-ego-and-the-id",
+      "civilization-and-its-discontents",
+      "beyond-the-pleasure-principle",
+      "on-becoming-a-person",
+      "motivation-and-personality",
+      "mans-search-for-meaning",
+      "thinking-fast-and-slow",
+      "emotional-intelligence",
+      "authentic-happiness",
+      "flow",
+      "influence",
+      "atomic-habits",
+      "the-power-of-habit",
+      "mindset",
+      "grit",
+      "quiet",
+      "the-body-keeps-the-score",
+      "the-genes-of-personality",
+      "the-social-animal",
+      "predictably-irrational",
+      "nudge",
+      "stumbling-on-happiness",
+      "the-happiness-hypothesis",
+      "self-compassion",
+      "radical-acceptance",
+      "the-gifts-of-imperfection",
+      "daring-greatly"
+    ],
+    "readingOrder": [
+      {
+        "bookId": "the-interpretation-of-dreams",
+        "order": 1,
+        "reason": "Foundational text of psychoanalysis; introduces the unconscious and dream interpretation — essential for understanding depth psychology.",
+        "isOptional": false,
+        "estimatedTimeHours": 8
+      },
+      {
+        "bookId": "the-ego-and-the-id",
+        "order": 2,
+        "reason": "Freud's structural model (id, ego, superego) — the framework that dominated 20th-century psychiatry.",
+        "isOptional": false,
+        "estimatedTimeHours": 4
+      },
+      {
+        "bookId": "man-and-his-symbols",
+        "order": 3,
+        "reason": "Jung's accessible introduction to analytical psychology — collective unconscious, archetypes, individuation.",
+        "isOptional": false,
+        "estimatedTimeHours": 8
+      },
+      {
+        "bookId": "psychological-types",
+        "order": 4,
+        "reason": "Jung's theory of extraversion/introversion and four functions — basis for MBTI and modern personality theory.",
+        "isOptional": true,
+        "estimatedTimeHours": 10
+      },
+      {
+        "bookId": "on-becoming-a-person",
+        "order": 5,
+        "reason": "Rogers' humanistic therapy — client-centered approach, unconditional positive regard, the actualizing tendency.",
+        "isOptional": false,
+        "estimatedTimeHours": 6
+      },
+      {
+        "bookId": "motivation-and-personality",
+        "order": 6,
+        "reason": "Maslow's hierarchy of needs and self-actualization theory — foundation of humanistic psychology.",
+        "isOptional": false,
+        "estimatedTimeHours": 6
+      },
+      {
+        "bookId": "mans-search-for-meaning",
+        "order": 7,
+        "reason": "Frankl's logotherapy — meaning as primary motivational force, survival in concentration camps.",
+        "isOptional": false,
+        "estimatedTimeHours": 4
+      },
+      {
+        "bookId": "thinking-fast-and-slow",
+        "order": 8,
+        "reason": "Kahneman's dual-process theory — System 1/System 2, cognitive biases, behavioral economics foundation.",
+        "isOptional": false,
+        "estimatedTimeHours": 10
+      },
+      {
+        "bookId": "influence",
+        "order": 9,
+        "reason": "Cialdini's six principles of persuasion — essential for understanding social influence and decision-making.",
+        "isOptional": false,
+        "estimatedTimeHours": 6
+      },
+      {
+        "bookId": "emotional-intelligence",
+        "order": 10,
+        "reason": "Goleman's popularization of EQ — self-awareness, self-regulation, empathy, social skills.",
+        "isOptional": false,
+        "estimatedTimeHours": 6
+      },
+      {
+        "bookId": "authentic-happiness",
+        "order": 11,
+        "reason": "Seligman's positive psychology — learned optimism, signature strengths, PERMA model.",
+        "isOptional": false,
+        "estimatedTimeHours": 6
+      },
+      {
+        "bookId": "flow",
+        "order": 12,
+        "reason": "Csikszentmihalyi's optimal experience research — conditions for deep engagement and meaning.",
+        "isOptional": true,
+        "estimatedTimeHours": 8
+      },
+      {
+        "bookId": "atomic-habits",
+        "order": 13,
+        "reason": "Clear's behavioral framework — four laws, identity-based habits, practical habit engineering.",
+        "isOptional": false,
+        "estimatedTimeHours": 5
+      },
+      {
+        "bookId": "the-power-of-habit",
+        "order": 14,
+        "reason": "Duhigg's habit loop (cue, routine, reward) — neuroscience of habit formation and organizational change.",
+        "isOptional": false,
+        "estimatedTimeHours": 6
+      },
+      {
+        "bookId": "mindset",
+        "order": 15,
+        "reason": "Dweck's growth vs. fixed mindset — implications for learning, parenting, leadership.",
+        "isOptional": false,
+        "estimatedTimeHours": 5
+      },
+      {
+        "bookId": "grit",
+        "order": 16,
+        "reason": "Duckworth's passion and perseverance research — talent vs. effort, deliberate practice.",
+        "isOptional": false,
+        "estimatedTimeHours": 5
+      },
+      {
+        "bookId": "the-body-keeps-the-score",
+        "order": 17,
+        "reason": "van der Kolk's trauma neuroscience — body-based approaches to healing PTSD and complex trauma.",
+        "isOptional": false,
+        "estimatedTimeHours": 10
+      },
+      {
+        "bookId": "the-genes-of-personality",
+        "order": 18,
+        "reason": "Plomin's behavioral genetics — DNA, heritability, nature-nurture beyond simplistic dichotomies.",
+        "isOptional": true,
+        "estimatedTimeHours": 8
+      },
+      {
+        "bookId": "predictably-irrational",
+        "order": 19,
+        "reason": "Ariely's behavioral economics — systematic irrationality in decisions, market implications.",
+        "isOptional": false,
+        "estimatedTimeHours": 6
+      },
+      {
+        "bookId": "nudge",
+        "order": 20,
+        "reason": "Thaler & Sunstein's choice architecture — libertarian paternalism, policy applications.",
+        "isOptional": true,
+        "estimatedTimeHours": 6
+      },
+      {
+        "bookId": "stumbling-on-happiness",
+        "order": 21,
+        "reason": "Gilbert's affective forecasting errors — why we mispredict what makes us happy.",
+        "isOptional": true,
+        "estimatedTimeHours": 6
+      },
+      {
+        "bookId": "the-happiness-hypothesis",
+        "order": 22,
+        "reason": "Haidt's ancient wisdom meets modern science — 10 great ideas from philosophy and psychology.",
+        "isOptional": false,
+        "estimatedTimeHours": 7
+      },
+      {
+        "bookId": "self-compassion",
+        "order": 23,
+        "reason": "Neff's research on kindness to oneself vs. self-criticism — three components, clinical applications.",
+        "isOptional": false,
+        "estimatedTimeHours": 5
+      },
+      {
+        "bookId": "radical-acceptance",
+        "order": 24,
+        "reason": "Brach's Buddhist psychology meets Western therapy — mindfulness, compassion, radical acceptance.",
+        "isOptional": true,
+        "estimatedTimeHours": 6
+      },
+      {
+        "bookId": "the-gifts-of-imperfection",
+        "order": 25,
+        "reason": "Brown's shame/vulnerability research — wholehearted living, courage, connection.",
+        "isOptional": false,
+        "estimatedTimeHours": 5
+      },
+      {
+        "bookId": "daring-greatly",
+        "order": 26,
+        "reason": "Brown's vulnerability as courage — shame resilience, daring leadership, cultural change.",
+        "isOptional": true,
+        "estimatedTimeHours": 6
+      }
+    ],
+    "difficultyLevel": "intermediate",
+    "estimatedReadingTimeHours": 165,
+    "prerequisites": [
+      "Basic familiarity with scientific thinking",
+      "Willingness to engage with challenging ideas about human nature",
+      "Openness to multiple theoretical perspectives"
+    ],
+    "learningObjectives": [
+      "Understand the major schools of psychology and their historical development",
+      "Recognize key concepts: unconscious, conditioning, cognition, self-actualization, bias, trauma, habit",
+      "Evaluate psychological claims critically using evidence standards",
+      "Apply psychological insights to personal growth, relationships, and decision-making",
+      "Appreciate the diversity of human experience across cultures and contexts"
+    ],
+    "fieldIds": [
+      "psychology",
+      "self-development",
+      "neuroscience",
+      "behavioral-psychology",
+      "cognitive-psychology",
+      "positive-psychology"
+    ],
+    "schoolIds": [
+      "psychoanalysis",
+      "analytical-psychology",
+      "humanistic-psychology",
+      "behavioral-psychology",
+      "cognitive-psychology",
+      "positive-psychology"
+    ],
+    "tags": [
+      "reading-path",
+      "curated",
+      "foundational",
+      "comprehensive",
+      "psychology",
+      "self-improvement",
+      "evidence-based"
+    ],
+    "verificationStatus": "verified",
+    "createdAt": "2024-01-15T00:00:00Z",
+    "updatedAt": "2024-12-04T00:00:00Z",
+    "version": 1,
+    "body": ""
+  }
+]

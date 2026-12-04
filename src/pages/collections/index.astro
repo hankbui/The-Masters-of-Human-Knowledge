@@ -1,0 +1,127 @@
+---
+/**
+ * THE MASTERS OF HUMAN KNOWLEDGE — Collections & Reading Paths
+ * Curated collections of essential books organized by topic and difficulty
+ */
+
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection } from "../../data/loaders.js";
+
+const collections = await getCollection('collections');
+const books = await getCollection('books');
+const fields = await getCollection('fields');
+
+// Sort by book count
+collections.sort((a, b) => b.readingOrder.length - a.data.readingOrder.length);
+---
+
+<BaseLayout
+  title="Collections & Reading Paths"
+  description="Discover curated reading paths through essential books. Each collection is organized by topic, difficulty, and recommended reading order — from beginner to advanced."
+>
+  <section class="py-8 lg:py-12" aria-labelledby="collections-title">
+    <div class="container mx-auto px-4">
+      <header class="text-center mb-12 lg:mb-16">
+        <h1 id="collections-title" class="font-display font-semibold text-4xl lg:text-5xl text-text-primary mb-4">
+          Collections & Reading Paths
+        </h1>
+        <p class="text-lg lg:text-xl text-text-secondary max-w-3xl mx-auto">
+          {collections.length} curated journeys through the essential books of human knowledge. Each path guides you from foundations to mastery.
+        </p>
+      </header>
+
+      <!-- Difficulty Filter -->
+      <div class="flex flex-wrap justify-center gap-2 mb-10" role="group" aria-label="Filter by difficulty">
+        {['all', 'beginner', 'intermediate', 'advanced'].map(diff => (
+          <a
+            key={diff}
+            href={`/collections/${diff === 'all' ? '' : `?difficulty=${diff}`}`}
+            class={`px-4 py-2 text-sm font-medium rounded-lg transition-colors ${
+              !Astro.url.searchParams.get('difficulty') && diff === 'all'
+                ? 'bg-accent-primary text-bg-primary'
+                : Astro.url.searchParams.get('difficulty') === diff
+                ? 'bg-accent-primary text-bg-primary'
+                : 'bg-bg-tertiary text-text-secondary hover:text-text-primary hover:border-accent-primary border border-border-secondary'
+            }`}
+          >
+            {diff.charAt(0).toUpperCase() + diff.slice(1)}
+          </a>
+        ))}
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        {collections.map(collection => {
+          const difficulty = collection.difficultyLevel;
+          const bookCount = collection.readingOrder.length;
+          const estimatedHours = collection.estimatedReadingTimeHours || bookCount * 4;
+          const firstBooks = collection.readingOrder.slice(0, 3).map(ro => books.find(b => b.id === ro.bookId)).filter(Boolean);
+
+          return (
+            <article key={collection.slug} class="p-6 lg:p-8 bg-bg-card border border-border-secondary rounded-xl hover:border-accent-primary/50 hover:shadow-lg transition-all duration-300">
+              <div class="flex items-start gap-4 mb-6">
+                <div class="shrink-0 w-14 h-14 rounded-xl bg-accent-subtle/30 flex items-center justify-center">
+                  <svg class="w-7 h-7 text-accent-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+                  </svg>
+                </div>
+                <div>
+                  {collection.subtitle && <p class="text-sm text-accent-primary font-medium mb-1">{collection.subtitle}</p>}
+                  <h2 class="font-display font-semibold text-xl lg:text-2xl text-text-primary mb-2">
+                    <a href={`/collections/${collection.slug}/`} class="hover:text-accent-primary transition-colors">{collection.title}</a>
+                  </h2>
+                  {collection.curator && <p class="text-sm text-text-muted mb-2">Curated by {collection.curator}</p>}
+                </div>
+              </div>
+
+              <p class="text-text-secondary mb-5 line-clamp-3">{collection.description}</p>
+
+              <!-- Stats -->
+              <div class="flex flex-wrap items-center gap-4 text-sm text-text-muted mb-5 border-t border-border-secondary pt-4">
+                <span class="flex items-center gap-1">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H5M10 3h4a2 2 0 012 2v14a2 2 0 01-2 2h-4a2 2 0 01-2-2V5a2 2 0 012-2z" /></svg>
+                  {bookCount} books
+                </span>
+                <span class="flex items-center gap-1">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                  ~{estimatedHours}h
+                </span>
+                <span class="px-2 py-0.5 bg-bg-tertiary rounded capitalize">{difficulty}</span>
+              </div>
+
+              <!-- First 3 Books Preview -->
+              {firstBooks.length > 0 && (
+                <div class="space-y-2 mb-5 border-t border-border-secondary pt-4">
+                  <p class="text-xs text-text-muted mb-2">Starting with:</p>
+                  <div class="flex flex-wrap gap-2">
+                    {firstBooks.map((book, i) => (
+                      <span key={book.slug} class="px-2 py-1 text-xs bg-bg-tertiary text-text-secondary border border-border-secondary rounded">{i + 1}. {book.title}</span>
+                    ))}
+                  </div>
+                </div>
+              )}
+
+              <div class="flex items-center gap-3">
+                <a href={`/collections/${collection.slug}/`} class="flex-1 px-4 py-2.5 bg-text-primary text-bg-primary font-medium rounded-lg text-center hover:bg-text-secondary transition-colors">
+                  Start Reading Path
+                </a>
+                <a href={`/collections/${collection.slug}/`} class="px-4 py-2.5 border border-border-secondary text-text-secondary font-medium rounded-lg hover:border-accent-primary hover:text-accent-primary transition-colors whitespace-nowrap">
+                  View Details
+                </a>
+              </div>
+            </article>
+          );
+        })}
+      </div>
+
+      {collections.length === 0 && (
+        <div class="text-center py-16">
+          <svg class="w-16 h-16 mx-auto text-text-muted/50 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H5M10 3h4a2 2 0 012 2v14a2 2 0 01-2 2h-4a2 2 0 01-2-2V5a2 2 0 012-2z" />
+          </svg>
+          <h2 class="font-display font-semibold text-xl text-text-primary mb-2">No collections yet</h2>
+          <p class="text-text-secondary mb-6">Curated reading paths will appear here.</p>
+        </div>
+      )}
+    </div>
+  </section>
+</BaseLayout>

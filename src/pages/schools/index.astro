@@ -1,0 +1,96 @@
+---
+/**
+ * THE MASTERS OF HUMAN KNOWLEDGE — Schools of Thought Directory
+ * Encyclopedia of intellectual movements and schools
+ */
+
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection } from "../../data/loaders.js";
+
+const schools = await getCollection('schools');
+const fields = await getCollection('fields');
+const masters = await getCollection('masters');
+
+// Group schools by field
+const schoolsByField = new Map<string, typeof schools>();
+schools.forEach(school => {
+  school.fieldIds.forEach(fid => {
+    if (!schoolsByField.has(fid)) schoolsByField.set(fid, []);
+    schoolsByField.get(fid)!.push(school);
+  });
+});
+
+// Sort fields by school count
+const sortedFields = [...fields].sort((a, b) => (schoolsByField.get(b.id)?.length || 0) - (schoolsByField.get(a.id)?.length || 0));
+---
+
+<BaseLayout
+  title="Schools of Thought"
+  description="Explore the major intellectual movements and schools that have shaped human knowledge across philosophy, psychology, science, economics, and more."
+>
+  <section class="py-8 lg:py-12" aria-labelledby="schools-title">
+    <div class="container mx-auto px-4">
+      <header class="text-center mb-12 lg:mb-16">
+        <h1 id="schools-title" class="font-display font-semibold text-4xl lg:text-5xl text-text-primary mb-4">
+          Schools of Thought
+        </h1>
+        <p class="text-lg lg:text-xl text-text-secondary max-w-3xl mx-auto">
+          {schools.length} intellectual movements and traditions — from Stoicism to Analytical Psychology, from Keynesian Economics to Existentialism.
+        </p>
+      </header>
+
+      {sortedFields.map(field => {
+        const fieldSchools = schoolsByField.get(field.id) || [];
+        if (fieldSchools.length === 0) return null;
+
+        return (
+          <section key={field.id} class="mb-16 lg:mb-20" aria-labelledby={`${field.id}-heading`}>
+            <h2 id={`${field.id}-heading`} class="font-display font-semibold text-2xl lg:text-3xl text-text-primary mb-6 flex items-center gap-3">
+              <span class="text-accent-primary font-ui font-medium text-lg">{field.name.charAt(0)}</span>
+              <span>{field.name}</span>
+              <span class="text-sm font-normal text-text-muted bg-bg-tertiary px-2 py-0.5 rounded">{fieldSchools.length} schools</span>
+            </h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+              {fieldSchools.map(school => (
+                <article class="p-6 bg-bg-card border border-border-secondary rounded-xl hover:border-accent-primary/50 hover:shadow-lg transition-all duration-300">
+                  <h3 class="font-display font-semibold text-lg text-text-primary mb-2">
+                    <a href={`/schools/${school.slug}/`} class="hover:text-accent-primary transition-colors">{school.name}</a>
+                  </h3>
+                  <p class="text-sm text-text-secondary mb-3 line-clamp-2">{school.description}</p>
+
+                  <div class="flex flex-wrap gap-2 text-xs text-text-muted mb-3">
+                    {school.founderIds.slice(0, 2).map(fid => {
+                      const founder = masters.find(m => m.id === fid);
+                      return founder ? (
+                        <a key={fid} href={`/masters/${founder.slug}/`} class="px-2 py-0.5 bg-bg-tertiary rounded hover:text-accent-primary transition-colors">{founder.name}</a>
+                      ) : (
+                        <span key={fid} class="px-2 py-0.5 bg-bg-tertiary rounded">{fid}</span>
+                      );
+                    })}
+                  </div>
+
+                  <div class="flex items-center gap-4 text-xs text-text-muted border-t border-border-secondary pt-3">
+                    <span>{school.majorThinkerIds.length} key thinkers</span>
+                    <span>{school.corePrinciples.length} principles</span>
+                    <span>{school.competingSchoolIds.length} competing schools</span>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </section>
+        );
+      })}
+
+      <!-- All Schools Link -->
+      <div class="text-center mt-8 pt-8 border-t border-border-secondary">
+        <p class="text-text-secondary mb-4">{schools.length} schools total across {fields.length} fields</p>
+        <a href="/search?type=schools" class="inline-flex items-center gap-2 px-6 py-3 border-2 border-border-primary text-text-primary font-medium rounded-lg hover:bg-bg-tertiary transition-colors">
+          Browse All Schools
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,134 @@
+---
+/**
+ * THE MASTERS OF HUMAN KNOWLEDGE — Fields Directory
+ * All knowledge categories organized by meta-categories
+ */
+
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection } from "../../data/loaders.js";
+
+const fields = await getCollection('fields');
+
+// Meta-categories from howto.md
+const metaCategories = [
+  {
+    id: 'human-mind',
+    label: 'A. Human & Mind',
+    fields: ['psychology', 'self-development', 'human-behavior', 'emotional-intelligence', 'neuroscience', 'spirituality', 'philosophy-of-mind', 'consciousness', 'cognitive-psychology', 'behavioral-psychology', 'psychoanalysis', 'analytical-psychology'],
+  },
+  {
+    id: 'business-wealth',
+    label: 'B. Business & Wealth',
+    fields: ['business', 'entrepreneurship', 'leadership', 'management', 'strategy', 'finance', 'value-investing', 'economics', 'marketing', 'sales', 'negotiation', 'branding', 'organizational-psychology'],
+  },
+  {
+    id: 'science-mathematics',
+    label: 'C. Knowledge & Science',
+    fields: ['physics', 'mathematics', 'biology', 'chemistry', 'astronomy', 'neuroscience', 'evolution', 'genetics', 'scientific-thinking'],
+  },
+  {
+    id: 'society-civilization',
+    label: 'D. Strategy & Society',
+    fields: ['history', 'sociology', 'anthropology', 'politics', 'geopolitics', 'military-strategy', 'civilization-studies', 'religion-studies', 'cultural-studies'],
+  },
+  {
+    id: 'education-learning',
+    label: 'E. Education & Learning',
+    fields: ['education', 'learning-science', 'cognitive-development', 'memory', 'critical-thinking', 'intellectual-development', 'reading-methods'],
+  },
+  {
+    id: 'creativity-arts',
+    label: 'F. Creativity & Arts',
+    fields: ['literature', 'writing', 'poetry', 'music', 'visual-arts', 'architecture', 'design', 'creativity', 'storytelling'],
+  },
+  {
+    id: 'life-performance',
+    label: 'G. Life & Performance',
+    fields: ['productivity', 'time-management', 'habits', 'health', 'fitness', 'nutrition', 'longevity', 'communication', 'public-speaking'],
+  },
+  {
+    id: 'technology-future',
+    label: 'H. Technology & Future',
+    fields: ['computer-science', 'artificial-intelligence', 'machine-learning', 'robotics', 'engineering', 'information-theory', 'future-studies', 'innovation'],
+  },
+];
+
+// Helper to get field data
+const fieldMap = new Map(fields.map(f => [f.slug, f]));
+---
+
+<BaseLayout
+  title="Fields of Knowledge"
+  description="Explore the major fields of human inquiry, each a gateway to centuries of intellectual achievement. Browse 40+ knowledge domains from Psychology to Artificial Intelligence."
+>
+  <section class="py-12 lg:py-16" aria-labelledby="fields-title">
+    <div class="container mx-auto px-4">
+      <header class="text-center mb-12 lg:mb-16">
+        <h1 id="fields-title" class="font-display font-semibold text-4xl lg:text-5xl text-text-primary mb-4">
+          Fields of Knowledge
+        </h1>
+        <p class="text-lg lg:text-xl text-text-secondary max-w-3xl mx-auto">
+          A comprehensive taxonomy of human knowledge. Each field connects masters, books, schools of thought, and core concepts — explore the intellectual landscape.
+        </p>
+      </header>
+
+      {metaCategories.map(category => (
+        <section key={category.id} class="mb-16 lg:mb-20" aria-labelledby={`${category.id}-heading`}>
+          <h2 id={`${category.id}-heading`} class="font-display font-semibold text-2xl lg:text-3xl text-text-primary mb-6 flex items-center gap-3">
+            <span class="text-accent-primary font-ui font-medium text-lg">{category.label.split('.')[0]}</span>
+            <span>{category.label.split('. ')[1]}</span>
+          </h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {category.fields
+              .map(slug => fieldMap.get(slug))
+              .filter(Boolean)
+              .map(field => {
+                const hasIllustration = field.illustration;
+                return (
+                  <article class="p-6 bg-bg-card border border-border-secondary rounded-xl hover:border-accent-primary/50 hover:shadow-lg transition-all duration-300 group">
+                    <a href={`/fields/${field.slug}/`} class="block">
+                      <div class="flex items-start gap-4">
+                        <div class="shrink-0 w-12 h-12 rounded-lg bg-accent-subtle/30 flex items-center justify-center group-hover:bg-accent-subtle transition-colors">
+                          {hasIllustration ? (
+                            <img src={field.illustration.url} alt="" class="w-8 h-8 object-cover rounded-md" loading="lazy" />
+                          ) : (
+                            <svg class="w-6 h-6 text-accent-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0114 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+                            </svg>
+                          )}
+                        </div>
+                        <div class="flex-1 min-w-0">
+                          <h3 class="font-display font-semibold text-lg text-text-primary mb-1 group-hover:text-accent-primary transition-colors">
+                            <a href={`/fields/${field.slug}/`}>{field.name}</a>
+                          </h3>
+                          <p class="text-sm text-text-muted line-clamp-2 mb-3">{field.description}</p>
+                          <div class="flex flex-wrap items-center gap-4 text-xs text-text-muted">
+                            <span>{field.masterIds.length} Masters</span>
+                            <span>{field.bookIds.length} Books</span>
+                            <span>{field.schoolIds.length} Schools</span>
+                          </div>
+                        </div>
+                      </div>
+                    </a>
+                  </article>
+                );
+              })}
+          </div>
+        </section>
+      ))}
+
+      <!-- All Fields Link -->
+      <div class="text-center mt-8 pt-8 border-t border-border-secondary">
+        <p class="text-text-secondary mb-4">
+          {fields.length} fields total — {fields.reduce((sum, f) => sum + f.masterIds.length, 0)} masters — {fields.reduce((sum, f) => sum + f.bookIds.length, 0)} books
+        </p>
+        <a href="/search?type=fields" class="inline-flex items-center gap-2 px-6 py-3 border-2 border-border-primary text-text-primary font-medium rounded-lg hover:bg-bg-tertiary transition-colors">
+          Browse All Fields
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

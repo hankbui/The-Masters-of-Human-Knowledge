@@ -1,0 +1,294 @@
+---
+/**
+ * THE MASTERS OF HUMAN KNOWLEDGE — Collection Detail Page
+ * Full reading path with book details, order, and learning objectives
+ */
+
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection, getEntryBySlug } from "../../data/loaders.js";
+
+export async function getStaticPaths() {
+  const collections = await getCollection('collections');
+  return collections.map(collection => ({ params: { slug: collection.slug } }));
+}
+
+const { slug } = Astro.params;
+if (!slug) throw new Error('Collection slug is required');
+
+const collection = await getEntryBySlug('collections', slug as string);
+if (!collection) throw new Error(`Collection not found: ${slug}`);
+
+// Fetch related data
+const [books, fields, schools, masters] = await Promise.all([
+  getCollection('books'),
+  getCollection('fields'),
+  getCollection('schools'),
+  getCollection('masters'),
+]);
+
+// Get books in reading order
+const orderedBooks = collection.readingOrder
+  .map(ro => {
+    const book = books.find(b => b.id === ro.bookId);
+    return book ? { book, readingOrder: ro } : null;
+  })
+  .filter(Boolean) as Array<{ book: any; readingOrder: any }>;
+
+const collectionFields = fields.filter(f => collection.fieldIds.includes(f.id));
+const collectionSchools = schools.filter(s => collection.schoolIds?.includes(s.id) || false);
+---
+
+<BaseLayout
+  title={`${collection.title} — Reading Path`}
+  description={collection.description}
+>
+  <section class="py-8 lg:py-12" aria-labelledby="collection-title">
+    <div class="container mx-auto px-4 max-w-4xl">
+      <!-- Breadcrumb -->
+      <nav class="mb-6" aria-label="Breadcrumb">
+        <ol class="flex items-center gap-2 text-sm text-text-muted">
+          <li><a href="/" class="hover:text-accent-primary transition-colors">Home</a></li>
+          <li aria-hidden="true">/</li>
+          <li><a href="/collections/" class="hover:text-accent-primary transition-colors">Collections</a></li>
+          <li aria-hidden="true">/</li>
+          <li class="text-text-primary font-medium truncate" aria-current="page">{collection.title}</li>
+        </ol>
+      </nav>
+
+      <!-- Header -->
+      <header class="mb-10 lg:mb-12">
+        {collection.subtitle && <p class="text-accent-primary font-medium mb-2">{collection.subtitle}</p>}
+        <h1 id="collection-title" class="font-display font-semibold text-3xl lg:text-4xl text-text-primary mb-4">{collection.title}</h1>
+        <p class="text-lg text-text-secondary mb-6">{collection.description}</p>
+
+        <div class="flex flex-wrap items-center gap-4 text-sm text-text-muted mb-6">
+          <span class="flex items-center gap-1">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H5M10 3h4a2 2 0 012 2v14a2 2 0 01-2 2h-4a2 2 0 01-2-2V5a2 2 0 012-2z" /></svg>
+            {orderedBooks.length} books
+          </span>
+          {collection.estimatedReadingTimeHours && (
+            <span class="flex items-center gap-1">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+              ~{collection.estimatedReadingTimeHours}h estimated
+            </span>
+          )}
+          <span class="px-2 py-0.5 bg-bg-tertiary rounded capitalize">{collection.difficultyLevel}</span>
+          {collection.curator && <span>Curated by {collection.curator}</span>}
+        </div>
+
+        <div class="flex flex-wrap gap-2 mb-6">
+          {collectionFields.map(f => (
+            <a key={f.slug} href={`/fields/${f.slug}/`} class="px-3 py-1 text-sm bg-bg-tertiary text-text-secondary border border-border-secondary rounded-lg hover:border-accent-primary hover:text-accent-primary transition-colors">{f.name}</a>
+          ))}
+          {collectionSchools.map(s => (
+            <a key={s.slug} href={`/schools/${s.slug}/`} class="px-3 py-1 text-sm bg-accent-subtle/30 text-accent-primary border border-accent-subtle rounded-lg hover:bg-accent-subtle transition-colors">{s.name}</a>
+          ))}
+        </div>
+      </header>
+
+      <!-- Selection Criteria -->
+      <section class="mb-10 lg:mb-12 p-6 bg-bg-card border border-border-secondary rounded-xl" aria-labelledby="criteria-heading">
+        <h2 id="criteria-heading" class="font-display font-semibold text-xl text-text-primary mb-3">Selection Criteria</h2>
+        <p class="text-text-secondary">{collection.selectionCriteria}</p>
+      </section>
+
+      <!-- Learning Objectives -->
+      {collection.learningObjectives.length > 0 && (
+        <section class="mb-10 lg:mb-12" aria-labelledby="objectives-heading">
+          <h2 id="objectives-heading" class="font-display font-semibold text-xl text-text-primary mb-4">Learning Objectives</h2>
+          <ul class="space-y-2">
+            {collection.learningObjectives.map((obj, i) => (
+              <li key={i} class="flex items-start gap-3 p-3 bg-bg-card border border-border-secondary rounded-lg">
+                <span class="shrink-0 w-6 h-6 rounded-full bg-accent-subtle/30 text-accent-primary flex items-center justify-center font-semibold text-sm">{i + 1}</span>
+                <p class="text-text-secondary">{obj}</p>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      <!-- Prerequisites -->
+      {collection.prerequisites && collection.prerequisites.length > 0 && (
+        <section class="mb-10 lg:mb-12 p-6 bg-bg-tertiary/50 border border-border-secondary rounded-xl" aria-labelledby="prereqs-heading">
+          <h2 id="prereqs-heading" class="font-display font-semibold text-lg text-text-primary mb-2 flex items-center gap-2">
+            <svg class="w-5 h-5 text-accent-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" /></svg>
+            Prerequisites
+          </h2>
+          <p class="text-sm text-text-secondary">Before starting this path, familiarity with:</p>
+          <ul class="list-disc list-inside text-sm text-text-secondary mt-2 space-y-1">
+            {collection.prerequisites.map((p, i) => <li key={i}>{p}</li>)}
+          </ul>
+        </section>
+      )}
+
+      <!-- Reading Path -->
+      <section aria-labelledby="path-heading">
+        <h2 id="path-heading" class="font-display font-semibold text-2xl text-text-primary mb-6 flex items-center gap-3">
+          Reading Path
+          <span class="text-sm font-normal text-text-muted bg-bg-tertiary px-2 py-0.5 rounded">{orderedBooks.length} books</span>
+        </h2>
+
+        <div class="space-y-4">
+          {orderedBooks.map(({ book, readingOrder }, index) => (
+            <article key={book.slug} class="relative p-6 bg-bg-card border border-border-secondary rounded-xl group">
+              {/* Step number and connector line */}
+              <div class="absolute left-0 top-0 bottom-0 w-12 flex flex-col items-center">
+                <div class="relative flex-shrink-0 w-10 h-10 rounded-full bg-accent-primary text-bg-primary flex items-center justify-center font-display font-semibold text-lg z-10">
+                  {readingOrder.order}
+                </div>
+                {index < orderedBooks.length - 1 && (
+                  <div class="absolute left-4 top-10 bottom-0 w-0.5 bg-border-secondary" aria-hidden="true"></div>
+                )}
+              </div>
+
+              <div class="ml-12 flex flex-col sm:flex-row sm:items-start sm:justify-between gap-4">
+                <div class="flex-1 min-w-0">
+                  <div class="flex items-center gap-3 mb-2">
+                    <span class="px-2 py-0.5 text-xs font-medium bg-accent-subtle/30 text-accent-primary border border-accent-subtle rounded-full">
+                      Step {readingOrder.order}
+                    </span>
+                    {readingOrder.isOptional && (
+                      <span class="px-2 py-0.5 text-xs font-medium bg-bg-tertiary text-text-muted border border-border-secondary rounded-full">Optional</span>
+                    )}
+                    {readingOrder.estimatedTimeHours && (
+                      <span class="px-2 py-0.5 text-xs font-medium bg-bg-tertiary text-text-muted border border-border-secondary rounded-full">
+                        ~{readingOrder.estimatedTimeHours}h
+                      </span>
+                    )}
+                  </div>
+
+                  <h3 class="font-display font-semibold text-lg text-text-primary mb-1">
+                    <a href={`/books/${book.slug}/`} class="hover:text-accent-primary transition-colors">{book.title}</a>
+                  </h3>
+
+                  <p class="text-sm text-text-muted mb-2">
+                    by {book.authorIds.slice(0, 2).join(', ')}{book.authorIds.length > 2 ? ' et al.' : ''} · {book.publicationYear}
+                  </p>
+
+                  {readingOrder.reason && (
+                    <p class="text-sm text-accent-primary/80 mb-2"><strong>Why this book:</strong> {readingOrder.reason}</p>
+                  )}
+
+                  {book.overview && (
+                    <p class="text-text-secondary line-clamp-3">{book.overview}</p>
+                  )}
+                </div>
+
+                <div class="shrink-0 flex items-center gap-3">
+                  <a href={`/books/${book.slug}/`} class="w-24 h-32 shrink-0 rounded-lg bg-bg-tertiary flex items-center justify-center overflow-hidden shadow-md group-hover:shadow-xl transition-shadow duration-300">
+                    {book.editions?.[0]?.coverImage ? (
+                      <img src={book.editions[0].coverImage.url} alt={book.title} class="w-full h-full object-cover" loading="lazy" />
+                    ) : (
+                      <svg class="w-8 h-8 text-text-muted" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H5M10 3h4a2 2 0 012 2v14a2 2 0 01-2 2h-4a2 2 0 01-2-2V5a2 2 0 012-2z" /></svg>
+                    )}
+                  </a>
+                </div>
+              </div>
+            </article>
+          ))}
+        </div>
+
+        <!-- Progress Tracker (localStorage) -->
+        <div class="mt-10 p-6 bg-bg-tertiary/50 border border-border-secondary rounded-xl" id="progress-tracker">
+          <h3 class="font-display font-semibold text-lg text-text-primary mb-4 flex items-center gap-2">
+            <svg class="w-5 h-5 text-accent-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+            Your Progress
+          </h3>
+          <div class="w-full h-3 bg-bg-secondary rounded-full overflow-hidden mb-3">
+            <div id="progress-bar" class="h-full bg-accent-primary rounded-full transition-all duration-500" style="width: 0%"></div>
+          </div>
+          <div class="flex items-center justify-between text-sm text-text-muted">
+            <span id="progress-text">0 of {orderedBooks.length} books completed</span>
+            <button id="reset-progress" class="text-accent-primary hover:underline text-sm">Reset Progress</button>
+          </div>
+          <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-2 mt-4" id="progress-checklist">
+            {orderedBooks.map(({ book }, index) => (
+              <label key={book.slug} class="flex items-center gap-2 cursor-pointer p-2 bg-bg-card border border-border-secondary rounded-lg hover:border-accent-primary/50 transition-colors">
+                <input type="checkbox" class="w-4 h-4 accent-accent-primary border-border-secondary rounded" data-book-id={book.id} />
+                <span class="text-xs text-text-secondary truncate">{index + 1}. {book.title}</span>
+              </label>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <!-- Sources -->
+      {collection.sources?.length > 0 && (
+        <section class="mt-12 lg:mt-16" aria-labelledby="sources-heading">
+          <h2 id="sources-heading" class="font-display font-semibold text-2xl text-text-primary mb-6">References & Sources</h2>
+          <div class="space-y-3">
+            {collection.sources.map((src, i) => (
+              <article key={i} class="p-4 bg-bg-card border border-border-secondary rounded-xl">
+                <p class="font-medium text-text-primary">{src.title}</p>
+                <p class="text-sm text-text-muted mt-1">
+                  {src.authors && src.authors.length > 0 && `${src.authors.join(', ')} — `}
+                  {src.publisher && `${src.publisher} — `}
+                  {src.year && `${src.year}`}
+                  {src.type && ` — ${src.type}`}
+                </p>
+                {src.url && (
+                  <a href={src.url} target="_blank" rel="noopener noreferrer" class="text-sm text-accent-primary hover:underline mt-2 inline-block">View Source</a>
+                )}
+              </article>
+            ))}
+          </div>
+        </section>
+      )}
+    </div>
+  </section>
+</BaseLayout>
+
+<script is:inline>
+  // Progress tracker using localStorage
+  const STORAGE_KEY = `collection-progress-${collection.slug}`;
+
+  function loadProgress() {
+    const saved = localStorage.getItem(STORAGE_KEY);
+    return saved ? JSON.parse(saved) : {};
+  }
+
+  function saveProgress(progress) {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(progress));
+  }
+
+  function updateUI(progress) {
+    const completed = Object.keys(progress).filter(k => progress[k]).length;
+    const total = orderedBooks.length;
+    const percent = total > 0 ? (completed / total) * 100 : 0;
+
+    document.getElementById('progress-bar')!.style.width = `${percent}%`;
+    document.getElementById('progress-text')!.textContent = `${completed} of ${total} books completed`;
+
+    document.querySelectorAll('#progress-checklist input').forEach(cb => {
+      const bookId = cb.getAttribute('data-book-id');
+      cb.checked = !!progress[bookId];
+    });
+  }
+
+  // Initialize
+  const progress = loadProgress();
+  updateUI(progress);
+
+  // Event listeners
+  document.querySelectorAll('#progress-checklist input').forEach(cb => {
+    cb.addEventListener('change', (e) => {
+      const target = e.target as HTMLInputElement;
+      const bookId = target.getAttribute('data-book-id')!;
+      progress[bookId] = target.checked;
+      saveProgress(progress);
+      updateUI(progress);
+    });
+  });
+
+  document.getElementById('reset-progress')!.addEventListener('click', () => {
+    if (confirm('Reset all progress for this reading path?')) {
+      localStorage.removeItem(STORAGE_KEY);
+      updateUI({});
+    }
+  });
+</script>
+
+<!-- Define orderedBooks for script -->
+<script is:inline>
+  const orderedBooks = JSON.parse(`{JSON.stringify(orderedBooks.map(({ book }) => ({ id: book.id, title: book.title })))}`);
+</script>

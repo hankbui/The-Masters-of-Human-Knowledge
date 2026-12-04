@@ -1,0 +1,95 @@
+[
+  {
+    "id": "atomic-habits",
+    "slug": "atomic-habits",
+    "title": "Atomic Habits",
+    "subtitle": "An Easy & Proven Way to Build Good Habits & Break Bad Ones",
+    "authorIds": ["james-clear"],
+    "authorRoles": { "james-clear": "author" },
+    "publicationYear": 2018,
+    "originalLanguage": "English",
+    "publisher": "Avery",
+    "genres": ["Self-Help", "Habit Formation", "Productivity", "Behavioral Psychology"],
+    "fields": ["psychology", "self-development", "productivity"],
+    "schools": ["behavioral-psychology"],
+    "concepts": ["habit-formation", "behavior-change", "identity-based-habits", "compound-effect", "environment-design", "two-minute-rule", "habit-stacking"],
+    "editions": [
+      {
+        "id": "ed-atomic-1",
+        "slug": "atomic-habits-2018-avery",
+        "bookId": "atomic-habits",
+        "isbn13": "9780735211292",
+        "isbn10": "0735211299",
+        "publisher": "Avery",
+        "publicationYear": 2018,
+        "language": "English",
+        "format": "hardcover",
+        "pages": 320,
+        "dimensions": "23.5 x 15.5 x 2.8 cm",
+        "coverImage": {
+          "id": "cover-atomic-1",
+          "type": "image",
+          "url": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1535574964i/40121378.jpg",
+          "alt": "Atomic Habits hardcover",
+          "credit": "Avery",
+          "isPrimary": true
+        },
+        "isPrimaryEdition": true,
+        "price": "$27.00",
+        "availability": "In print"
+      }
+    ],
+    "salesRecords": [
+      {
+        "id": "sr-atomic-1",
+        "bookId": "atomic-habits",
+        "editionId": "ed-atomic-1",
+        "value": 15000000,
+        "operator": "at_least",
+        "type": "reported_copies_sold",
+        "originalStatement": "Over 15 million copies sold worldwide",
+        "sourceUrl": "https://jamesclear.com/atomic-habits",
+        "sourcePublisher": "Penguin Random House",
+        "sourceOrganization": "Avery",
+        "reportDate": "2023-01-01T00:00:00Z",
+        "verifiedAt": "2024-12-04T00:00:00Z",
+        "notes": "Author-reported figure; includes all formats and translations"
+      }
+    ],
+    "overview": "A practical, science-backed framework for building good habits and breaking bad ones through tiny changes that compound over time.",
+    "detailedSummary": "Atomic Habits presents a comprehensive system for habit formation based on the principle that small, consistent improvements (1% better each day) compound into remarkable results.",
+    "keyLessons": [
+      "Tiny habits compound: 1% better daily = 37x better yearly. Focus on trajectory, not current position.",
+      "Forget goals, build systems: You don't rise to goals, you fall to systems. Design environment for desired behaviors.",
+      "Identity-based habits: Every action votes for the person you want to become. 'I'm a runner' > 'I want to run a marathon.'",
+      "Four Laws: Make it obvious, attractive, easy, satisfying. Invert to break bad habits.",
+      "Two-minute rule: New habits should take <2 minutes. Standardize before you optimize.",
+      "Habit stacking: After [current habit], I will [new habit]. Leverages existing neural pathways.",
+      "Environment design: Make good habits visible, bad habits invisible. Context shapes behavior more than willpower."
+    ],
+    "keyConcepts": [
+      "Atomic Habits (1% improvements)",
+      "Four Laws of Behavior Change",
+      "Identity-Based Habits",
+      "Habit Stacking",
+      "Two-Minute Rule",
+      "Environment Design",
+      "Temptation Bundling",
+      "Habit Tracking",
+      "Goldilocks Rule",
+      "Plateau of Latent Potential"
+    ],
+    "tableOfContents": [],
+    "historicalContext": "Published in 2018, Atomic Habits became a global phenomenon, selling millions within years.",
+    "relatedBookIds": ["the-power-of-habit", "tiny-habits", "indistractable", "deep-work", "mindset", "grit"],
+    "relatedMasterIds": ["james-clear", "charles-duhigg", "bj-fogg", "cal-newport", "carol-dweck", "angela-duckworth"],
+    "relatedSchoolIds": ["behavioral-psychology", "positive-psychology"],
+    "collections": ["essential-psychology-books", "self-development-essentials", "productivity-mastery", "behavioral-science-applied"],
+    "sources": [],
+    "verificationStatus": "verified",
+    "tags": ["habits", "behavior-change", "productivity", "self-improvement", "bestseller", "practical", "science-backed"],
+    "createdAt": "2024-01-15T00:00:00Z",
+    "updatedAt": "2024-12-04T00:00:00Z",
+    "version": 1
+  }
+]

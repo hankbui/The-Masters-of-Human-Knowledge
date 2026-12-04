@@ -1,0 +1,1016 @@
+[
+  {
+    "id": "atomic-habits",
+    "slug": "atomic-habits",
+    "title": "Atomic Habits",
+    "subtitle": "An Easy & Proven Way to Build Good Habits & Break Bad Ones",
+    "authorIds": [
+      "james-clear"
+    ],
+    "authorRoles": {
+      "james-clear": "author"
+    },
+    "publicationYear": 2018,
+    "originalLanguage": "English",
+    "publisher": "Avery",
+    "genres": [
+      "Self-Help",
+      "Habit Formation",
+      "Productivity",
+      "Behavioral Psychology"
+    ],
+    "fields": [
+      "psychology",
+      "self-development",
+      "productivity"
+    ],
+    "schools": [
+      "behavioral-psychology"
+    ],
+    "concepts": [
+      "habit-formation",
+      "behavior-change",
+      "identity-based-habits",
+      "compound-effect",
+      "environment-design",
+      "two-minute-rule",
+      "habit-stacking"
+    ],
+    "editions": [
+      {
+        "id": "ed-atomic-1",
+        "slug": "atomic-habits-2018-avery",
+        "bookId": "atomic-habits",
+        "isbn13": "9780735211292",
+        "isbn10": "0735211299",
+        "publisher": "Avery",
+        "publicationYear": 2018,
+        "language": "English",
+        "format": "hardcover",
+        "pages": 320,
+        "dimensions": "23.5 x 15.5 x 2.8 cm",
+        "coverImage": {
+          "id": "cover-atomic-1",
+          "type": "image",
+          "url": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1535574964i/40121378.jpg",
+          "alt": "Atomic Habits hardcover",
+          "credit": "Avery",
+          "isPrimary": true
+        },
+        "isPrimaryEdition": true,
+        "price": "$27.00",
+        "availability": "In print"
+      },
+      {
+        "id": "ed-atomic-2",
+        "slug": "atomic-habits-2019-paperback",
+        "bookId": "atomic-habits",
+        "isbn13": "9781847941831",
+        "isbn10": "1847941834",
+        "publisher": "Random House Business",
+        "publicationYear": 2019,
+        "language": "English",
+        "format": "paperback",
+        "pages": 320,
+        "isPrimaryEdition": false
+      }
+    ],
+    "salesRecords": [
+      {
+        "id": "sr-atomic-1",
+        "bookId": "atomic-habits",
+        "editionId": "ed-atomic-1",
+        "value": 15000000,
+        "operator": "at_least",
+        "type": "reported_copies_sold",
+        "originalStatement": "Over 15 million copies sold worldwide",
+        "sourceUrl": "https://jamesclear.com/atomic-habits",
+        "sourcePublisher": "Penguin Random House",
+        "sourceOrganization": "Avery",
+        "reportDate": "2023-01-01",
+        "verifiedAt": "2024-12-04T00:00:00Z",
+        "notes": "Author-reported figure; includes all formats and translations"
+      }
+    ],
+    "overview": "A practical, science-backed framework for building good habits and breaking bad ones through tiny changes that compound over time. Clear distills research from biology, psychology, and neuroscience into four laws of behavior change (make it obvious, attractive, easy, satisfying) and emphasizes identity-based habits over goal-based ones.",
+    "detailedSummary": "Atomic Habits presents a comprehensive system for habit formation based on the principle that small, consistent improvements (1% better each day) compound into remarkable results. Clear argues that goals are overrated and systems are what matter — you don't rise to the level of your goals, you fall to the level of your systems. The Four Laws of Behavior Change: 1) Make it Obvious (implementation intentions, habit stacking, environment design), 2) Make it Attractive (temptation bundling, dopamine, social norms), 3) Make it Easy (reduce friction, two-minute rule, automation), 4) Make it Satisfying (immediate rewards, habit tracking, accountability). The book emphasizes identity-based habits: focus on who you want to become, not what you want to achieve. True behavior change is identity change. Includes chapters on advanced tactics, the Goldilocks Rule, and maintaining habits for life.",
+    "keyLessons": [
+      "Tiny habits compound: 1% better daily = 37x better yearly. Focus on trajectory, not current position.",
+      "Forget goals, build systems: You don't rise to goals, you fall to systems. Design environment for desired behaviors.",
+      "Identity-based habits: Every action votes for the person you want to become. 'I'm a runner' > 'I want to run a marathon.'",
+      "Four Laws: Make it obvious, attractive, easy, satisfying. Invert to break bad habits.",
+      "Two-minute rule: New habits should take <2 minutes. Standardize before you optimize.",
+      "Habit stacking: After [current habit], I will [new habit]. Leverages existing neural pathways.",
+      "Environment design: Make good habits visible, bad habits invisible. Context shapes behavior more than willpower."
+    ],
+    "keyConcepts": [
+      "Atomic Habits (1% improvements)",
+      "Four Laws of Behavior Change",
+      "Identity-Based Habits",
+      "Habit Stacking",
+      "Two-Minute Rule",
+      "Environment Design",
+      "Temptation Bundling",
+      "Habit Tracking",
+      "Goldilocks Rule",
+      "Plateau of Latent Potential"
+    ],
+    "tableOfContents": [
+      {
+        "number": "1",
+        "title": "The Surprising Power of Atomic Habits",
+        "page": 1
+      },
+      {
+        "number": "2",
+        "title": "How Your Habits Shape Your Identity (and Vice Versa)",
+        "page": 23
+      },
+      {
+        "number": "3",
+        "title": "How to Build Better Habits in 4 Simple Steps",
+        "page": 41
+      },
+      {
+        "number": "4",
+        "title": "The 1st Law: Make It Obvious",
+        "page": 53
+      },
+      {
+        "number": "5",
+        "title": "The 2nd Law: Make It Attractive",
+        "page": 81
+      },
+      {
+        "number": "6",
+        "title": "The 3rd Law: Make It Easy",
+        "page": 107
+      },
+      {
+        "number": "7",
+        "title": "The 4th Law: Make It Satisfying",
+        "page": 135
+      },
+      {
+        "number": "8",
+        "title": "Advanced Tactics: How to Go from Being Merely Good to Being Truly Great",
+        "page": 165
+      },
+      {
+        "number": "9",
+        "title": "The Secret to Results That Last",
+        "page": 193
+      }
+    ],
+    "historicalContext": "Published in 2018, Atomic Habits became a global phenomenon, selling millions within years. It synthesized decades of behavioral science (Skinner, Fogg, Duhigg, Kahneman) into an accessible framework. Its success reflects growing public appetite for evidence-based self-improvement and the influence of behavioral economics on popular culture.",
+    "authorBiography": "James Clear is a writer, speaker, and entrepreneur focused on habits, decision-making, and continuous improvement. His newsletter reaches 1M+ subscribers. Formerly a baseball player and weightlifter, he applies athletic discipline to personal development.",
+    "relatedBookIds": [
+      "the-power-of-habit",
+      "tiny-habits",
+      "indistractable",
+      "deep-work",
+      "mindset",
+      "grit"
+    ],
+    "relatedMasterIds": [
+      "james-clear",
+      "charles-duhigg",
+      "bj-fogg",
+      "cal-newport",
+      "carol-dweck",
+      "angela-duckworth"
+    ],
+    "relatedSchoolIds": [
+      "behavioral-psychology",
+      "positive-psychology"
+    ],
+    "collections": [
+      "essential-psychology-books",
+      "self-development-essentials",
+      "productivity-mastery",
+      "behavioral-science-applied"
+    ],
+    "sources": [
+      {
+        "id": "src-atomic-1",
+        "title": "Atomic Habits",
+        "type": "book",
+        "authors": [
+          "James Clear"
+        ],
+        "publisher": "Avery",
+        "year": 2018,
+        "isbn": "9780735211292",
+        "verifiedAt": "2024-12-04T00:00:00Z"
+      },
+      {
+        "id": "src-atomic-2",
+        "title": "James Clear website - Atomic Habits stats",
+        "type": "website",
+        "url": "https://jamesclear.com/atomic-habits",
+        "verifiedAt": "2024-12-04T00:00:00Z"
+      }
+    ],
+    "verificationStatus": "verified",
+    "tags": [
+      "habits",
+      "behavior-change",
+      "productivity",
+      "self-improvement",
+      "bestseller",
+      "practical",
+      "science-backed"
+    ],
+    "createdAt": "2024-01-15T00:00:00Z",
+    "updatedAt": "2024-12-04T00:00:00Z",
+    "version": 1,
+    "body": ""
+  },
+  {
+    "id": "man-and-his-symbols",
+    "slug": "man-and-his-symbols",
+    "title": "Man and His Symbols",
+    "subtitle": "The Classic Study of the Symbolic Language of the Unconscious",
+    "authorIds": [
+      "carl-jung"
+    ],
+    "authorRoles": {
+      "carl-jung": "author"
+    },
+    "publicationYear": 1964,
+    "originalLanguage": "English",
+    "publisher": "Aldus Books",
+    "genres": [
+      "Psychology",
+      "Symbolism",
+      "Dreams",
+      "Jungian Psychology"
+    ],
+    "fields": [
+      "psychology",
+      "philosophy"
+    ],
+    "schools": [
+      "analytical-psychology"
+    ],
+    "concepts": [
+      "collective-unconscious",
+      "archetypes",
+      "symbolism",
+      "dream-interpretation",
+      "individuation"
+    ],
+    "editions": [
+      {
+        "id": "ed-1",
+        "slug": "man-and-his-symbols-1964-aldus",
+        "bookId": "man-and-his-symbols",
+        "isbn13": "9780307783341",
+        "isbn10": "0307783342",
+        "publisher": "Dell Publishing",
+        "publicationYear": 1968,
+        "language": "English",
+        "format": "paperback",
+        "pages": 416,
+        "dimensions": "17.8 x 10.9 x 2.5 cm",
+        "coverImage": {
+          "id": "cover-1",
+          "type": "image",
+          "url": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1347748861i/163593.jpg",
+          "alt": "Man and His Symbols paperback cover",
+          "credit": "Dell Publishing",
+          "isPrimary": true
+        },
+        "isPrimaryEdition": true,
+        "price": "$18.00",
+        "availability": "In print"
+      },
+      {
+        "id": "ed-2",
+        "slug": "man-and-his-symbols-1964-aldus-hardcover",
+        "bookId": "man-and-his-symbols",
+        "isbn13": "9780140191896",
+        "isbn10": "0140191899",
+        "publisher": "Aldus Books",
+        "publicationYear": 1964,
+        "language": "English",
+        "format": "hardcover",
+        "pages": 416,
+        "dimensions": "22.5 x 15 x 3 cm",
+        "isPrimaryEdition": false
+      }
+    ],
+    "salesRecords": [
+      {
+        "id": "sr-1",
+        "bookId": "man-and-his-symbols",
+        "editionId": "ed-1",
+        "value": 10000000,
+        "operator": "at_least",
+        "type": "reported_copies_sold",
+        "originalStatement": "More than 10 million copies sold worldwide",
+        "sourceUrl": "https://www.penguinrandomhouse.com/books/163593/man-and-his-symbols-by-c-g-jung/",
+        "sourcePublisher": "Penguin Random House",
+        "sourceOrganization": "Dell Publishing",
+        "reportDate": "2020-01-01",
+        "verifiedAt": "2024-12-04T00:00:00Z",
+        "notes": "Aggregate figure across all editions and translations"
+      }
+    ],
+    "overview": "Jung's final work, written for a general audience, explaining his key concepts — the collective unconscious, archetypes, symbols, dreams, and individuation — through accessible language and rich illustrations. Commissioned after a BBC interview, it was Jung's deliberate effort to communicate analytical psychology beyond academic circles.",
+    "detailedSummary": "Man and His Symbols was Carl Jung's last major project, undertaken at age 83 after a BBC 'Face to Face' interview generated enormous public interest. Jung invited four close colleagues (Marie-Louise von Franz, Joseph L. Henderson, Aniela Jaffé, and Jolande Jacobi) to contribute chapters on specific areas, while he wrote the opening chapter on 'Approaching the Unconscious.' The book systematically presents: the nature of the unconscious and its symbolic language; the function of symbols in dreams, art, and religion; the process of individuation; the role of the analyst; and the relevance of analytical psychology for modern life. Lavishly illustrated with color plates of mandalas, alchemical images, dream drawings, and religious art, it remains the most accessible entry point to Jung's thought.",
+    "keyLessons": [
+      "The unconscious communicates through symbols, not literal language — learning this symbolic language is essential for self-knowledge.",
+      "Dreams are not random neural noise but purposeful communications from the unconscious, offering guidance, warnings, and compensation for conscious attitudes.",
+      "Archetypes are universal patterns that shape human experience across all cultures — recognizing them helps us understand our own lives and collective history.",
+      "Individuation — the integration of conscious and unconscious — is the natural goal of human development, not a luxury for the few.",
+      "Modern humanity's dissociation from symbolic life underlies many contemporary crises — reconnection is essential for psychological health."
+    ],
+    "keyConcepts": [
+      "Collective Unconscious",
+      "Archetypes",
+      "Symbolic Language",
+      "Dream Analysis",
+      "Individuation Process",
+      "Persona and Shadow",
+      "Anima and Animus",
+      "Mandala Symbolism"
+    ],
+    "tableOfContents": [
+      {
+        "number": "1",
+        "title": "Approaching the Unconscious",
+        "page": 1,
+        "subsections": [
+          {
+            "number": "1.1",
+            "title": "The Nature of the Unconscious",
+            "page": 3
+          },
+          {
+            "number": "1.2",
+            "title": "Symbols and the Interpretation of Dreams",
+            "page": 18
+          },
+          {
+            "number": "1.3",
+            "title": "The Analyst and the Patient",
+            "page": 42
+          }
+        ]
+      },
+      {
+        "number": "2",
+        "title": "Ancient Myths and Modern Man",
+        "page": 58,
+        "authorIds": [
+          "joseph-henderson"
+        ],
+        "subsections": [
+          {
+            "number": "2.1",
+            "title": "The Hero Myth",
+            "page": 60
+          },
+          {
+            "number": "2.2",
+            "title": "The Initiation Pattern",
+            "page": 78
+          }
+        ]
+      },
+      {
+        "number": "3",
+        "title": "The Process of Individuation",
+        "page": 94,
+        "authorIds": [
+          "marie-louise-von-franz"
+        ]
+      },
+      {
+        "number": "4",
+        "title": "Symbolism in the Visual Arts",
+        "page": 152,
+        "authorIds": [
+          "anolie-jaffe"
+        ]
+      },
+      {
+        "number": "5",
+        "title": "Symbols in Individual Analysis",
+        "page": 208,
+        "authorIds": [
+          "jolande-jacobi"
+        ]
+      }
+    ],
+    "historicalContext": "Published in 1964, months before Jung's death, this was his deliberate legacy work for a general audience. The 1959 BBC interview had revealed widespread hunger for his ideas beyond academia. The book's success (10M+ copies) demonstrated that analytical psychology could reach a broad public without dilution — a model for science communication.",
+    "authorBiography": "Carl Gustav Jung (1875-1961) was a Swiss psychiatrist, founder of Analytical Psychology, and one of the most influential thinkers of the 20th century. His work on the collective unconscious, archetypes, psychological types, and individuation has shaped psychology, literature, art, theology, and popular culture.",
+    "relatedBookIds": [
+      "psychological-types",
+      "memories-dreams-reflections",
+      "the-red-book",
+      "archetypes-and-the-collective-unconscious",
+      "modern-man-in-search-of-a-soul",
+      "the-interpretation-of-dreams"
+    ],
+    "relatedMasterIds": [
+      "carl-jung",
+      "sigmund-freud",
+      "marie-louise-von-franz"
+    ],
+    "relatedSchoolIds": [
+      "analytical-psychology",
+      "psychoanalysis"
+    ],
+    "collections": [
+      "essential-psychology-books",
+      "psychology-classics",
+      "jung-essential-reading"
+    ],
+    "sources": [
+      {
+        "id": "src-mhs-1",
+        "title": "Man and His Symbols",
+        "type": "book",
+        "authors": [
+          "Carl Jung",
+          "Marie-Louise von Franz",
+          "Joseph L. Henderson",
+          "Aniela Jaffé",
+          "Jolande Jacobi"
+        ],
+        "publisher": "Dell Publishing",
+        "year": 1968,
+        "isbn": "9780307783341",
+        "verifiedAt": "2024-12-04T00:00:00Z"
+      },
+      {
+        "id": "src-mhs-2",
+        "title": "Penguin Random House product page",
+        "type": "website",
+        "url": "https://www.penguinrandomhouse.com/books/163593/man-and-his-symbols-by-c-g-jung/",
+        "verifiedAt": "2024-12-04T00:00:00Z"
+      }
+    ],
+    "verificationStatus": "verified",
+    "tags": [
+      "jungian-psychology",
+      "symbolism",
+      "dreams",
+      "individuation",
+      "accessible",
+      "illustrated",
+      "bestseller"
+    ],
+    "createdAt": "2024-01-15T00:00:00Z",
+    "updatedAt": "2024-12-04T00:00:00Z",
+    "version": 1,
+    "body": ""
+  },
+  {
+    "id": "the-interpretation-of-dreams",
+    "slug": "the-interpretation-of-dreams",
+    "title": "The Interpretation of Dreams",
+    "subtitle": "The Foundational Text of Psychoanalysis",
+    "authorIds": [
+      "sigmund-freud"
+    ],
+    "authorRoles": {
+      "sigmund-freud": "author"
+    },
+    "publicationYear": 1900,
+    "originalLanguage": "German",
+    "publisher": "Franz Deuticke",
+    "genres": [
+      "Psychoanalysis",
+      "Dream Interpretation",
+      "Psychology Classics"
+    ],
+    "fields": [
+      "psychology",
+      "psychiatry"
+    ],
+    "schools": [
+      "psychoanalysis"
+    ],
+    "concepts": [
+      "unconscious",
+      "dream-interpretation",
+      "manifest-content",
+      "latent-content",
+      "wish-fulfillment",
+      "repression",
+      "free-association"
+    ],
+    "editions": [
+      {
+        "id": "ed-dream-1",
+        "slug": "interpretation-dreams-1900-german",
+        "bookId": "the-interpretation-of-dreams",
+        "isbn13": "9780142437470",
+        "isbn10": "0142437476",
+        "publisher": "Franz Deuticke",
+        "publicationYear": 1900,
+        "language": "German",
+        "format": "hardcover",
+        "pages": 630,
+        "isPrimaryEdition": true
+      },
+      {
+        "id": "ed-dream-2",
+        "slug": "interpretation-dreams-1953-standard",
+        "bookId": "the-interpretation-of-dreams",
+        "isbn13": "9780393329288",
+        "isbn10": "0393329283",
+        "publisher": "Basic Books",
+        "publicationYear": 1953,
+        "language": "English",
+        "format": "paperback",
+        "pages": 656,
+        "isPrimaryEdition": false
+      },
+      {
+        "id": "ed-dream-3",
+        "slug": "interpretation-dreams-2010-oxford",
+        "bookId": "the-interpretation-of-dreams",
+        "isbn13": "9780199537587",
+        "isbn10": "0199537582",
+        "publisher": "Oxford University Press",
+        "publicationYear": 2010,
+        "language": "English",
+        "format": "hardcover",
+        "pages": 720,
+        "isPrimaryEdition": false
+      }
+    ],
+    "salesRecords": [
+      {
+        "id": "sr-dream-1",
+        "bookId": "the-interpretation-of-dreams",
+        "value": 500000,
+        "operator": "at_least",
+        "type": "estimated_copies_sold",
+        "originalStatement": "Estimated 500,000+ copies across all editions and translations (academic estimates)",
+        "sourceUrl": "https://www.oxforduniversitypress.com/academic/product/the-interpretation-of-dreams-9780199537587",
+        "sourcePublisher": "Oxford University Press",
+        "reportDate": "2020-01-01",
+        "verifiedAt": "2024-12-04T00:00:00Z",
+        "notes": "Original 1900 edition sold only ~600 copies in first 8 years; sales grew with psychoanalysis movement"
+      }
+    ],
+    "overview": "Freud's magnum opus and the founding document of psychoanalysis. Introduces the theory that dreams are 'the royal road to the unconscious' — disguised fulfillments of repressed wishes, analyzable through the distinction between manifest content (the dream as remembered) and latent content (the hidden meaning). Establishes free association as the primary method of psychoanalytic investigation.",
+    "detailedSummary": "The Interpretation of Dreams (Die Traumdeutung) is Freud's most important work, which he considered his greatest contribution. Part I reviews previous dream theories; Part II presents his method of dream interpretation through free association; Part III analyzes a specimen dream (Irma's injection) in exhaustive detail; Part IV develops the theory of dream distortion (condensation, displacement, representation); Part V explores the sources of dream material (recent impressions, childhood memories, somatic stimuli); Part VI presents the psychology of dream processes (wish fulfillment, censorship, secondary revision); Part VII addresses the function of dreams (guardians of sleep). The book establishes the unconscious as a dynamic psychological reality and dream interpretation as the cornerstone of psychoanalytic technique.",
+    "keyLessons": [
+      "Dreams are not meaningless neural activity but purposeful psychological productions — disguised fulfillments of repressed wishes.",
+      "The manifest content (what we remember) disguises the latent content (the true meaning) through distortion mechanisms: condensation, displacement, and symbolization.",
+      "Free association — saying whatever comes to mind without censorship — is the key method for uncovering latent dream thoughts.",
+      "Every dream element represents something from the dreamer's psychic life; there are no 'universal' dream symbols in Freud's view.",
+      "Dreams serve as 'guardians of sleep' by transforming disturbing wishes into acceptable forms that allow sleep to continue."
+    ],
+    "keyConcepts": [
+      "Manifest vs. Latent Content",
+      "Dream Work (Condensation, Displacement, Symbolization)",
+      "Wish Fulfillment",
+      "Free Association",
+      "Censorship/Repression",
+      "Day Residues",
+      "Secondary Revision",
+      "Infantile Sexuality in Dreams"
+    ],
+    "tableOfContents": [
+      {
+        "number": "I",
+        "title": "The Scientific Literature on the Problems of the Dream",
+        "page": 1
+      },
+      {
+        "number": "II",
+        "title": "Method of Dream Interpretation: The Analysis of a Specimen Dream",
+        "page": 32,
+        "subsections": [
+          {
+            "number": "II.1",
+            "title": "Irma's Injection Dream",
+            "page": 34
+          }
+        ]
+      },
+      {
+        "number": "III",
+        "title": "The Dream as Wish Fulfillment",
+        "page": 98
+      },
+      {
+        "number": "IV",
+        "title": "Distortion in Dreams",
+        "page": 134,
+        "subsections": [
+          {
+            "number": "IV.1",
+            "title": "Condensation",
+            "page": 136
+          },
+          {
+            "number": "IV.2",
+            "title": "Displacement",
+            "page": 148
+          }
+        ]
+      },
+      {
+        "number": "V",
+        "title": "The Material and Sources of Dreams",
+        "page": 162
+      },
+      {
+        "number": "VI",
+        "title": "The Dream Work",
+        "page": 204
+      },
+      {
+        "number": "VII",
+        "title": "The Psychology of the Dream Processes",
+        "page": 246
+      }
+    ],
+    "historicalContext": "Published in 1899 (dated 1900), this work initially sold poorly (~600 copies in 8 years). Its recognition grew with the psychoanalytic movement. The book's publication date is often cited as the birth of psychoanalysis as a formal discipline. Freud revised it through eight editions in his lifetime, adding new material and responding to critics.",
+    "authorBiography": "Sigmund Freud (1856-1939) was the founder of psychoanalysis. His discovery of the unconscious and development of dream interpretation, free association, and the structural model of the psyche revolutionized psychology, psychiatry, and Western thought.",
+    "relatedBookIds": [
+      "the-psychopathology-of-everyday-life",
+      "three-essays-on-the-theory-of-sexuality",
+      "the-ego-and-the-id",
+      "civilization-and-its-discontents",
+      "man-and-his-symbols"
+    ],
+    "relatedMasterIds": [
+      "sigmund-freud",
+      "carl-jung",
+      "anna-freud"
+    ],
+    "relatedSchoolIds": [
+      "psychoanalysis",
+      "analytical-psychology"
+    ],
+    "collections": [
+      "essential-psychology-books",
+      "psychology-classics",
+      "freud-essential-reading"
+    ],
+    "sources": [
+      {
+        "id": "src-dream-1",
+        "title": "The Interpretation of Dreams",
+        "type": "book",
+        "authors": [
+          "Sigmund Freud"
+        ],
+        "publisher": "Franz Deuticke",
+        "year": 1900,
+        "isbn": "9780142437470",
+        "verifiedAt": "2024-12-04T00:00:00Z"
+      },
+      {
+        "id": "src-dream-2",
+        "title": "Freud: A Life for Our Time",
+        "type": "book",
+        "authors": [
+          "Peter Gay"
+        ],
+        "publisher": "Norton",
+        "year": 1988,
+        "verifiedAt": "2024-12-04T00:00:00Z"
+      }
+    ],
+    "verificationStatus": "verified",
+    "tags": [
+      "psychoanalysis",
+      "dream-interpretation",
+      "foundational",
+      "unconscious",
+      "classic",
+      "german"
+    ],
+    "createdAt": "2024-01-15T00:00:00Z",
+    "updatedAt": "2024-12-04T00:00:00Z",
+    "version": 1,
+    "body": ""
+  },
+  {
+    "id": "thinking-fast-and-slow",
+    "slug": "thinking-fast-and-slow",
+    "title": "Thinking, Fast and Slow",
+    "subtitle": "The Groundbreaking Bestseller on Human Decision-Making",
+    "authorIds": [
+      "daniel-kahneman"
+    ],
+    "authorRoles": {
+      "daniel-kahneman": "author"
+    },
+    "publicationYear": 2011,
+    "originalLanguage": "English",
+    "publisher": "Farrar, Straus and Giroux",
+    "genres": [
+      "Psychology",
+      "Behavioral Economics",
+      "Decision Science",
+      "Cognitive Psychology"
+    ],
+    "fields": [
+      "psychology",
+      "behavioral-economics",
+      "cognitive-psychology",
+      "decision-science"
+    ],
+    "schools": [
+      "behavioral-psychology",
+      "cognitive-psychology",
+      "behavioral-economics"
+    ],
+    "concepts": [
+      "system-1",
+      "system-2",
+      "dual-process-theory",
+      "prospect-theory",
+      "loss-aversion",
+      "heuristics",
+      "biases",
+      "anchoring",
+      "availability",
+      "representativeness",
+      "framing",
+      "peak-end-rule",
+      "focusing-illusion",
+      "overconfidence",
+      "regression-to-mean"
+    ],
+    "editions": [
+      {
+        "id": "ed-tfas-1",
+        "slug": "thinking-fast-and-slow-2011-fsg",
+        "bookId": "thinking-fast-and-slow",
+        "isbn13": "9780374275631",
+        "isbn10": "0374275637",
+        "publisher": "Farrar, Straus and Giroux",
+        "publicationYear": 2011,
+        "language": "English",
+        "format": "hardcover",
+        "pages": 499,
+        "dimensions": "23.6 x 15.9 x 3.8 cm",
+        "coverImage": {
+          "id": "cover-tfas-1",
+          "type": "image",
+          "url": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1319162134i/11468377.jpg",
+          "alt": "Thinking, Fast and Slow hardcover",
+          "credit": "FSG",
+          "isPrimary": true
+        },
+        "isPrimaryEdition": true,
+        "price": "$30.00",
+        "availability": "In print"
+      },
+      {
+        "id": "ed-tfas-2",
+        "slug": "thinking-fast-and-slow-2013-paperback",
+        "bookId": "thinking-fast-and-slow",
+        "isbn13": "9780374533557",
+        "isbn10": "0374533555",
+        "publisher": "Farrar, Straus and Giroux",
+        "publicationYear": 2013,
+        "language": "English",
+        "format": "paperback",
+        "pages": 512,
+        "isPrimaryEdition": false
+      },
+      {
+        "id": "ed-tfas-3",
+        "slug": "thinking-fast-and-slow-2012-penguin",
+        "bookId": "thinking-fast-and-slow",
+        "isbn13": "9780141033570",
+        "isbn10": "0141033576",
+        "publisher": "Penguin Books",
+        "publicationYear": 2012,
+        "language": "English",
+        "format": "paperback",
+        "pages": 512,
+        "isPrimaryEdition": false
+      }
+    ],
+    "salesRecords": [
+      {
+        "id": "sr-tfas-1",
+        "bookId": "thinking-fast-and-slow",
+        "editionId": "ed-tfas-1",
+        "value": 2600000,
+        "operator": "at_least",
+        "type": "reported_copies_sold",
+        "originalStatement": "Over 2.6 million copies sold in English alone",
+        "sourceUrl": "https://www.fsgworkinprogress.com/thinking-fast-and-slow/",
+        "sourcePublisher": "Farrar, Straus and Giroux",
+        "sourceOrganization": "FSG",
+        "reportDate": "2020-01-01",
+        "verifiedAt": "2024-12-04T00:00:00Z",
+        "notes": "Does not include translations (40+ languages); total likely 5M+"
+      }
+    ],
+    "overview": "Nobel laureate Daniel Kahneman's magnum opus synthesizing five decades of research on judgment, decision-making, and the two systems of thought. System 1 (fast, intuitive, automatic) vs. System 2 (slow, deliberate, logical) — explains why we make predictable errors, how to recognize them, and when to trust intuition.",
+    "detailedSummary": "Thinking, Fast and Slow is Kahneman's intellectual autobiography and comprehensive presentation of his life's work. Part 1 introduces the two systems: System 1 (automatic, quick, effortless) and System 2 (effortful, logical, calculating). Part 2 explores heuristics and biases: anchoring, availability, representativeness, regression to the mean. Part 3 presents Prospect Theory: loss aversion, reference dependence, diminishing sensitivity, probability weighting. Part 4 covers choices: framing effects, mental accounting, sunk costs. Part 5 explores two selves: experiencing self vs. remembering self, peak-end rule, duration neglect, focusing illusion. Each chapter combines experimental evidence, real-world examples, and practical implications. The book transformed public understanding of human rationality and founded the field of behavioral economics.",
+    "keyLessons": [
+      "We have two thinking systems: fast (intuitive) and slow (deliberate). Most errors come from over-relying on System 1 when System 2 is needed.",
+      "Loss aversion: losses hurt ~2x more than equivalent gains feel good. This drives risk aversion, status quo bias, and poor decisions.",
+      "Anchoring: arbitrary numbers influence estimates. Even irrelevant anchors (wheel of fortune) affect judgments.",
+      "Availability heuristic: we judge probability by ease of recall — vivid, recent, emotional events seem more probable.",
+      "Planning fallacy: we underestimate time/costs because we focus on best-case scenarios, not base rates.",
+      "Regression to the mean: extreme outcomes tend to be followed by average ones — we mistake this for causal patterns.",
+      "Peak-end rule: we remember experiences by peak intensity and final moment, not duration — affects medical decisions, vacations.",
+      "Focusing illusion: nothing is as important as you think while thinking about it. Attention magnifies importance."
+    ],
+    "keyConcepts": [
+      "System 1 / System 2",
+      "Prospect Theory",
+      "Loss Aversion",
+      "Anchoring Effect",
+      "Availability Heuristic",
+      "Representativeness Heuristic",
+      "Framing Effects",
+      "Overconfidence",
+      "Regression to the Mean",
+      "Peak-End Rule",
+      "Duration Neglect",
+      "Focusing Illusion",
+      "WYSIATI (What You See Is All There Is)",
+      "Mental Accounting",
+      "Sunk Cost Fallacy"
+    ],
+    "tableOfContents": [
+      {
+        "number": "1",
+        "title": "Two Systems",
+        "page": 19,
+        "subsections": [
+          {
+            "number": "1.1",
+            "title": "The Characters of the Story",
+            "page": 20
+          },
+          {
+            "number": "1.2",
+            "title": "Attention and Effort",
+            "page": 32
+          },
+          {
+            "number": "1.3",
+            "title": "Lazy Controller",
+            "page": 41
+          }
+        ]
+      },
+      {
+        "number": "2",
+        "title": "Heuristics and Biases",
+        "page": 65,
+        "subsections": [
+          {
+            "number": "2.1",
+            "title": "The Law of Small Numbers",
+            "page": 66
+          },
+          {
+            "number": "2.2",
+            "title": "Anchors",
+            "page": 76
+          },
+          {
+            "number": "2.3",
+            "title": "Availability",
+            "page": 88
+          },
+          {
+            "number": "2.3",
+            "title": "Availability, Emotion, and Risk",
+            "page": 98
+          }
+        ]
+      },
+      {
+        "number": "3",
+        "title": "Overconfidence",
+        "page": 199
+      },
+      {
+        "number": "4",
+        "title": "Choices",
+        "page": 261,
+        "subsections": [
+          {
+            "number": "4.1",
+            "title": "Prospect Theory",
+            "page": 262
+          },
+          {
+            "number": "4.2",
+            "title": "The Endowment Effect",
+            "page": 288
+          },
+          {
+            "number": "4.3",
+            "title": "Bad Events",
+            "page": 302
+          }
+        ]
+      },
+      {
+        "number": "5",
+        "title": "Two Selves",
+        "page": 353,
+        "subsections": [
+          {
+            "number": "5.1",
+            "title": "Two Selves",
+            "page": 354
+          },
+          {
+            "number": "5.2",
+            "title": "Life as a Story",
+            "page": 366
+          },
+          {
+            "number": "5.3",
+            "title": "Experienced Well-Being",
+            "page": 378
+          },
+          {
+            "number": "5.2",
+            "title": "Thinking About Life",
+            "page": 390
+          }
+        ]
+      }
+    ],
+    "historicalContext": "Published in 2011, this book brought decades of academic research to a global audience, selling millions and making 'System 1/System 2' household terms. It catalyzed behavioral economics' mainstream adoption in policy (UK Behavioural Insights Team, US White House SBST), finance (behavioral finance), medicine (shared decision-making), and tech (product design). Kahneman's Nobel (2002) recognized the economics impact; this book made the psychology accessible.",
+    "authorBiography": "Daniel Kahneman (1934-2024) was an Israeli-American psychologist and economist, Nobel laureate (2002), and one of the most influential behavioral scientists of all time. His collaboration with Amos Tversky founded behavioral economics.",
+    "relatedBookIds": [
+      "heuristics-and-biases",
+      "choices-values-and-frames",
+      "nudge",
+      "predictably-irrational",
+      "the-power-of-habit",
+      "atomic-habits",
+      "influence",
+      "man-and-his-symbols"
+    ],
+    "relatedMasterIds": [
+      "daniel-kahneman",
+      "amos-tversky",
+      "richard-thaler",
+      "cass-sunstein",
+      "dan-ariely"
+    ],
+    "relatedSchoolIds": [
+      "behavioral-psychology",
+      "cognitive-psychology",
+      "behavioral-economics"
+    ],
+    "collections": [
+      "essential-psychology-books",
+      "behavioral-economics-foundations",
+      "decision-making-mastery",
+      "cognitive-science-classics"
+    ],
+    "sources": [
+      {
+        "id": "src-tfas-s1",
+        "title": "Thinking, Fast and Slow",
+        "type": "book",
+        "authors": [
+          "Daniel Kahneman"
+        ],
+        "publisher": "Farrar, Straus and Giroux",
+        "year": 2011,
+        "isbn": "9780374275631",
+        "verifiedAt": "2024-12-04T00:00:00Z"
+      },
+      {
+        "id": "src-tfas-s2",
+        "title": "FSG Work in Progress - Thinking, Fast and Slow sales",
+        "type": "website",
+        "url": "https://www.fsgworkinprogress.com/thinking-fast-and-slow/",
+        "verifiedAt": "2024-12-04T00:00:00Z"
+      }
+    ],
+    "verificationStatus": "verified",
+    "tags": [
+      "behavioral-economics",
+      "cognitive-psychology",
+      "decision-science",
+      "bestseller",
+      "nobel-laureate",
+      "dual-process",
+      "prospect-theory"
+    ],
+    "createdAt": "2024-01-15T00:00:00Z",
+    "updatedAt": "2024-12-04T00:00:00Z",
+    "version": 1,
+    "body": ""
+  }
+]

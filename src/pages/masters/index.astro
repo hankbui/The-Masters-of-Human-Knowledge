@@ -1,0 +1,300 @@
+---
+/**
+ * THE MASTERS OF HUMAN KNOWLEDGE — Masters Directory
+ * Global directory of historical and contemporary thinkers
+ */
+
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection } from "../../data/loaders.js";
+
+const masters = await getCollection('masters');
+const fields = await getCollection('fields');
+const schools = await getCollection('schools');
+
+// Sort options
+const sort = Astro.url.searchParams.get('sort') || 'influence';
+const fieldFilter = Astro.url.searchParams.get('field');
+const eraFilter = Astro.url.searchParams.get('era');
+const countryFilter = Astro.url.searchParams.get('country');
+const schoolFilter = Astro.url.searchParams.get('school');
+const page = parseInt(Astro.url.searchParams.get('page') || '1');
+const limit = 24;
+
+// Filter masters
+let filteredMasters = [...masters];
+
+if (fieldFilter) {
+  filteredMasters = filteredMasters.filter(m => m.fields.includes(fieldFilter));
+}
+if (eraFilter) {
+  filteredMasters = filteredMasters.filter(m => {
+    const birthYear = parseInt(m.birthDate?.split('-')[0] || '0');
+    // Simple era mapping
+    if (eraFilter === 'ancient') return birthYear > 0 && birthYear < 500;
+    if (eraFilter === 'medieval') return birthYear >= 500 && birthYear < 1400;
+    if (eraFilter === 'renaissance') return birthYear >= 1400 && birthYear < 1600;
+    if (eraFilter === 'enlightenment') return birthYear >= 1600 && birthYear < 1800;
+    if (eraFilter === '19th-century') return birthYear >= 1800 && birthYear < 1900;
+    if (eraFilter === '20th-century') return birthYear >= 1900 && birthYear < 2000;
+    if (eraFilter === 'contemporary') return birthYear >= 2000;
+    return true;
+  });
+}
+if (countryFilter) {
+  filteredMasters = filteredMasters.filter(m => m.nationality?.includes(countryFilter));
+}
+if (schoolFilter) {
+  filteredMasters = filteredMasters.filter(m => m.schools.includes(schoolFilter));
+}
+
+// Sort
+switch (sort) {
+  case 'alphabetical':
+    filteredMasters.sort((a, b) => a.name.localeCompare(b.name));
+    break;
+  case 'chronological':
+    filteredMasters.sort((a, b) => (a.birthDate || '').localeCompare(b.birthDate || ''));
+    break;
+  case 'books':
+    filteredMasters.sort((a, b) => (b.books?.length || 0) - (a.books?.length || 0));
+    break;
+  default: // influence
+    filteredMasters.sort((a, b) => (b.books?.length || 0) - (a.books?.length || 0));
+}
+
+// Pagination
+const totalPages = Math.ceil(filteredMasters.length / limit);
+const paginatedMasters = filteredMasters.slice((page - 1) * limit, page * limit);
+
+// Get unique values for filters
+const allCountries = [...new Set(masters.flatMap(m => m.nationality || []))].sort();
+const allEras = ['ancient', 'medieval', 'renaissance', 'enlightenment', '19th-century', '20th-century', 'contemporary'];
+---
+
+<BaseLayout
+  title="Masters Directory"
+  description="Explore the global directory of historical and contemporary thinkers. Filter by field, era, country, school of thought, and more."
+>
+  <section class="py-8 lg:py-12" aria-labelledby="masters-title">
+    <div class="container mx-auto px-4">
+      <!-- Header -->
+      <header class="mb-8 lg:mb-12">
+        <h1 id="masters-title" class="font-display font-semibold text-4xl lg:text-5xl text-text-primary mb-4">
+          Masters Directory
+        </h1>
+        <p class="text-lg text-text-secondary max-w-3xl">
+          {masters.length} thinkers from across human history — philosophers, scientists, psychologists, entrepreneurs, and visionaries who shaped civilization.
+        </p>
+      </header>
+
+      <!-- Filters -->
+      <div class="bg-bg-card border border-border-secondary rounded-xl p-4 lg:p-6 mb-8">
+        <form method="GET" class="space-y-4 lg:space-y-0 lg:grid lg:grid-cols-6 lg:gap-4 lg:items-end">
+          <!-- Search -->
+          <div class="lg:col-span-2">
+            <label for="search" class="block text-xs font-medium text-text-muted mb-1">Search</label>
+            <input
+              type="search"
+              id="search"
+              name="q"
+              placeholder="Search by name..."
+              class="w-full h-10 px-4 bg-bg-tertiary border border-border-secondary rounded-lg text-text-primary placeholder-text-muted focus:border-border-focus focus:outline-none focus:ring-2 focus:ring-accent-primary/20 transition-all"
+            />
+          </div>
+
+          <!-- Field Filter -->
+          <div>
+            <label for="field" class="block text-xs font-medium text-text-muted mb-1">Field</label>
+            <select
+              id="field"
+              name="field"
+              class="w-full h-10 px-4 bg-bg-tertiary border border-border-secondary rounded-lg text-text-primary focus:border-border-focus focus:outline-none focus:ring-2 focus:ring-accent-primary/20 transition-all appearance-none bg-no-repeat bg-right"
+              class="select-with-arrow"
+            >
+              <option value="">All Fields</option>
+              {fields.map(f => (
+                <option key={f.slug} value={f.id} selected={fieldFilter === f.id}>{f.name}</option>
+              ))}
+            </select>
+          </div>
+
+          <!-- Era Filter -->
+          <div>
+            <label for="era" class="block text-xs font-medium text-text-muted mb-1">Era</label>
+            <select
+              id="era"
+              name="era"
+              class="w-full h-10 px-4 bg-bg-tertiary border border-border-secondary rounded-lg text-text-primary focus:border-border-focus focus:outline-none focus:ring-2 focus:ring-accent-primary/20 transition-all appearance-none bg-no-repeat bg-right"
+              class="select-with-arrow"
+            >
+              <option value="">All Eras</option>
+              {allEras.map(e => (
+                <option key={e} value={e} selected={eraFilter === e}>{e.charAt(0).toUpperCase() + e.slice(1).replace('-', ' ')}</option>
+              ))}
+            </select>
+          </div>
+
+          <!-- Country Filter -->
+          <div>
+            <label for="country" class="block text-xs font-medium text-text-muted mb-1">Country</label>
+            <select
+              id="country"
+              name="country"
+              class="w-full h-10 px-4 bg-bg-tertiary border border-border-secondary rounded-lg text-text-primary focus:border-border-focus focus:outline-none focus:ring-2 focus:ring-accent-primary/20 transition-all appearance-none bg-no-repeat bg-right"
+              class="select-with-arrow"
+            >
+              <option value="">All Countries</option>
+              {allCountries.slice(0, 30).map(c => (
+                <option key={c} value={c} selected={countryFilter === c}>{c}</option>
+              ))}
+            </select>
+          </div>
+
+          <!-- School Filter -->
+          <div>
+            <label for="school" class="block text-xs font-medium text-text-muted mb-1">School</label>
+            <select
+              id="school"
+              name="school"
+              class="w-full h-10 px-4 bg-bg-tertiary border border-border-secondary rounded-lg text-text-primary focus:border-border-focus focus:outline-none focus:ring-2 focus:ring-accent-primary/20 transition-all appearance-none bg-no-repeat bg-right"
+              class="select-with-arrow"
+            >
+              <option value="">All Schools</option>
+              {schools.slice(0, 30).map(s => (
+                <option key={s.slug} value={s.id} selected={schoolFilter === s.id}>{s.name}</option>
+              ))}
+            </select>
+          </div>
+
+          <!-- Sort -->
+          <div class="lg:col-span-1">
+            <label for="sort" class="block text-xs font-medium text-text-muted mb-1">Sort</label>
+            <select
+              id="sort"
+              name="sort"
+              class="w-full h-10 px-4 bg-bg-tertiary border border-border-secondary rounded-lg text-text-primary focus:border-border-focus focus:outline-none focus:ring-2 focus:ring-accent-primary/20 transition-all appearance-none bg-no-repeat bg-right"
+              class="select-with-arrow"
+            >
+              <option value="influence" selected={sort === 'influence'}>Influence</option>
+              <option value="alphabetical" selected={sort === 'alphabetical'}>Alphabetical</option>
+              <option value="chronological" selected={sort === 'chronological'}>Chronological</option>
+              <option value="books" selected={sort === 'books'}>Most Books</option>
+            </select>
+          </div>
+
+          <!-- Submit / Clear -->
+          <div class="lg:col-span-6 flex flex-wrap gap-2 pt-2 border-t border-border-secondary">
+            <button type="submit" class="px-4 py-2 bg-text-primary text-bg-primary font-medium rounded-lg hover:bg-text-secondary transition-colors">Apply Filters</button>
+            <a href="/masters/" class="px-4 py-2 border border-border-secondary text-text-secondary font-medium rounded-lg hover:border-accent-primary hover:text-accent-primary transition-colors">Clear All</a>
+            <span class="text-sm text-text-muted self-center ml-auto">Showing {paginatedMasters.length} of {filteredMasters.length} masters</span>
+          </div>
+        </form>
+      </div>
+
+      <!-- Alphabetical Quick Nav -->
+      <nav class="mb-6 flex flex-wrap gap-1" aria-label="Alphabetical navigation">
+        {['A','B','C','D','E','F','G','H','I','J','K','L','M','N','O','P','Q','R','S','T','U','V','W','X','Y','Z'].map(letter => (
+          <a
+            key={letter}
+            href={`/masters/?letter=${letter}`}
+            class="px-3 py-1.5 text-sm font-medium text-text-secondary hover:text-text-primary hover:bg-bg-tertiary rounded-md transition-colors"
+            aria-label={`Names starting with ${letter}`}
+          >
+            {letter}
+          </a>
+        ))}
+      </nav>
+
+      <!-- Masters Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6" role="list">
+        {paginatedMasters.map(master => (
+          <article key={master.slug} class="group" role="listitem">
+            <a href={`/masters/${master.slug}/`} class="block">
+              <div class="relative aspect-square overflow-hidden rounded-xl bg-bg-tertiary mb-3 group-hover:shadow-xl transition-shadow duration-300">
+                {master.portraits?.[0] ? (
+                  <img src={master.portraits[0].url} alt={master.name} class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                ) : (
+                  <div class="w-full h-full flex items-center justify-center text-text-muted">
+                    <svg class="w-16 h-16" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+                    </svg>
+                  </div>
+                )}
+                {master.credibilityTier && (
+                  <span class="absolute top-2 left-2 px-2 py-0.5 text-xs font-medium rounded-full bg-bg-primary/90 backdrop-blur-sm border border-border-secondary">
+                    {master.credibilityTier.replace('-', ' ').replace(/\b\w/g, c => c.toUpperCase())}
+                  </span>
+                )}
+              </div>
+              <h3 class="font-display font-semibold text-base text-text-primary mb-1 group-hover:text-accent-primary transition-colors">{master.name}</h3>
+              <p class="text-xs text-text-muted mb-1">
+                {master.birthDate?.split('-')[0] || ''}–{master.deathDate?.split('-')[0] || 'Present'}
+              </p>
+              <p class="text-xs text-text-muted mb-2">
+                {master.nationality?.[0] || 'Unknown'} • {master.professions?.[0] || 'Thinker'}
+              </p>
+              <p class="text-sm text-text-secondary line-clamp-2 mb-2">{master.shortDescription}</p>
+              <div class="flex flex-wrap gap-2 text-xs text-text-muted">
+                {master.fields?.slice(0, 2).map(f => (
+                  <span key={f} class="px-2 py-0.5 bg-bg-tertiary rounded">{f}</span>
+                ))}
+              </div>
+            </a>
+          </article>
+        ))}
+      </div>
+
+      {paginatedMasters.length === 0 && (
+        <div class="text-center py-16">
+          <svg class="w-16 h-16 mx-auto text-text-muted/50 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+          <h2 class="font-display font-semibold text-xl text-text-primary mb-2">No masters found</h2>
+          <p class="text-text-secondary mb-6">Try adjusting your filters or search terms.</p>
+          <a href="/masters/" class="px-6 py-3 border-2 border-border-primary text-text-primary font-medium rounded-lg hover:bg-bg-tertiary transition-colors">Clear Filters</a>
+        </div>
+      )}
+
+      <!-- Pagination -->
+      {totalPages > 1 && (
+        <nav class="mt-10 flex items-center justify-center gap-2" aria-label="Pagination">
+          {page > 1 && (
+            <a href={`${Astro.url.pathname}?${new URLSearchParams({ ...Object.fromEntries(Astro.url.searchParams), page: String(page - 1) })}`} class="px-4 py-2 border border-border-secondary text-text-secondary rounded-lg hover:border-accent-primary hover:text-accent-primary transition-colors">
+              Previous
+            </a>
+          )}
+          <div class="flex items-center gap-1">
+            {Array.from({ length: Math.min(5, totalPages) }, (_, i) => {
+              let pageNum: number;
+              if (totalPages <= 5) pageNum = i + 1;
+              else if (page <= 3) pageNum = i + 1;
+              else if (page >= totalPages - 2) pageNum = totalPages - 4 + i;
+              else pageNum = page - 2 + i;
+
+              return (
+                <a
+                  key={pageNum}
+                  href={`${Astro.url.pathname}?${new URLSearchParams({ ...Object.fromEntries(Astro.url.searchParams), page: String(pageNum) })}`}
+                  class={`w-10 h-10 flex items-center justify-center text-sm font-medium rounded-lg transition-colors ${
+                    page === pageNum
+                      ? 'bg-accent-primary text-bg-primary'
+                      : 'text-text-secondary hover:text-text-primary hover:bg-bg-tertiary'
+                  }`}
+                  aria-label={`Page ${pageNum}`}
+                  aria-current={page === pageNum ? 'page' : undefined}
+                >
+                  {pageNum}
+                </a>
+              );
+            })}
+          </div>
+          {page < totalPages && (
+            <a href={`${Astro.url.pathname}?${new URLSearchParams({ ...Object.fromEntries(Astro.url.searchParams), page: String(page + 1) })}`} class="px-4 py-2 border border-border-secondary text-text-secondary rounded-lg hover:border-accent-primary hover:text-accent-primary transition-colors">
+              Next
+            </a>
+          )}
+        </nav>
+      )}
+    </div>
+  </section>
+</BaseLayout>

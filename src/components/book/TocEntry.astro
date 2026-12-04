@@ -1,0 +1,26 @@
+---
+/**
+ * TocEntry component for rendering table of contents entries
+ */
+
+interface Props {
+  entry: any;
+  level: number;
+}
+
+const { entry, level } = Astro.props;
+const indent = level * 1.5;
+---
+
+<div class="flex items-baseline gap-2" style={{ paddingLeft: `${indent}rem` }}>
+  {entry.number && <span class="text-text-muted font-mono text-sm shrink-0">{entry.number}</span>}
+  <span class="text-text-primary">{entry.title}</span>
+  {entry.page && <span class="text-text-muted ml-auto font-mono text-sm">{entry.page}</span>}
+</div>
+{entry.subsections && entry.subsections.length > 0 && (
+  <div class="mt-1 space-y-1">
+    {entry.subsections.map((sub: any) => (
+      <TocEntry entry={sub} level={level + 1} />
+    ))}
+  </div>
+)}

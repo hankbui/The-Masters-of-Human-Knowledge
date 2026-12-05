@@ -56,13 +56,11 @@ jobs:
 
       - name: Build Chinese
         run: |
-          # Temporarily modify astro.config.mjs to set Chinese as default locale
+          # Build with Chinese as default locale, but keep prefixDefaultLocale: false
+          # and use a custom base path for Chinese
           sed -i "s/defaultLocale: 'en'/defaultLocale: 'zh-CN'/" astro.config.mjs
-          sed -i "s/prefixDefaultLocale: false/prefixDefaultLocale: true/" astro.config.mjs
+          sed -i "s|base: BASE_PATH|base: BASE_PATH + '/zh-CN'|" astro.config.mjs
           npm run build
-          # Move Chinese build to zh-CN subdirectory
-          mkdir -p dist/zh-CN
-          mv dist/* dist/zh-CN/ 2>/dev/null || true
 
       - name: Upload Chinese build artifacts
         uses: actions/upload-artifact@v4

@@ -6,9 +6,8 @@
 
 import '../styles/global.css';
 import LanguageSwitcher from '../components/i18n/LanguageSwitcher.astro';
-import { getLocale, getAlternateUrls, getCanonicalUrl } from '../i18n/astro';
+import { getLocale, getAlternateUrls, getCanonicalUrl, createT } from '../i18n/astro';
 import { Locale } from '../i18n/config';
-import { createT } from '../i18n';
 
 interface Props {
   title: string;
@@ -32,7 +31,7 @@ const {
 
 // i18n setup
 const locale = getLocale(Astro) as Locale;
-const t = createT(locale);
+const t = await createT(Astro);
 const alternateUrls = getAlternateUrls(Astro);
 const pageUrl = getCanonicalUrl(Astro);
 const siteName = t('site.name');

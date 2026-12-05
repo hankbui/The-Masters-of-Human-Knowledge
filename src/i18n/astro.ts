@@ -76,10 +76,10 @@ export function buildLocalizedUrl(path: string, locale: string): string {
 /**
  * Create translation function for use in Astro components
  */
-export function createT(astro: AstroGlobal) {
+export async function createT(astro: AstroGlobal) {
   const locale = getLocale(astro);
-  const { createT } = await import('./index.js');
-  return createT(locale);
+  const { createT: createTInternal } = await import('./index.js');
+  return createTInternal(locale);
 }
 
 /**

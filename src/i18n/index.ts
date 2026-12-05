@@ -5,7 +5,8 @@
 
 import en from './locales/en.json';
 import zhCN from './locales/zh-CN.json';
-import { Locale, defaultLocale, isValidLocale, localeConfigs } from './config';
+import type { Locale } from './config';
+import { defaultLocale, isValidLocale, localeConfigs } from './config';
 
 type TranslationDict = typeof en;
 

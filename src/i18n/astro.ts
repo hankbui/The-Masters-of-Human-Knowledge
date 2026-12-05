@@ -102,32 +102,3 @@ export async function createT(astro: AstroGlobal) {
   const { createT: createTInternal } = await import('./index.js');
   return createTInternal(locale);
 }
-
-/**
- * Get locale-aware canonical URL
- */
-export function getCanonicalUrl(astro: AstroGlobal): string {
-  const locale = getLocale(astro);
-  const pathWithoutLocale = getPathWithoutLocale(astro);
-  const baseUrl = 'https://hankbui.github.io/The-Masters-of-Human-Knowledge';
-
-  if (locale === 'en') {
-    return `${baseUrl}${pathWithoutLocale}`;
-  }
-
-  return `${baseUrl}/zh-CN${pathWithoutLocale}`;
-}
-
-/**
- * Get hreflang links for SEO
- */
-export function getHreflangLinks(astro: AstroGlobal): Array<{ hrefLang: string; href: string }> {
-  const pathWithoutLocale = getPathWithoutLocale(astro);
-  const baseUrl = 'https://hankbui.github.io/The-Masters-of-Human-Knowledge';
-
-  return [
-    { hrefLang: 'en', href: `${baseUrl}${pathWithoutLocale}` },
-    { hrefLang: 'zh-CN', href: `${baseUrl}/zh-CN${pathWithoutLocale}` },
-    { hrefLang: 'x-default', href: `${baseUrl}${pathWithoutLocale}` }
-  ];
-}

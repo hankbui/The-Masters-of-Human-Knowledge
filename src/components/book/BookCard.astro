@@ -12,7 +12,8 @@ const { book, variant = 'grid' } = Astro.props;
 // Support both content collection format (book.data) and direct JSON format (book)
 const data = book.data || book;
 const primaryEdition = data.editions?.find((e: any) => e.isPrimaryEdition) || data.editions?.[0];
-const basePath = '/The-Masters-of-Human-Knowledge';
+import { buildEntityUrl } from '../../lib/url';
+const bookUrl = buildEntityUrl('book', book.slug);
 ---
 
 {
@@ -29,7 +30,7 @@ const basePath = '/The-Masters-of-Human-Knowledge';
       </div>
       <div class="flex-1 min-w-0">
         <h3 class="font-display font-semibold text-base text-text-primary">
-          <a href={`${basePath}/books/${book.slug}/`} class="hover:text-accent-primary transition-colors">{data.title}</a>
+          <a href={bookUrl} class="hover:text-accent-primary transition-colors">{data.title}</a>
         </h3>
         <p class="text-xs text-text-muted mb-1">{data.publicationYear}</p>
         <p class="text-sm text-text-secondary line-clamp-2">{data.overview || data.detailedSummary?.slice(0, 200) || 'No description available.'}</p>
@@ -50,7 +51,7 @@ const basePath = '/The-Masters-of-Human-Knowledge';
     </article>
   ) : (
     <article class="group">
-      <a href={`${basePath}/books/${book.slug}/`} class="block">
+      <a href={bookUrl} class="block">
         <div class="relative aspect-[2/3] overflow-hidden rounded-lg bg-bg-tertiary mb-3 group-hover:shadow-lg transition-shadow duration-300">
           {primaryEdition?.coverImage ? (
             <img src={primaryEdition.coverImage.url} alt={data.title} class="w-full h-full object-cover group-hover:scale-102 transition-transform duration-500" loading="lazy" />

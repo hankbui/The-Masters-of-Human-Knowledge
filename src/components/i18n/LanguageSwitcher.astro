@@ -1,0 +1,194 @@
+---
+/**
+ * Language Switcher Component
+ * Displays a dropdown/button to switch between locales
+ */
+
+import { Locale, defaultLocale, isValidLocale, localeConfigs } from '../../i18n/config';
+import { buildLocalizedPath } from '../../i18n';
+
+interface Props {
+  currentLocale: Locale;
+  currentPath: string;
+  variant?: 'dropdown' | 'button' | 'minimal';
+}
+
+const { currentLocale, currentPath, variant = 'dropdown' } = Astro.props;
+
+const otherLocales: Locale[] = ['en', 'zh-CN'].filter(l => l !== currentLocale);
+
+---
+
+<div class="relative" id="language-switcher">
+  {variant === 'button' && (
+    <div class="flex items-center gap-1">
+      {(['en', 'zh-CN'] as const).map(locale => (
+        <a
+          key={locale}
+          href={buildLocalizedPath(Astro.url.pathname, locale)}
+          class={`px-3 py-1.5 text-sm font-medium rounded-lg transition-colors ${
+            currentLocale === locale
+              ? 'bg-accent-primary text-bg-primary'
+              : 'text-text-secondary hover:text-text-primary hover:bg-bg-tertiary'
+          }`}
+          aria-current={currentLocale === locale ? 'page' : undefined}
+          aria-label={locale === 'en' ? 'English' : '中文'}
+        >
+          {locale === 'en' ? 'EN' : '中文'}
+        </a>
+      ))}
+    </div>
+  )}
+
+  {variant === 'dropdown' && (
+    <div class="relative inline-block text-left">
+      <button
+        id="language-menu-button"
+        type="button"
+        aria-expanded="false"
+        aria-haspopup="true"
+        aria-label="Select language"
+        class="flex items-center gap-2 px-3 py-2 text-sm font-medium text-text-secondary hover:text-text-primary hover:bg-bg-tertiary rounded-lg transition-colors focus:outline-none focus:ring-2 focus:ring-accent-primary focus:ring-offset-2 focus:ring-offset-bg-primary"
+      >
+        <span class="flex items-center gap-1">
+          {currentLocale === 'en' ? (
+            <>
+              <svg class="w-5 h-5" viewBox="0 0 120 80" aria-hidden="true">
+                <rect width="120" height="80" fill="#00247d"/>
+                <rect x="20" y="20" width="80" height="40" fill="#fff"/>
+                <rect x="20" y="20" width="80" height="40" fill="#cf142b"/>
+              </svg>
+              <span class="hidden sm:inline">English</span>
+            </>
+          ) : (
+            <>
+              <svg class="w-5 h-5" viewBox="0 0 120 80" aria-hidden="true">
+                <rect width="120" height="80" fill="#de2910"/>
+                <rect x="0" y="0" width="120" height="80" fill="none"/>
+                <g fill="#ffde00">
+                  <path d="M20,30 L35,30 L27.5,15 Z"/>
+                  <path d="M20,50 L35,50 L27.5,65 Z"/>
+                  <path d="M85,25 L100,40 L85,55 L70,40 Z"/>
+                  <path d="M60,15 L75,15 L75,65 L60,65 Z"/>
+                </g>
+              </svg>
+              <span class="hidden sm:inline">中文</span>
+            </>
+          )}
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+          </svg>
+        </span>
+      </button>
+
+      <div
+        id="language-menu"
+        role="menu"
+        aria-orientation="vertical"
+        aria-labelledby="language-menu-button"
+        class="absolute right-0 mt-1 min-w-[140px] bg-bg-card border border-border-secondary rounded-lg shadow-lg opacity-0 invisible transform translate-y-1 transition-all duration-200 z-50"
+      >
+        {(['en', 'zh-CN'] as const).map(locale => (
+          <a
+            key={locale}
+            href={buildLocalizedPath(Astro.url.pathname, locale)}
+            role="menuitem"
+            tabindex="-1"
+            class={`block px-4 py-2 text-sm transition-colors ${
+              currentLocale === locale
+                ? 'bg-accent-subtle text-accent-primary font-medium'
+                : 'text-text-secondary hover:text-text-primary hover:bg-bg-tertiary'
+            }`}
+            aria-current={currentLocale === locale ? 'page' : undefined}
+          >
+            <div class="flex items-center gap-3">
+              {locale === 'en' ? (
+                <svg class="w-5 h-5" viewBox="0 0 120 80" aria-hidden="true">
+                  <rect width="120" height="80" fill="#00247d"/>
+                  <rect x="20" y="20" width="80" height="40" fill="#fff"/>
+                  <rect x="20" y="20" width="80" height="40" fill="#cf142b"/>
+                </svg>
+              ) : (
+                <svg class="w-5 h-5" viewBox="0 0 120 80" aria-hidden="true">
+                  <rect width="120" height="80" fill="#de2910"/>
+                  <g fill="#ffde00">
+                    <path d="M20,30 L35,30 L27.5,15 Z"/>
+                    <path d="M20,50 L35,50 L27.5,65 Z"/>
+                    <path d="M85,25 L100,40 L85,55 L70,40 Z"/>
+                    <path d="M60,15 L75,15 L75,65 L60,65 Z"/>
+                  </g>
+                </svg>
+              )}
+              <div class="flex flex-col">
+                <span class="font-medium">{localeConfigs[locale].nativeName}</span>
+                <span class="text-xs text-text-muted">{localeConfigs[locale].name}</span>
+              </div>
+              {currentLocale === locale && (
+                <svg class="w-4 h-4 text-accent-primary ml-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                </svg>
+              )}
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+  )}
+
+  {variant === 'minimal' && (
+    <div class="flex items-center gap-1" role="group" aria-label="Language">
+      {(['en', 'zh-CN'] as const).map(locale => (
+        <a
+          key={locale}
+          href={buildLocalizedPath(Astro.url.pathname, locale)}
+          class={`px-2 py-1 text-xs font-medium rounded transition-colors ${
+            currentLocale === locale
+              ? 'bg-accent-primary text-bg-primary'
+              : 'text-text-secondary hover:text-text-primary hover:bg-bg-tertiary'
+          }`}
+          aria-current={currentLocale === locale ? 'page' : undefined}
+          aria-label={localeConfigs[locale].nativeName}
+        >
+          {locale === 'en' ? 'EN' : '中'}
+        </a>
+      ))}
+    </div>
+  )}
+</div>
+
+<script>
+  // Dropdown toggle functionality
+  const button = document.getElementById('language-menu-button');
+  const menu = document.getElementById('language-menu');
+
+  if (button && menu) {
+    button.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const isOpen = menu.classList.contains('opacity-100');
+      menu.classList.toggle('opacity-100', !isOpen);
+      menu.classList.toggle('invisible', isOpen);
+      menu.classList.toggle('translate-y-1', isOpen);
+      menu.classList.toggle('translate-y-0', !isOpen);
+      button.setAttribute('aria-expanded', (!isOpen).toString());
+    });
+
+    document.addEventListener('click', (e) => {
+      if (!button.contains(e.target) && !menu.contains(e.target)) {
+        menu.classList.remove('opacity-100');
+        menu.classList.add('invisible', 'translate-y-1');
+        menu.classList.remove('translate-y-0');
+        button.setAttribute('aria-expanded', 'false');
+      }
+    });
+
+    menu.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        menu.classList.remove('opacity-100');
+        menu.classList.add('invisible', 'translate-y-1');
+        menu.classList.remove('translate-y-0');
+        button.setAttribute('aria-expanded', 'false');
+        button.focus();
+      }
+    });
+  }
+</script>

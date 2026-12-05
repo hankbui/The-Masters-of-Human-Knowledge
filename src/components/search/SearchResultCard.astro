@@ -11,15 +11,8 @@ interface Props {
 const { entity, entityType } = Astro.props;
 const data = entity.data;
 const slug = entity.slug;
-const basePath = '/The-Masters-of-Human-Knowledge';
-let path = '';
-if (entityType === 'master') path = '/masters';
-else if (entityType === 'book') path = '/books';
-else if (entityType === 'field') path = '/fields';
-else if (entityType === 'school') path = '/schools';
-else if (entityType === 'concept') path = '/concepts';
-else if (entityType === 'collection') path = '/collections';
-const href = `${basePath}${path}/${slug}/`;
+import { buildEntityUrl } from '../../lib/url';
+const href = buildEntityUrl(entityType, slug);
 ---
 
 <article class="group p-4 bg-bg-card border border-border-secondary rounded-xl hover:border-accent-primary/50 hover:shadow-lg transition-all duration-300">

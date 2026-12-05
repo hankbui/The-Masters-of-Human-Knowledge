@@ -1,10 +1,14 @@
 ---
 /**
  * THE MASTERS OF HUMAN KNOWLEDGE — Base Layout
- * Root layout with theme support, navigation, and global styles
+ * Root layout with theme support, navigation, i18n, and global styles
  */
 
 import '../styles/global.css';
+import LanguageSwitcher from '../components/i18n/LanguageSwitcher.astro';
+import { getLocale, getAlternateUrls, getCanonicalUrl } from '../i18n/astro';
+import { Locale } from '../i18n/config';
+import { createT } from '../i18n';
 
 interface Props {
   title: string;
@@ -26,34 +30,45 @@ const {
   children,
 } = Astro.props;
 
-const pageUrl = canonicalURL || new URL(Astro.url.pathname, Astro.site).toString();
-const siteName = 'THE MASTERS OF HUMAN KNOWLEDGE';
+// i18n setup
+const locale = getLocale(Astro) as Locale;
+const t = createT(locale);
+const alternateUrls = getAlternateUrls(Astro);
+const pageUrl = getCanonicalUrl(Astro);
+const siteName = t('site.name');
 const fullTitle = `${title} | ${siteName}`;
 
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
   name: siteName,
-  url: Astro.site?.toString(),
-  description,
+  url: 'https://hankbui.github.io/The-Masters-of-Human-Knowledge/',
+  description: t('site.description'),
   potentialAction: {
     '@type': 'SearchAction',
     target: {
       '@type': 'EntryPoint',
-      urlTemplate: `${Astro.site}/search?q={search_term_string}`,
+      urlTemplate: 'https://hankbui.github.io/The-Masters-of-Human-Knowledge/search?q={search_term_string}',
     },
     'query-input': 'required name=search_term_string',
   },
+  inLanguage: locale === 'en' ? 'en' : 'zh-CN',
 };
 ---
 
 <!DOCTYPE html>
-<html lang="en" data-theme="light" class="scroll-smooth">
+<html lang={locale === 'en' ? 'en' : 'zh-CN'} data-theme="light" class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="generator" content={Astro.generator} />
     <link rel="canonical" href={pageUrl} />
+
+    <!-- Alternate language URLs -->
+    <link rel="alternate" hrefLang="en" href={alternateUrls.en} />
+    <link rel="alternate" hrefLang="zh-CN" href={alternateUrls['zh-CN']} />
+    <link rel="alternate" hrefLang="x-default" href={alternateUrls['x-default']} />
+
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <meta name="theme-color" content="#faf8f5" media="(prefers-color-scheme: light)" />
@@ -66,7 +81,8 @@ const jsonLd = {
     <meta property="og:description" content={description} />
     <meta property="og:image" content={new URL(ogImage, Astro.site).toString()} />
     <meta property="og:site_name" content={siteName} />
-    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale" content={locale === 'en' ? 'en_US' : 'zh_CN'} />
+    <meta property="og:locale:alternate" content={locale === 'en' ? 'zh_CN' : 'en_US'} />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
@@ -108,12 +124,12 @@ const jsonLd = {
           <!-- Search -->
           <div class="flex-1 max-w-xl mx-4">
             <form action="/The-Masters-of-Human-Knowledge/search" method="GET" role="search" class="relative">
-              <label for="global-search" class="visually-hidden">Search masters, books, ideas, schools...</label>
+              <label for="global-search" class="visually-hidden">{t('common.searchPlaceholder')}</label>
               <input
                 type="search"
                 id="global-search"
                 name="q"
-                placeholder="Search masters, books, ideas, schools…"
+                placeholder={t('common.searchPlaceholder')}
                 class="w-full h-10 pl-10 pr-4 bg-bg-tertiary border border-border-secondary rounded-lg text-text-primary placeholder-text-muted focus:border-border-focus focus:outline-none focus:ring-2 focus:ring-accent-primary/20 transition-all duration-200"
                 autocomplete="off"
                 aria-describedby="search-hint"
@@ -121,7 +137,7 @@ const jsonLd = {
               <svg class="absolute left-3 top-1/2 -translate-y-1/2 w-5 h-5 text-text-muted pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
               </svg>
-              <span id="search-hint" class="visually-hidden">Type to search across all knowledge entities</span>
+              <span id="search-hint" class="visually-hidden">{t('common.searchPlaceholder')}</span>
             </form>
           </div>
 
@@ -131,38 +147,41 @@ const jsonLd = {
               href="/The-Masters-of-Human-Knowledge/fields/"
               class="px-3 py-2 text-sm font-medium text-text-secondary hover:text-text-primary hover:bg-bg-tertiary rounded-md transition-colors"
             >
-              Fields
+              {t('nav.fields')}
             </a>
             <a
               href="/The-Masters-of-Human-Knowledge/masters/"
               class="px-3 py-2 text-sm font-medium text-text-secondary hover:text-text-primary hover:bg-bg-tertiary rounded-md transition-colors"
             >
-              Masters
+              {t('nav.masters')}
             </a>
             <a
               href="/The-Masters-of-Human-Knowledge/books/"
               class="px-3 py-2 text-sm font-medium text-text-secondary hover:text-text-primary hover:bg-bg-tertiary rounded-md transition-colors"
             >
-              Books
+              {t('nav.books')}
             </a>
             <a
               href="/The-Masters-of-Human-Knowledge/schools/"
               class="px-3 py-2 text-sm font-medium text-text-secondary hover:text-text-primary hover:bg-bg-tertiary rounded-md transition-colors"
             >
-              Schools
+              {t('nav.schools')}
             </a>
             <a
               href="/The-Masters-of-Human-Knowledge/collections/"
               class="px-3 py-2 text-sm font-medium text-text-secondary hover:text-text-primary hover:bg-bg-tertiary rounded-md transition-colors"
             >
-              Collections
+              {t('nav.collections')}
             </a>
             <a
               href="/The-Masters-of-Human-Knowledge/timeline/"
               class="px-3 py-2 text-sm font-medium text-text-secondary hover:text-text-primary hover:bg-bg-tertiary rounded-md transition-colors"
             >
-              Timeline
+              {t('nav.timeline')}
             </a>
+
+            <!-- Language Switcher -->
+            <LanguageSwitcher currentLocale={locale} currentPath={Astro.url.pathname} variant="dropdown" />
 
             <!-- Theme Toggle -->
             <button
@@ -195,14 +214,14 @@ const jsonLd = {
         <!-- Mobile Navigation -->
         <nav id="mobile-nav" class="lg:hidden hidden pb-4 border-b border-border-secondary" aria-label="Mobile navigation">
           <div class="flex flex-col gap-1 pt-4">
-            <a href="/The-Masters-of-Human-Knowledge/fields/" class="px-3 py-2 text-sm font-medium text-text-secondary hover:text-text-primary hover:bg-bg-tertiary rounded-md">Fields</a>
-            <a href="/The-Masters-of-Human-Knowledge/masters/" class="px-3 py-2 text-sm font-medium text-text-secondary hover:text-text-primary hover:bg-bg-tertiary rounded-md">Masters</a>
-            <a href="/The-Masters-of-Human-Knowledge/books/" class="px-3 py-2 text-sm font-medium text-text-secondary hover:text-text-primary hover:bg-bg-tertiary rounded-md">Books</a>
-            <a href="/The-Masters-of-Human-Knowledge/schools/" class="px-3 py-2 text-sm font-medium text-text-secondary hover:text-text-primary hover:bg-bg-tertiary rounded-md">Schools</a>
-            <a href="/The-Masters-of-Human-Knowledge/collections/" class="px-3 py-2 text-sm font-medium text-text-secondary hover:text-text-primary hover:bg-bg-tertiary rounded-md">Collections</a>
-            <a href="/The-Masters-of-Human-Knowledge/timeline/" class="px-3 py-2 text-sm font-medium text-text-secondary hover:text-text-primary hover:bg-bg-tertiary rounded-md">Timeline</a>
-            <a href="/The-Masters-of-Human-Knowledge/knowledge-graph/" class="px-3 py-2 text-sm font-medium text-text-secondary hover:text-text-primary hover:bg-bg-tertiary rounded-md">Knowledge Graph</a>
-            <a href="/The-Masters-of-Human-Knowledge/about/" class="px-3 py-2 text-sm font-medium text-text-secondary hover:text-text-primary hover:bg-bg-tertiary rounded-md">About</a>
+            <a href="/The-Masters-of-Human-Knowledge/fields/" class="px-3 py-2 text-sm font-medium text-text-secondary hover:text-text-primary hover:bg-bg-tertiary rounded-md">{t('nav.fields')}</a>
+            <a href="/The-Masters-of-Human-Knowledge/masters/" class="px-3 py-2 text-sm font-medium text-text-secondary hover:text-text-primary hover:bg-bg-tertiary rounded-md">{t('nav.masters')}</a>
+            <a href="/The-Masters-of-Human-Knowledge/books/" class="px-3 py-2 text-sm font-medium text-text-secondary hover:text-text-primary hover:bg-bg-tertiary rounded-md">{t('nav.books')}</a>
+            <a href="/The-Masters-of-Human-Knowledge/schools/" class="px-3 py-2 text-sm font-medium text-text-secondary hover:text-text-primary hover:bg-bg-tertiary rounded-md">{t('nav.schools')}</a>
+            <a href="/The-Masters-of-Human-Knowledge/collections/" class="px-3 py-2 text-sm font-medium text-text-secondary hover:text-text-primary hover:bg-bg-tertiary rounded-md">{t('nav.collections')}</a>
+            <a href="/The-Masters-of-Human-Knowledge/timeline/" class="px-3 py-2 text-sm font-medium text-text-secondary hover:text-text-primary hover:bg-bg-tertiary rounded-md">{t('nav.timeline')}</a>
+            <a href="/The-Masters-of-Human-Knowledge/knowledge-graph/" class="px-3 py-2 text-sm font-medium text-text-secondary hover:text-text-primary hover:bg-bg-tertiary rounded-md">{t('nav.knowledgeGraph')}</a>
+            <a href="/The-Masters-of-Human-Knowledge/about/" class="px-3 py-2 text-sm font-medium text-text-secondary hover:text-text-primary hover:bg-bg-tertiary rounded-md">{t('nav.about')}</a>
           </div>
         </nav>
       </div>
@@ -220,12 +239,12 @@ const jsonLd = {
           <!-- Brand -->
           <div class="lg:col-span-1">
             <a href="/The-Masters-of-Human-Knowledge/" class="flex items-center gap-3 mb-4" aria-label="THE MASTERS OF HUMAN KNOWLEDGE - Home">
-              <span class="font-display font-semibold text-xl text-text-primary">THE MASTERS</span>
+              <span class="font-display font-semibold text-xl text-text-primary">{t('site.name').split(' ')[0]} {t('site.name').split(' ').slice(1).join(' ')}</span>
               <span class="hidden sm:inline-block w-px h-6 bg-border-primary" aria-hidden="true"></span>
-              <span class="text-xs text-text-muted tracking-wider uppercase">Human Knowledge &bull; Wisdom &bull; Ideas &bull; Books</span>
+              <span class="text-xs text-text-muted tracking-wider uppercase">{t('site.tagline')}</span>
             </a>
             <p class="text-sm text-text-muted leading-relaxed max-w-xs">
-              An interconnected digital library of the greatest minds, ideas, philosophies, and books throughout human history.
+              {t('site.description')}
             </p>
           </div>
 
@@ -233,32 +252,29 @@ const jsonLd = {
           <nav aria-label="Footer navigation">
             <h3 class="font-semibold text-text-primary mb-4">Explore</h3>
             <ul class="space-y-2 text-sm text-text-secondary">
-              <li><a href="/The-Masters-of-Human-Knowledge/fields/" class="hover:text-accent-primary transition-colors">Fields of Knowledge</a></li>
-              <li><a href="/The-Masters-of-Human-Knowledge/masters/" class="hover:text-accent-primary transition-colors">Masters Directory</a></li>
-              <li><a href="/The-Masters-of-Human-Knowledge/books/" class="hover:text-accent-primary transition-colors">Books Library</a></li>
-              <li><a href="/The-Masters-of-Human-Knowledge/schools/" class="hover:text-accent-primary transition-colors">Schools of Thought</a></li>
-              <li><a href="/The-Masters-of-Human-Knowledge/collections/" class="hover:text-accent-primary transition-colors">Collections & Reading Paths</a></li>
-              <li><a href="/The-Masters-of-Human-Knowledge/timeline/" class="hover:text-accent-primary transition-colors">Historical Timeline</a></li>
-              <li><a href="/The-Masters-of-Human-Knowledge/knowledge-graph/" class="hover:text-accent-primary transition-colors">Knowledge Graph</a></li>
+              <li><a href="/The-Masters-of-Human-Knowledge/fields/" class="hover:text-accent-primary transition-colors">{t('footer.fields')}</a></li>
+              <li><a href="/The-Masters-of-Human-Knowledge/masters/" class="hover:text-accent-primary transition-colors">{t('footer.masters')}</a></li>
+              <li><a href="/The-Masters-of-Human-Knowledge/books/" class="hover:text-accent-primary transition-colors">{t('footer.books')}</a></li>
+              <li><a href="/The-Masters-of-Human-Knowledge/schools/" class="hover:text-accent-primary transition-colors">{t('footer.schools')}</a></li>
+              <li><a href="/The-Masters-of-Human-Knowledge/collections/" class="hover:text-accent-primary transition-colors">{t('footer.collections')}</a></li>
+              <li><a href="/The-Masters-of-Human-Knowledge/timeline/" class="hover:text-accent-primary transition-colors">{t('footer.timeline')}</a></li>
+              <li><a href="/The-Masters-of-Human-Knowledge/knowledge-graph/" class="hover:text-accent-primary transition-colors">{t('footer.knowledgeGraph')}</a></li>
             </ul>
           </nav>
 
-          <!-- Resources -->
-          <nav aria-label="Footer resources">
-            <h3 class="font-semibold text-text-primary mb-4">Resources</h3>
             <ul class="space-y-2 text-sm text-text-secondary">
-              <li><a href="/The-Masters-of-Human-Knowledge/about/" class="hover:text-accent-primary transition-colors">About This Project</a></li>
-              <li><a href="/The-Masters-of-Human-Knowledge/contributing/" class="hover:text-accent-primary transition-colors">Contribute Data</a></li>
-              <li><a href="/The-Masters-of-Human-Knowledge/research-standards/" class="hover:text-accent-primary transition-colors">Research Standards</a></li>
-              <li><a href="/The-Masters-of-Human-Knowledge/sources/" class="hover:text-accent-primary transition-colors">Sources & Citations</a></li>
-              <li><a href="/The-Masters-of-Human-Knowledge/changelog/" class="hover:text-accent-primary transition-colors">Changelog</a></li>
-              <li><a href="/The-Masters-of-Human-Knowledge/roadmap/" class="hover:text-accent-primary transition-colors">Roadmap</a></li>
+              <li><a href="/The-Masters-of-Human-Knowledge/about/" class="hover:text-accent-primary transition-colors">{t('footer.about')}</a></li>
+              <li><a href="/The-Masters-of-Human-Knowledge/contributing/" class="hover:text-accent-primary transition-colors">{t('footer.contribute')}</a></li>
+              <li><a href="/The-Masters-of-Human-Knowledge/research-standards/" class="hover:text-accent-primary transition-colors">{t('footer.researchStandards')}</a></li>
+              <li><a href="/The-Masters-of-Human-Knowledge/sources/" class="hover:text-accent-primary transition-colors">{t('footer.sources')}</a></li>
+              <li><a href="/The-Masters-of-Human-Knowledge/changelog/" class="hover:text-accent-primary transition-colors">{t('footer.changelog')}</a></li>
+              <li><a href="/The-Masters-of-Human-Knowledge/roadmap/" class="hover:text-accent-primary transition-colors">{t('footer.roadmap')}</a></li>
             </ul>
           </nav>
 
           <!-- Connect -->
           <div>
-            <h3 class="font-semibold text-text-primary mb-4">Connect</h3>
+            <h3 class="font-semibold text-text-primary mb-4">{t('footer.connect')}</h3>
             <ul class="space-y-2 text-sm text-text-secondary">
               <li>
                 <a href="https://github.com/hankbui/The-Masters-of-Human-Knowledge" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 hover:text-accent-primary transition-colors">
@@ -266,22 +282,22 @@ const jsonLd = {
                   GitHub
                 </a>
               </li>
-              <li><a href="mailto:hello@themasters.org" class="hover:text-accent-primary transition-colors">Contact</a></li>
-              <li><a href="/The-Masters-of-Human-Knowledge/newsletter" class="hover:text-accent-primary transition-colors">Newsletter</a></li>
+              <li><a href="mailto:hello@themasters.org" class="hover:text-accent-primary transition-colors">{t('footer.contact')}</a></li>
+              <li><a href="/The-Masters-of-Human-Knowledge/newsletter" class="hover:text-accent-primary transition-colors">{t('footer.newsletter')}</a></li>
             </ul>
           </div>
         </div>
 
         <!-- Bottom Bar -->
         <div class="mt-12 pt-8 border-t border-border-secondary flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-text-muted">
-          <p>&copy; 2024 THE MASTERS OF HUMAN KNOWLEDGE. All rights reserved.</p>
+          <p>&copy; 2024 {t('site.name')}. {t('footer.copyright')}</p>
           <div class="flex items-center gap-6">
-            <a href="/The-Masters-of-Human-Knowledge/privacy" class="hover:text-text-primary transition-colors">Privacy</a>
-            <a href="/The-Masters-of-Human-Knowledge/terms" class="hover:text-text-primary transition-colors">Terms</a>
-            <a href="/The-Masters-of-Human-Knowledge/accessibility" class="hover:text-text-primary transition-colors">Accessibility</a>
+            <a href="/The-Masters-of-Human-Knowledge/privacy" class="hover:text-text-primary transition-colors">{t('footer.privacy')}</a>
+            <a href="/The-Masters-of-Human-Knowledge/terms" class="hover:text-text-primary transition-colors">{t('footer.terms')}</a>
+            <a href="/The-Masters-of-Human-Knowledge/accessibility" class="hover:text-text-primary transition-colors">{t('footer.accessibility')}</a>
           </div>
           <p class="text-xs">
-            Built with Astro &bull; Open Source &bull; Community Driven
+            {t('footer.builtWith')} &bull; {t('footer.openSource')} &bull; {t('footer.communityDriven')}
           </p>
         </div>
       </div>

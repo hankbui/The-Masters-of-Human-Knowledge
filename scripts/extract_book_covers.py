@@ -65,12 +65,18 @@ def sanitize_filename(name: str, max_length: int = 100) -> str:
 def get_file_hash(filepath: Path, length: int = 12) -> str:
     """Get short hash of file for uniqueness."""
     hasher = hashlib.md5()
-    with open(filepath, 'rb') as f:
-        # Read first and last chunks for speed
-        f.seek(0)
-        hasher.update(f.read(8192))
-        f.seek(-8192, 2)
-        hasher.update(f.read(8192))
+    try:
+        with open(filepath, 'rb') as f:
+            # Read first and last chunks for speed
+            f.seek(0)
+            hasher.update(f.read(8192))
+            file_size = f.seek(0, 2)
+            if file_size > 8192:
+                f.seek(-8192, 2)
+                hasher.update(f.read(8192))
+    except Exception:
+        # Fallback: just hash the filename
+        hasher.update(str(filepath).encode())
     return hasher.hexdigest()[:length]
 
 

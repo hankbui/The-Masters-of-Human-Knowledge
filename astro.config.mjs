@@ -26,6 +26,16 @@ export default defineConfig({
     prefetchAll: true,
     defaultStrategy: 'viewport',
   },
+  i18n: {
+    defaultLocale: 'en',
+    locales: {
+      en: 'en',
+      'zh-CN': 'zh-CN',
+    },
+    routing: {
+      prefixDefaultLocale: false,
+    },
+  },
   integrations: [
     react(),
     mdx(),

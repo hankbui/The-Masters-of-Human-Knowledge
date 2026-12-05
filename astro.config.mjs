@@ -8,12 +8,13 @@ import react from '@astrojs/react';
 import mdx from '@astrojs/mdx';
 import sitemap from '@astrojs/sitemap';
 
-const SITE_URL = 'https://themasters.org';
+const SITE_URL = 'https://hankbui.github.io';
+const BASE_PATH = '/The-Masters-of-Human-Knowledge';
 
 // https://astro.build/config
 export default defineConfig({
   site: SITE_URL,
-  base: '/',
+  base: BASE_PATH,
   output: 'static',
   trailingSlash: 'always',
   build: {

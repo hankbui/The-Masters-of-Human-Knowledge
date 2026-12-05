@@ -10,7 +10,7 @@ import SearchResultCard from '../components/search/SearchResultCard.astro';
 import { getLocale, createT } from '../i18n/astro';
 
 const locale = getLocale(Astro);
-const t = createT(locale);
+const t = await createT(Astro);
 
 const query = Astro.url.searchParams.get('q') || '';
 const type = Astro.url.searchParams.get('type') || 'all';

@@ -192,7 +192,7 @@ const filterLabels: Record<string, string> = {
       {query ? (
         totalResults > 0 ? (
           <>
-            {Object.{t('search.entries') || 'entries'}(groupedResults).map(([entityType, entities]) => (
+            {Object.entries(groupedResults).map(([entityType, entities]) => (
               <section key={entityType} class="mb-12" aria-labelledby={`${entityType}-heading`}>
                 <h2 id={`${entityType}-heading`} class="font-display font-semibold text-xl text-text-primary mb-4 flex items-center gap-2">
                   {entityTypeLabels[entityType] || entityType.charAt(0).toUpperCase() + entityType.slice(1)}
@@ -230,7 +230,7 @@ const filterLabels: Record<string, string> = {
             <h2 class="font-display font-semibold text-xl text-text-primary mb-2">{t('search.noResults', { query })}</h2>
             <p class="text-text-secondary mb-6">{t('search.suggestions')}</p>
             <a href="/The-Masters-of-Human-Knowledge/search" class="px-6 py-3 border-2 border-border-primary text-text-primary font-medium rounded-lg hover:bg-bg-tertiary transition-colors">
-              {t('common.clearSearch') || '{t('common.clearSearch') || 'Clear Search'}'}
+              {t('common.clearSearch') || 'Clear Search'}
             </a>
           </div>
         )
@@ -241,7 +241,7 @@ const filterLabels: Record<string, string> = {
             <h2 class="font-display font-semibold text-xl text-text-primary mb-4">{t('search.popularSearches') || 'Popular Searches'}</h2>
             <div class="flex flex-wrap gap-2">
               {['Jung', 'Stoicism', 'Atomic Habits', 'Kahneman', 'Aristotle', 'Psychology', 'Investing', 'Consciousness'].map(term => (
-                <a key={term} href={`/search?q=${encodeURIComponent(term)}`} class="px-4 py-2 bg-bg-tertiary border border-border-secondary text-text-secondary rounded-lg hover:border-accent-primary hover:text-accent-primary transition-colors">
+                <a key={term} href={`/The-Masters-of-Human-Knowledge/search?q=${encodeURIComponent(term)}`} class="px-4 py-2 bg-bg-tertiary border border-border-secondary text-text-secondary rounded-lg hover:border-accent-primary hover:text-accent-primary transition-colors">
                   {term}
                 </a>
               ))}

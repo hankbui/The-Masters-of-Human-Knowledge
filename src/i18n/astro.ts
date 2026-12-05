@@ -4,7 +4,8 @@
  */
 
 import type { AstroGlobal } from 'astro';
-import { Locale, defaultLocale, isValidLocale, getLocaleFromPath } from './config';
+import type { Locale } from './config';
+import { defaultLocale, isValidLocale, getLocaleFromPath } from './config';
 
 /**
  * Extract locale from Astro context

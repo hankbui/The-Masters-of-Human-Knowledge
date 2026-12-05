@@ -12,8 +12,8 @@ permissions:
   id-token: write
 
 jobs:
-  build:
-    name: Build
+  build-en:
+    name: Build English
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -28,10 +28,67 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Build
+      - name: Build English
         run: npm run build
 
-      - name: Upload build artifacts
+      - name: Upload English build artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: dist-en
+          path: dist/
+          retention-days: 7
+
+  build-zh:
+    name: Build Chinese
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build Chinese
+        run: |
+          # Temporarily modify astro.config.mjs to set Chinese as default locale
+          sed -i "s/defaultLocale: 'en'/defaultLocale: 'zh-CN'/" astro.config.mjs
+          sed -i "s/prefixDefaultLocale: false/prefixDefaultLocale: true/" astro.config.mjs
+          npm run build
+          # Move Chinese build to zh-CN subdirectory
+          mkdir -p dist/zh-CN
+          mv dist/* dist/zh-CN/ 2>/dev/null || true
+
+      - name: Upload Chinese build artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: dist-zh
+          path: dist/
+          retention-days: 7
+
+  build:
+    name: Combine Builds
+    runs-on: ubuntu-latest
+    needs: [build-en, build-zh]
+    steps:
+      - name: Download English build
+        uses: actions/download-artifact@v4
+        with:
+          name: dist-en
+          path: dist/
+
+      - name: Download Chinese build
+        uses: actions/download-artifact@v4
+        with:
+          name: dist-zh
+          path: dist/zh-CN/
+
+      - name: Upload combined build artifacts
         uses: actions/upload-artifact@v4
         with:
           name: dist

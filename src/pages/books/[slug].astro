@@ -62,9 +62,9 @@ const salesByType = salesRecords.reduce((acc, s) => {
       <!-- Breadcrumb -->
       <nav class="mb-6" aria-label="Breadcrumb">
         <ol class="flex items-center gap-2 text-sm text-text-muted">
-          <li><a href="/" class="hover:text-accent-primary transition-colors">Home</a></li>
+          <li><a href="/The-Masters-of-Human-Knowledge/" class="hover:text-accent-primary transition-colors">Home</a></li>
           <li aria-hidden="true">/</li>
-          <li><a href="/books/" class="hover:text-accent-primary transition-colors">Books</a></li>
+          <li><a href="/The-Masters-of-Human-Knowledge/books/" class="hover:text-accent-primary transition-colors">Books</a></li>
           <li aria-hidden="true">/</li>
           <li class="text-text-primary font-medium truncate" aria-current="page">{book.title}</li>
         </ol>
@@ -109,7 +109,7 @@ const salesByType = salesRecords.reduce((acc, s) => {
             <div class="flex flex-wrap gap-4 text-sm text-text-secondary mb-6">
               <div class="flex items-center gap-2">
                 <svg class="w-5 h-5 text-text-muted" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" /></svg>
-                <span>by {bookAuthors.map(a => `<a href="/masters/${a.slug}/" class="hover:text-accent-primary transition-colors">${a.name}</a>`).join(', ')}</span>
+                <span>by {bookAuthors.map(a => `<a href="/The-Masters-of-Human-Knowledge/masters/${a.slug}/" class="hover:text-accent-primary transition-colors">${a.name}</a>`).join(', ')}</span>
               </div>
               <div class="flex items-center gap-2">
                 <svg class="w-5 h-5 text-text-muted" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
@@ -285,7 +285,7 @@ const salesByType = salesRecords.reduce((acc, s) => {
           {book.overview ? (
             <div class="text-text-secondary">{book.overview}</div>
           ) : (
-            <p class="text-text-muted">Overview not yet available. <a href="/contributing" class="text-accent-primary hover:underline">Contribute this content</a>.</p>
+            <p class="text-text-muted">Overview not yet available. <a href="/The-Masters-of-Human-Knowledge/contributing" class="text-accent-primary hover:underline">Contribute this content</a>.</p>
           )}
         </div>
 
@@ -295,7 +295,7 @@ const salesByType = salesRecords.reduce((acc, s) => {
           {book.detailedSummary ? (
             <div class="text-text-secondary">{book.detailedSummary}</div>
           ) : (
-            <p class="text-text-muted">Detailed summary not yet available. <a href="/contributing" class="text-accent-primary hover:underline">Contribute this content</a>.</p>
+            <p class="text-text-muted">Detailed summary not yet available. <a href="/The-Masters-of-Human-Knowledge/contributing" class="text-accent-primary hover:underline">Contribute this content</a>.</p>
           )}
         </div>
 
@@ -314,7 +314,7 @@ const salesByType = salesRecords.reduce((acc, s) => {
               ))}
             </ol>
           ) : (
-            <p class="text-text-muted text-center py-12">Key lessons not yet documented. <a href="/contributing" class="text-accent-primary hover:underline">Contribute this content</a>.</p>
+            <p class="text-text-muted text-center py-12">Key lessons not yet documented. <a href="/The-Masters-of-Human-Knowledge/contributing" class="text-accent-primary hover:underline">Contribute this content</a>.</p>
           )}
         </div>
 
@@ -333,7 +333,7 @@ const salesByType = salesRecords.reduce((acc, s) => {
               ))}
             </div>
           ) : (
-            <p class="text-text-muted text-center py-12">Key concepts not yet documented. <a href="/contributing" class="text-accent-primary hover:underline">Contribute this content</a>.</p>
+            <p class="text-text-muted text-center py-12">Key concepts not yet documented. <a href="/The-Masters-of-Human-Knowledge/contributing" class="text-accent-primary hover:underline">Contribute this content</a>.</p>
           )}
         </div>
 
@@ -351,7 +351,7 @@ const salesByType = salesRecords.reduce((acc, s) => {
               ))}
             </div>
           ) : (
-            <p class="text-text-muted text-center py-12">Table of contents not yet available. <a href="/contributing" class="text-accent-primary hover:underline">Contribute this content</a>.</p>
+            <p class="text-text-muted text-center py-12">Table of contents not yet available. <a href="/The-Masters-of-Human-Knowledge/contributing" class="text-accent-primary hover:underline">Contribute this content</a>.</p>
           )}
         </div>
 
@@ -361,7 +361,7 @@ const salesByType = salesRecords.reduce((acc, s) => {
           {book.historicalContext ? (
             <div class="text-text-secondary">{book.historicalContext}</div>
           ) : (
-            <p class="text-text-muted">Historical context not yet available. <a href="/contributing" class="text-accent-primary hover:underline">Contribute this content</a>.</p>
+            <p class="text-text-muted">Historical context not yet available. <a href="/The-Masters-of-Human-Knowledge/contributing" class="text-accent-primary hover:underline">Contribute this content</a>.</p>
           )}
         </div>
 
@@ -476,7 +476,7 @@ const salesByType = salesRecords.reduce((acc, s) => {
               ))}
             </div>
           ) : (
-            <p class="text-text-muted">No references documented yet. <a href="/contributing" class="text-accent-primary hover:underline">Contribute this content</a>.</p>
+            <p class="text-text-muted">No references documented yet. <a href="/The-Masters-of-Human-Knowledge/contributing" class="text-accent-primary hover:underline">Contribute this content</a>.</p>
           )}
         </div>
       </div>

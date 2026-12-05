@@ -11,14 +11,15 @@ interface Props {
 const { entity, entityType } = Astro.props;
 const data = entity.data;
 const slug = entity.slug;
-let basePath = '/';
-if (entityType === 'master') basePath = '/masters';
-else if (entityType === 'book') basePath = '/books';
-else if (entityType === 'field') basePath = '/fields';
-else if (entityType === 'school') basePath = '/schools';
-else if (entityType === 'concept') basePath = '/concepts';
-else if (entityType === 'collection') basePath = '/collections';
-const href = `${basePath}/${slug}/`;
+const basePath = '/The-Masters-of-Human-Knowledge';
+let path = '';
+if (entityType === 'master') path = '/masters';
+else if (entityType === 'book') path = '/books';
+else if (entityType === 'field') path = '/fields';
+else if (entityType === 'school') path = '/schools';
+else if (entityType === 'concept') path = '/concepts';
+else if (entityType === 'collection') path = '/collections';
+const href = `${basePath}${path}/${slug}/`;
 ---
 
 <article class="group p-4 bg-bg-card border border-border-secondary rounded-xl hover:border-accent-primary/50 hover:shadow-lg transition-all duration-300">

@@ -100,9 +100,32 @@
       "ideas": "Core Ideas",
       "books": "Books & Publications",
       "connections": "Intellectual Connections",
-      "timeline": "Life Timeline",
-      "resources": "Lectures & Resources",
-      "sources": "References & Sources",
+      "timeline": {
+        "title": "Life Timeline",
+        "types": {
+          "birth": "Birth",
+          "death": "Death",
+          "education": "Education",
+          "publication": "Publication",
+          "career": "Career",
+          "award": "Award",
+          "event": "Event",
+          "discovery": "Discovery"
+        }
+      },
+      "resources": {
+        "title": "Lectures & Resources",
+        "types": {
+          "video": "Video",
+          "audio": "Audio",
+          "document": "Document",
+          "image": "Image"
+        }
+      },
+      "sources": {
+        "title": "References & Sources",
+        "viewSource": "View Source"
+      },
       "earlyLife": "Early Life",
       "education": "Education",
       "career": "Career",
@@ -142,32 +165,6 @@
         "synthesizes": "Synthesizes",
         "extends": "Extends"
       },
-      "timeline": {
-        "title": "Life Timeline",
-        "types": {
-          "birth": "Birth",
-          "death": "Death",
-          "education": "Education",
-          "publication": "Publication",
-          "career": "Career",
-          "award": "Award",
-          "event": "Event",
-          "discovery": "Discovery"
-        }
-      },
-      "resources": {
-        "title": "Lectures & Resources",
-        "types": {
-          "video": "Video",
-          "audio": "Audio",
-          "document": "Document",
-          "image": "Image"
-        }
-      },
-      "sources": {
-        "title": "References & Sources",
-        "viewSource": "View Source"
-      },
       "contribute": "Contribute this content",
       "noBooks": "No books recorded yet.",
       "noConnections": "No intellectual connections documented yet.",
@@ -187,14 +184,13 @@
     "sort": "Sort By",
     "relevance": "Relevance",
     "alphabetical": "Alphabetical",
-    "year": "Publication Year (Newest)",
+    "year": "Publication Year",
     "sales": "Sales (Highest)",
     "recent": "Recently Added",
     "referenced": "Most Referenced",
     "filters": "Filters",
     "field": "Field",
     "author": "Author",
-    "year": "Publication Year",
     "language": "Original Language",
     "genre": "Genre",
     "era": "Historical Era",
@@ -248,7 +244,6 @@
       "isbn13": "ISBN-13",
       "isbn10": "ISBN-10",
       "format": "Format",
-      "pages": "Pages",
       "dimensions": "Dimensions",
       "primaryEdition": "Primary Edition",
       "price": "Price",
@@ -300,7 +295,6 @@
       "principlesCount": "Principles",
       "contribute": "Contribute this content"
     },
-    "emptyState": "No schools found.",
     "emptyStateDesc": "Try adjusting your filters or search terms."
   },
   "collections": {
@@ -531,7 +525,12 @@
     "license": "License",
     "privacy": "Privacy",
     "accessibility": "Accessibility",
-    "copyright": "© 2024 THE MASTERS OF HUMAN KNOWLEDGE. Open knowledge for all."
+    "copyright": "© 2024 THE MASTERS OF HUMAN KNOWLEDGE. Open knowledge for all.",
+    "newsletter": "Newsletter",
+    "terms": "Terms of Service",
+    "builtWith": "Built with",
+    "openSource": "Open Source",
+    "communityDriven": "Community Driven"
   },
   "errors": {
     "404": {

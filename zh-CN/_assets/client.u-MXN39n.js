@@ -1,0 +1,1 @@
+export{t as default}from"./vendor-react.79JgBRA5.js";

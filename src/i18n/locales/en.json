@@ -429,6 +429,7 @@
     "noResults": "No results found for",
     "suggestions": "Try different keywords or check spelling.",
     "categories": {
+      "all": "All",
       "masters": "Masters",
       "books": "Books",
       "fields": "Fields",
@@ -436,6 +437,9 @@
       "concepts": "Concepts",
       "collections": "Collections"
     },
+    "popularSearches": "Popular Searches",
+    "browseByCategory": "Browse by Category",
+    "entries": "entries",
     "recentSearches": "Recent Searches",
     "clearHistory": "Clear History"
   },

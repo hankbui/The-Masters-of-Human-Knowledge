@@ -455,6 +455,7 @@
     "noResults": "未找到关于“{query}”的结果",
     "suggestions": "尝试不同的关键词或检查拼写。",
     "categories": {
+      "all": "全部",
       "masters": "大师",
       "books": "书籍",
       "fields": "领域",
@@ -462,6 +463,9 @@
       "concepts": "概念",
       "collections": "阅读路径"
     },
+    "popularSearches": "热门搜索",
+    "browseByCategory": "按类别浏览",
+    "entries": "条目",
     "recentSearches": "最近搜索",
     "clearHistory": "清除历史"
   },

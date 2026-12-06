@@ -5,28 +5,12 @@
  */
 
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { getCollection } from "../../data/loaders.js";
+import { getGraphData } from '../../lib/data.js';
 
-const [masters, books, fields, schools, concepts] = await Promise.all([
-  getCollection('masters'),
-  getCollection('books'),
-  getCollection('fields'),
-  getCollection('schools'),
-  getCollection('concepts'),
-]);
-
-// Build graph data for initial render
-const totalNodes = masters.length + books.length + fields.length + schools.length + concepts.length;
-const totalEdges = 
-  masters.reduce((sum, m) => sum + m.fields.length + m.schools.length + m.books.length + (m.relationships?.length || 0), 0) +
-  books.reduce((sum, b) => sum + b.fields.length + b.schools.length + b.concepts.length + (b.relatedBookIds?.length || 0) + (b.relatedMasterIds?.length || 0), 0);
+const graphData = await getGraphData();
 
 // Prepare data for client-side script
-const mastersData = JSON.stringify(masters.map(m => ({ slug: m.slug, data: m })));
-const booksData = JSON.stringify(books.map(b => ({ slug: b.slug, data: b })));
-const fieldsData = JSON.stringify(fields.map(f => ({ slug: f.slug, data: f })));
-const schoolsData = JSON.stringify(schools.map(s => ({ slug: s.slug, data: s })));
-const conceptsData = JSON.stringify(concepts.map(c => ({ slug: c.slug, data: c })));
+const graphDataJson = JSON.stringify(graphData);
 ---
 
 <BaseLayout
@@ -40,7 +24,7 @@ const conceptsData = JSON.stringify(concepts.map(c => ({ slug: c.slug, data: c }
           Knowledge Graph
         </h1>
         <p class="text-lg text-text-secondary max-w-3xl mb-8">
-          An interactive network of {totalNodes} entities and {totalEdges}+ relationships. Explore how thinkers, books, fields, schools, and concepts connect across human intellectual history.
+          An interactive network of {graphData.nodes.length} entities and {graphData.edges.length}+ relationships. Explore how thinkers, books, fields, schools, and concepts connect across human intellectual history.
         </p>
 
         <!-- Controls -->
@@ -60,7 +44,7 @@ const conceptsData = JSON.stringify(concepts.map(c => ({ slug: c.slug, data: c }
 
             <!-- Node Type Filters -->
             <div class="flex flex-wrap gap-2" role="group" aria-label="Filter by node type">
-              {['master', 'book', 'field', 'school', 'concept'].map(type => (
+              {['master', 'book', 'field', 'schoolOfThought', 'concept'].map(type => (
                 <button
                   type="button"
                   data-type={type}
@@ -167,51 +151,97 @@ const conceptsData = JSON.stringify(concepts.map(c => ({ slug: c.slug, data: c }
 
 <script is:inline>
 // Knowledge Graph with Cytoscape.js
-// Load Cytoscape dynamically
+// Load Cytoscape dynamically from CDN with fallback
 async function loadCytoscape() {
   if (window.cytoscape) return window.cytoscape;
 
-  // Load Cytoscape from CDN
-  await new Promise((resolve, reject) => {
-    const script = document.createElement('script');
-    script.src = 'https://unpkg.com/cytoscape@3.28.1/dist/cytoscape.min.js';
-    script.onload = resolve;
-    script.onerror = reject;
-    document.head.appendChild(script);
-  });
+  // Try primary CDN
+  try {
+    await new Promise((resolve, reject) => {
+      const script = document.createElement('script');
+      script.src = 'https://cdn.jsdelivr.net/npm/cytoscape@3.28.1/dist/cytoscape.min.js';
+      script.onload = resolve;
+      script.onerror = reject;
+      document.head.appendChild(script);
+    });
+    return window.cytoscape;
+  } catch (e) {
+    console.warn('Primary CDN failed, trying fallback...');
+  }
 
-  // Load dagre layout for hierarchical
-  await new Promise((resolve, reject) => {
-    const script = document.createElement('script');
-    script.src = 'https://unpkg.com/cytoscape-dagre@2.5.0/dist/cytoscape-dagre.min.js';
-    script.onload = resolve;
-    script.onerror = reject;
-    document.head.appendChild(script);
-  });
-
-  return window.cytoscape;
+  // Try fallback CDN
+  try {
+    await new Promise((resolve, reject) => {
+      const script = document.createElement('script');
+      script.src = 'https://unpkg.com/cytoscape@3.28.1/dist/cytoscape.min.js';
+      script.onload = resolve;
+      script.onerror = reject;
+      document.head.appendChild(script);
+    });
+    return window.cytoscape;
+  } catch (e) {
+    console.error('All Cytoscape CDN loads failed:', e);
+    throw new Error('Failed to load Cytoscape library');
+  }
 }
 
-// Graph data - will be populated from Astro content
-const graphData = {
-  nodes: [] as any[],
-  edges: [] as any[],
-};
+async function loadDagreLayout(cytoscape) {
+  // Try primary CDN
+  try {
+    await new Promise((resolve, reject) => {
+      const script = document.createElement('script');
+      script.src = 'https://cdn.jsdelivr.net/npm/cytoscape-dagre@2.5.0/dist/cytoscape-dagre.min.js';
+      script.onload = () => {
+        const dagre = window.cytoscapeDagre || window.dagre;
+        if (dagre) cytoscape.use(dagre);
+        resolve();
+      };
+      script.onerror = reject;
+      document.head.appendChild(script);
+    });
+    return;
+  } catch (e) {
+    console.warn('Primary dagre CDN failed, trying fallback...');
+  }
+
+  // Try fallback CDN
+  try {
+    await new Promise((resolve, reject) => {
+      const script = document.createElement('script');
+      script.src = 'https://unpkg.com/cytoscape-dagre@2.5.0/dist/cytoscape-dagre.min.js';
+      script.onload = () => {
+        const dagre = window.cytoscapeDagre || window.dagre;
+        if (dagre) cytoscape.use(dagre);
+        resolve();
+      };
+      script.onerror = reject;
+      document.head.appendChild(script);
+    });
+    return;
+  } catch (e) {
+    console.warn('dagre layout unavailable, using force layout only');
+  }
+}
+
+// Graph data from Astro
+const graphData = JSON.parse(graphDataJson);
 
 async function initGraph() {
   const container = document.getElementById('graph-container');
   const loading = document.getElementById('graph-loading');
   const error = document.getElementById('graph-error');
 
+  if (!container) {
+    console.error('Graph container not found');
+    return;
+  }
+
   try {
     const cytoscape = await loadCytoscape();
+    await loadDagreLayout(cytoscape);
 
-    // Register dagre layout
-    const dagre = (await import('https://unpkg.com/cytoscape-dagre@2.5.0/dist/cytoscape-dagre.min.js')).default;
-    cytoscape.use(dagre);
-
-    // Build elements from Astro data
-    const elements = buildGraphElements();
+    // Convert graph data to Cytoscape elements
+    const elements = convertToCytoscapeElements(graphData);
 
     const cy = cytoscape({
       container,
@@ -270,205 +300,42 @@ async function initGraph() {
   }
 }
 
-function buildGraphElements() {
+function convertToCytoscapeElements(data) {
   const elements: any[] = [];
   const nodeIds = new Set<string>();
 
-  // Add master nodes
-  masters.forEach(m => {
-    const id = `master-${m.slug}`;
-    nodeIds.add(id);
+  // Add nodes
+  for (const node of data.nodes) {
+    if (nodeIds.has(node.id)) continue;
+    nodeIds.add(node.id);
+    
     elements.push({
       data: {
-        id,
-        label: m.name,
-        type: 'master',
-        slug: m.slug,
-        birth: m.birthDate?.split('-')[0] || '',
-        death: m.deathDate?.split('-')[0] || '',
-        nationality: m.nationality?.[0] || '',
-        fields: m.fields,
-        schools: m.schools,
-        bookCount: m.books?.length || 0,
-        description: m.shortDescription,
-        credibilityTier: m.credibilityTier,
+        id: node.id,
+        label: node.label,
+        type: node.type,
+        slug: node.slug,
+        ...node.data,
       },
-      classes: 'master',
+      classes: node.type,
     });
-  });
-
-  // Add book nodes
-  books.forEach(b => {
-    const id = `book-${b.slug}`;
-    nodeIds.add(id);
-    elements.push({
-      data: {
-        id,
-        label: b.title,
-        type: 'book',
-        slug: b.slug,
-        year: b.publicationYear,
-        authors: b.authorIds,
-        fields: b.fields,
-        sales: b.salesRecords?.length > 0 ? Math.max(...b.salesRecords.map(s => s.value)) : 0,
-      },
-      classes: 'book',
-    });
-  });
-
-  // Add field nodes
-  fields.forEach(f => {
-    const id = `field-${f.slug}`;
-    nodeIds.add(id);
-    elements.push({
-      data: {
-        id,
-        label: f.name,
-        type: 'field',
-        slug: f.slug,
-        masterCount: f.masterIds.length,
-        bookCount: f.bookIds.length,
-        description: f.description,
-      },
-      classes: 'field',
-    });
-  });
-
-  // Add school nodes
-  schools.forEach(s => {
-    const id = `school-${s.slug}`;
-    nodeIds.add(id);
-    elements.push({
-      data: {
-        id,
-        label: s.name,
-        type: 'school',
-        slug: s.slug,
-        founderCount: s.founderIds.length,
-        thinkerCount: s.majorThinkerIds.length,
-        description: s.description,
-      },
-      classes: 'school',
-    });
-  });
-
-  // Add concept nodes
-  concepts.forEach(c => {
-    const id = `concept-${c.slug}`;
-    nodeIds.add(id);
-    elements.push({
-      data: {
-        id,
-        label: c.name,
-        type: 'concept',
-        slug: c.slug,
-        fields: c.fieldIds,
-        schools: c.schoolIds,
-        definition: c.definition,
-      },
-      classes: 'concept',
-    });
-  });
+  }
 
   // Add edges
-  // Master -> Field
-  masters.forEach(m => {
-    m.fields.forEach(fid => {
-      const field = fields.find(f => f.id === fid);
-      if (field) elements.push({ data: { source: `master-${m.slug}`, target: `field-${field.slug}`, type: 'master-field' } });
-    });
-  });
-
-  // Master -> School
-  masters.forEach(m => {
-    m.schools.forEach(sid => {
-      const school = schools.find(s => s.id === sid);
-      if (school) elements.push({ data: { source: `master-${m.slug}`, target: `school-${school.slug}`, type: 'master-school' } });
-    });
-  });
-
-  // Master -> Book (author)
-  masters.forEach(m => {
-    m.books.forEach(bid => {
-      const book = books.find(b => b.id === bid);
-      if (book) elements.push({ data: { source: `master-${m.slug}`, target: `book-${book.slug}`, type: 'authored' } });
-    });
-  });
-
-  // Master -> Master (relationships)
-  masters.forEach(m => {
-    m.relationships?.forEach(rel => {
-      if (rel.targetType === 'master') {
-        const target = masters.find(m2 => m2.data.id === rel.targetId);
-        if (target) {
-          elements.push({
-            data: {
-              source: `master-${m.slug}`,
-              target: `master-${target.slug}`,
-              type: rel.relationshipType,
-              label: rel.relationshipType.replace('-', ' '),
-            },
-          });
-        }
-      }
-    });
-  });
-
-  // Book -> Field
-  books.forEach(b => {
-    b.fields.forEach(fid => {
-      const field = fields.find(f => f.id === fid);
-      if (field) elements.push({ data: { source: `book-${b.slug}`, target: `field-${field.slug}`, type: 'book-field' } });
-    });
-  });
-
-  // Book -> School
-  books.forEach(b => {
-    b.schools.forEach(sid => {
-      const school = schools.find(s => s.id === sid);
-      if (school) elements.push({ data: { source: `book-${b.slug}`, target: `school-${school.slug}`, type: 'book-school' } });
-    });
-  });
-
-  // Book -> Concept
-  books.forEach(b => {
-    b.concepts.forEach(cid => {
-      const concept = concepts.find(c => c.id === cid);
-      if (concept) elements.push({ data: { source: `book-${b.slug}`, target: `concept-${concept.slug}`, type: 'book-concept' } });
-    });
-  });
-
-  // Book -> Related Book
-  books.forEach(b => {
-    b.relatedBookIds?.forEach(rid => {
-      const book = books.find(b2 => b2.data.id === rid);
-      if (book) elements.push({ data: { source: `book-${b.slug}`, target: `book-${book.slug}`, type: 'related' } });
-    });
-  });
-
-  // Concept -> Field
-  concepts.forEach(c => {
-    c.fieldIds.forEach(fid => {
-      const field = fields.find(f => f.id === fid);
-      if (field) elements.push({ data: { source: `concept-${c.slug}`, target: `field-${field.slug}`, type: 'concept-field' } });
-    });
-  });
-
-  // Concept -> School
-  concepts.forEach(c => {
-    c.schoolIds.forEach(sid => {
-      const school = schools.find(s => s.id === sid);
-      if (school) elements.push({ data: { source: `concept-${c.slug}`, target: `school-${school.slug}`, type: 'concept-school' } });
-    });
-  });
-
-  // School -> Field
-  schools.forEach(s => {
-    s.fieldIds.forEach(fid => {
-      const field = fields.find(f => f.id === fid);
-      if (field) elements.push({ data: { source: `school-${s.slug}`, target: `field-${field.slug}`, type: 'school-field' } });
-    });
-  });
+  for (const edge of data.edges) {
+    if (nodeIds.has(edge.source) && nodeIds.has(edge.target)) {
+      elements.push({
+        data: {
+          id: edge.id || `e-${edge.source}-${edge.target}`,
+          source: edge.source,
+          target: edge.target,
+          type: edge.relationshipType,
+          label: edge.label,
+          weight: edge.weight || 1,
+        },
+      });
+    }
+  }
 
   return elements;
 }
@@ -534,7 +401,7 @@ function getGraphStyles() {
       },
     },
     {
-      selector: 'node.school',
+      selector: 'node.schoolOfThought',
       style: {
         'background-color': '#8b7355',
         'border-color': '#b8860b',
@@ -624,6 +491,13 @@ function getGraphStyles() {
         'background-opacity': 0,
       },
     },
+    // Search hidden
+    {
+      selector: '.search-hidden',
+      style: {
+        'display': 'none',
+      },
+    },
   ];
 }
 
@@ -661,7 +535,7 @@ function showDetailPanel(data) {
     master: `/masters/${data.slug}/`,
     book: `/books/${data.slug}/`,
     field: `/fields/${data.slug}/`,
-    school: `/schools/${data.slug}/`,
+    schoolOfThought: `/schools/${data.slug}/`,
     concept: `/concepts/${data.slug}/`,
   };
 
@@ -669,9 +543,13 @@ function showDetailPanel(data) {
     master: 'Master',
     book: 'Book',
     field: 'Field',
-    school: 'School',
+    schoolOfThought: 'School',
     concept: 'Concept',
   };
+
+  // Get fields and schools from data
+  const fields = data.fields || [];
+  const schools = data.schools || data.schoolIds || [];
 
   content.innerHTML = `
     <div class="mb-4">
@@ -684,8 +562,8 @@ function showDetailPanel(data) {
     ${data.description ? `<p class="text-text-secondary mb-4 line-clamp-3">${data.description}</p>` : ''}
     ${data.definition ? `<p class="text-text-secondary mb-4 line-clamp-3">${data.definition}</p>` : ''}
     <div class="flex flex-wrap gap-2 mb-4">
-      ${data.fields?.slice(0, 3).map(f => `<span class="px-2 py-0.5 text-xs bg-bg-tertiary text-text-secondary border border-border-secondary rounded">${f}</span>`).join('') || ''}
-      ${data.schools?.slice(0, 3).map(s => `<span class="px-2 py-0.5 text-xs bg-accent-subtle/30 text-accent-primary border border-accent-subtle rounded">${s}</span>`).join('') || ''}
+      ${fields.slice(0, 3).map(f => `<span class="px-2 py-0.5 text-xs bg-bg-tertiary text-text-secondary border border-border-secondary rounded">${f}</span>`).join('') || ''}
+      ${schools.slice(0, 3).map(s => `<span class="px-2 py-0.5 text-xs bg-accent-subtle/30 text-accent-primary border border-accent-subtle rounded">${s}</span>`).join('') || ''}
     </div>
     <a href="${urls[data.type] || '#'}" class="inline-flex items-center gap-2 px-4 py-2 bg-text-primary text-bg-primary font-medium rounded-lg hover:bg-text-secondary transition-colors">
       View Full Profile
@@ -730,16 +608,6 @@ function setupSearch(cy) {
       });
     }, 150);
   });
-
-  // Add search-hidden styles
-  const style = document.createElement('style');
-  style.textContent = `
-    .search-hidden { display: none !important; }
-    @media (prefers-color-scheme: dark) {
-      .cytoscape-style { color: #f5f2ed; }
-    }
-  `;
-  document.head.appendChild(style);
 }
 
 function setupLayoutControls(cy) {
@@ -753,7 +621,6 @@ function setupLayoutControls(cy) {
   });
 
   depthSelect.addEventListener('change', () => {
-    // Could filter by depth from selected node
     console.log('Depth changed to:', depthSelect.value);
   });
 
@@ -827,27 +694,31 @@ function setupListView(cy) {
         master: `/masters/${data.slug}/`,
         book: `/books/${data.slug}/`,
         field: `/fields/${data.slug}/`,
-        school: `/schools/${data.slug}/`,
+        schoolOfThought: `/schools/${data.slug}/`,
         concept: `/concepts/${data.slug}/`,
+      };
+
+      const typeIcons: Record<string, string> = {
+        master: '<svg class="w-5 h-5 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg>',
+        book: '<svg class="w-5 h-5 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H5M10 3h4a2 2 0 012 2v14a2 2 0 01-2 2h-4a2 2 0 01-2-2V5a2 2 0 012-2z"/></svg>',
+        field: '<svg class="w-5 h-5 text-amber-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0114 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>',
+        schoolOfThought: '<svg class="w-5 h-5 text-amber-800" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>',
+        concept: '<svg class="w-5 h-5 text-gray-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0114 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>',
+      };
+
+      const typeColors: Record<string, string> = {
+        master: 'rgb(184 134 11 / 0.15)',
+        book: 'rgb(61 61 61 / 0.15)',
+        field: 'rgb(232 220 200 / 0.15)',
+        schoolOfThought: 'rgb(139 115 85 / 0.15)',
+        concept: 'rgb(245 242 237 / 0.15)',
       };
 
       return `
         <article class="p-4 bg-bg-card border border-border-secondary rounded-xl hover:border-accent-primary/50 transition-colors">
           <div class="flex items-start gap-4">
-            <div class="shrink-0 w-10 h-10 rounded-lg flex items-center justify-center"
-              style="background-color: {
-                'master': 'rgb(184 134 11 / 0.15)',
-                'book': 'rgb(61 61 61 / 0.15)',
-                'field': 'rgb(232 220 200 / 0.15)',
-                'school': 'rgb(139 115 85 / 0.15)',
-                'concept': 'rgb(245 242 237 / 0.15)',
-              }[data.type] || 'rgb(107 107 107 / 0.15)'"
-            >
-              ${data.type === 'master' ? '<svg class="w-5 h-5 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg>' : ''}
-              ${data.type === 'book' ? '<svg class="w-5 h-5 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H5M10 3h4a2 2 0 012 2v14a2 2 0 01-2 2h-4a2 2 0 01-2-2V5a2 2 0 012-2z"/></svg>' : ''}
-              ${data.type === 'field' ? '<svg class="w-5 h-5 text-amber-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0114 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>' : ''}
-              ${data.type === 'school' ? '<svg class="w-5 h-5 text-amber-800" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>' : ''}
-              ${data.type === 'concept' ? '<svg class="w-5 h-5 text-gray-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0114 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>' : ''}
+            <div class="shrink-0 w-10 h-10 rounded-lg flex items-center justify-center" style="background-color: ${typeColors[data.type] || 'rgb(107 107 107 / 0.15)'}">
+              ${typeIcons[data.type] || ''}
             </div>
             <div class="flex-1 min-w-0">
               <h3 class="font-display font-semibold text-base text-text-primary">
@@ -883,13 +754,6 @@ function setupDetailPanel(cy) {
   const closeBtn = document.getElementById('close-panel');
   closeBtn.addEventListener('click', hideDetailPanel);
 }
-
-// Global data for script access
-const masters = JSON.parse(mastersData);
-const books = JSON.parse(booksData);
-const fields = JSON.parse(fieldsData);
-const schools = JSON.parse(schoolsData);
-const concepts = JSON.parse(conceptsData);
 
 // Initialize on load
 document.addEventListener('DOMContentLoaded', initGraph);

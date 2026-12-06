@@ -1,0 +1,102 @@
+[
+  {
+    "id": "human-mind",
+    "slug": "human-mind",
+    "name": "Human & Mind",
+    "shortName": "Human",
+    "description": "Psychology, neuroscience, consciousness, and the study of human nature.",
+    "icon": "brain",
+    "childFieldIds": [
+      "psychology",
+      "neuroscience"
+    ],
+    "parentFieldId": null,
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "business-wealth",
+    "slug": "business-wealth",
+    "name": "Business & Wealth",
+    "shortName": "Business",
+    "description": "Economics, investing, management, leadership, and entrepreneurship.",
+    "icon": "briefcase",
+    "childFieldIds": [
+      "economics"
+    ],
+    "parentFieldId": null,
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "knowledge-science",
+    "slug": "knowledge-science",
+    "name": "Knowledge & Science",
+    "shortName": "Knowledge",
+    "description": "Philosophy, mathematics, logic, and the foundations of scientific inquiry.",
+    "icon": "book-open",
+    "childFieldIds": [
+      "philosophy",
+      "mathematics"
+    ],
+    "parentFieldId": null,
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "strategy-society",
+    "slug": "strategy-society",
+    "name": "Strategy & Society",
+    "shortName": "Strategy",
+    "description": "History, political science, geopolitics, sociology, and military strategy.",
+    "icon": "globe",
+    "childFieldIds": [
+      "history"
+    ],
+    "parentFieldId": null,
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "education-learning",
+    "slug": "education-learning",
+    "name": "Education & Learning",
+    "shortName": "Education",
+    "description": "Pedagogy, learning science, cognitive development, and educational theory.",
+    "icon": "graduation-cap",
+    "childFieldIds": [],
+    "parentFieldId": null,
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "creativity-arts",
+    "slug": "creativity-arts",
+    "name": "Creativity & Arts",
+    "shortName": "Arts",
+    "description": "Art, literature, design, innovation, and creative thinking.",
+    "icon": "palette",
+    "childFieldIds": [],
+    "parentFieldId": null,
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "life-performance",
+    "slug": "life-performance",
+    "name": "Life & Performance",
+    "shortName": "Life",
+    "description": "Productivity, habits, personal development, spirituality, and peak performance.",
+    "icon": "target",
+    "childFieldIds": [],
+    "parentFieldId": null,
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "technology-future",
+    "slug": "technology-future",
+    "name": "Technology & Future",
+    "shortName": "Tech",
+    "description": "Computer science, AI, emerging technologies, and the future of humanity.",
+    "icon": "cpu",
+    "childFieldIds": [
+      "computer-science"
+    ],
+    "parentFieldId": null,
+    "verificationStatus": "verified"
+  }
+]

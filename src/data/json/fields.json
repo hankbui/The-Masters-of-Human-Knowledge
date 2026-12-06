@@ -5,59 +5,8 @@
     "name": "Psychology",
     "shortName": "Psych",
     "description": "Understanding the human mind, emotions, behavior, and unconscious processes — from clinical practice to cognitive science.",
-    "longDescription": "Psychology is the scientific study of mind and behavior. It encompasses the full range of human experience — from the neural basis of thought to the complexities of social interaction, from childhood development to aging, from mental illness to peak performance. As both a science and a profession, psychology seeks to understand, predict, and influence behavior through rigorous research and evidence-based practice.",
-    "historicalBackground": "Psychology's roots trace back to ancient philosophical inquiries about the soul (psyche) and mind. The modern scientific discipline emerged in the late 19th century with Wilhelm Wundt's laboratory in Leipzig (1879). Since then, it has evolved through structuralism, functionalism, psychoanalysis, behaviorism, humanistic psychology, cognitive psychology, and neuroscience — each paradigm expanding our understanding of what it means to be human.",
-    "developmentTimeline": [
-      {
-        "id": "evt-1",
-        "date": "1879",
-        "datePrecision": "year",
-        "type": "event",
-        "title": "Wundt establishes first psychology laboratory",
-        "description": "Wilhelm Wundt founds the first formal laboratory for psychological research at University of Leipzig, marking psychology's emergence as an experimental science."
-      },
-      {
-        "id": "evt-2",
-        "date": "1890",
-        "datePrecision": "year",
-        "type": "publication",
-        "title": "James publishes Principles of Psychology",
-        "description": "William James's monumental two-volume work establishes functionalism and shapes American psychology for generations."
-      },
-      {
-        "id": "evt-3",
-        "date": "1900",
-        "datePrecision": "year",
-        "type": "publication",
-        "title": "Freud publishes The Interpretation of Dreams",
-        "description": "Sigmund Freud's seminal work launches psychoanalysis and introduces the unconscious mind as a central concept."
-      },
-      {
-        "id": "evt-4",
-        "date": "1913",
-        "datePrecision": "year",
-        "type": "publication",
-        "title": "Watson's behaviorist manifesto",
-        "description": "John B. Watson declares psychology must study only observable behavior, launching behaviorism's dominance for decades."
-      },
-      {
-        "id": "evt-5",
-        "date": "1950s",
-        "datePrecision": "year",
-        "type": "event",
-        "title": "Cognitive revolution begins",
-        "description": "Computer science, linguistics, and information theory inspire a new focus on mental processes, memory, and information processing."
-      },
-      {
-        "id": "evt-6",
-        "date": "1960s",
-        "datePrecision": "year",
-        "type": "event",
-        "title": "Humanistic psychology emerges",
-        "description": "Maslow, Rogers, and others emphasize human potential, self-actualization, and subjective experience."
-      }
-    ],
-    "parentFieldId": null,
+    "icon": "brain",
+    "parentFieldId": "human-mind",
     "childFieldIds": [
       "analytical-psychology",
       "psychoanalysis",
@@ -125,34 +74,33 @@
       "man-and-his-symbols",
       "psychological-types",
       "the-interpretation-of-dreams",
-      "civilization-and-its-discontents",
       "the-ego-and-the-id",
-      "understanding-human-nature",
-      "the-principles-of-psychology",
+      "civilization-and-its-discontents",
+      "beyond-the-pleasure-principle",
       "on-becoming-a-person",
       "motivation-and-personality",
       "mans-search-for-meaning",
-      "escape-from-freedom",
-      "love-and-will",
-      "gestalt-therapy-verbatim",
       "thinking-fast-and-slow",
-      "heuristics-and-biases",
       "emotional-intelligence",
       "authentic-happiness",
       "flow",
       "influence",
-      "self-efficacy",
-      "the-language-instinct",
-      "the-righteous-mind",
-      "how-emotions-are-made",
-      "the-body-keeps-the-score",
       "atomic-habits",
       "the-power-of-habit",
       "mindset",
       "grit",
       "quiet",
-      "emotions-revealed",
-      "the-genetic-code-of-personality"
+      "the-body-keeps-the-score",
+      "the-genes-of-personality",
+      "the-social-animal",
+      "predictably-irrational",
+      "nudge",
+      "stumbling-on-happiness",
+      "the-happiness-hypothesis",
+      "self-compassion",
+      "radical-acceptance",
+      "the-gifts-of-imperfection",
+      "daring-greatly"
     ],
     "relatedFieldIds": [
       "neuroscience",
@@ -167,12 +115,7 @@
       "psychology-classics",
       "modern-psychology"
     ],
-    "icon": "brain",
-    "verificationStatus": "verified",
-    "createdAt": "2024-01-15T00:00:00Z",
-    "updatedAt": "2024-12-04T00:00:00Z",
-    "version": 1,
-    "body": ""
+    "verificationStatus": "verified"
   },
   {
     "id": "philosophy",
@@ -180,59 +123,8 @@
     "name": "Philosophy",
     "shortName": "Phil",
     "description": "The love of wisdom — examining fundamental questions about existence, knowledge, values, reason, mind, and language.",
-    "longDescription": "Philosophy is the systematic study of general and fundamental questions concerning existence, reason, knowledge, values, mind, and language. It is distinguished from other ways of addressing such questions by its critical, generally systematic approach and its reliance on rational argument. From the ancient Greeks to contemporary analytic and continental traditions, philosophy provides the conceptual frameworks that underlie all other fields of human inquiry.",
-    "historicalBackground": "Western philosophy begins in ancient Greece with the Pre-Socratics (6th century BCE) who sought natural explanations for phenomena. Socrates, Plato, and Aristotle established the classical tradition. Medieval philosophy synthesized Greek thought with Christian theology. Modern philosophy (17th-19th centuries) saw the rise of rationalism (Descartes, Spinoza, Leibniz) and empiricism (Locke, Berkeley, Hume), culminating in Kant's critical philosophy. Contemporary philosophy divides into analytic (logic, language, science) and continental (phenomenology, existentialism, critical theory) traditions.",
-    "developmentTimeline": [
-      {
-        "id": "phil-1",
-        "date": "-585",
-        "datePrecision": "year",
-        "type": "event",
-        "title": "Thales of Miletus — first recorded philosophical inquiry",
-        "description": "Thales proposes water as the fundamental substance (arche) of all things, initiating natural philosophy."
-      },
-      {
-        "id": "phil-2",
-        "date": "-399",
-        "datePrecision": "year",
-        "type": "event",
-        "title": "Socrates' trial and death",
-        "description": "Socrates' method of questioning becomes the foundation of Western philosophical method."
-      },
-      {
-        "id": "phil-3",
-        "date": "-380",
-        "datePrecision": "year",
-        "type": "publication",
-        "title": "Plato's Republic",
-        "description": "Plato's masterwork on justice, the ideal state, and the theory of Forms."
-      },
-      {
-        "id": "phil-4",
-        "date": "1637",
-        "datePrecision": "year",
-        "type": "publication",
-        "title": "Descartes' Discourse on Method",
-        "description": "Establishes methodological doubt and 'cogito ergo sum' as foundation of modern philosophy."
-      },
-      {
-        "id": "phil-5",
-        "date": "1781",
-        "datePrecision": "year",
-        "type": "publication",
-        "title": "Kant's Critique of Pure Reason",
-        "description": "Synthesizes rationalism and empiricism; establishes transcendental idealism."
-      },
-      {
-        "id": "phil-6",
-        "date": "1903",
-        "datePrecision": "year",
-        "type": "publication",
-        "title": "Russell & Whitehead's Principia Mathematica",
-        "description": "Attempts to derive mathematics from logic; birth of analytic philosophy."
-      }
-    ],
-    "parentFieldId": null,
+    "icon": "book-open",
+    "parentFieldId": "knowledge-science",
     "childFieldIds": [
       "metaphysics",
       "epistemology",
@@ -300,8 +192,8 @@
       "seneca",
       "marcus-aurelius",
       "confucius",
-      "lao-tzu",
-      "mo-tzu",
+      "laozi",
+      "mozi",
       "xunzi",
       "mencius",
       "zhu-xi",
@@ -398,12 +290,7 @@
       "modern-philosophy",
       "ethics-reading-path"
     ],
-    "icon": "book-open",
-    "verificationStatus": "verified",
-    "createdAt": "2024-01-15T00:00:00Z",
-    "updatedAt": "2024-12-04T00:00:00Z",
-    "version": 1,
-    "body": ""
+    "verificationStatus": "verified"
   },
   {
     "id": "economics",
@@ -411,59 +298,8 @@
     "name": "Economics",
     "shortName": "Econ",
     "description": "The study of how societies allocate scarce resources — from individual decisions to global markets.",
-    "longDescription": "Economics is the social science that studies the production, distribution, and consumption of goods and services. It examines how individuals, businesses, governments, and nations make choices about allocating resources to satisfy their wants and needs. From microeconomic analysis of individual markets to macroeconomic study of entire economies, the field provides frameworks for understanding prosperity, inequality, trade, and policy.",
-    "historicalBackground": "Economic thought traces to ancient civilizations (Greece, China, India, Islamic world). Modern economics begins with the Physiocrats (Quesnay) and Classical school (Smith, Ricardo, Malthus, Mill). The Marginal Revolution (Jevons, Menger, Walras, 1870s) introduced marginal utility and founded neoclassical economics. Keynes's General Theory (1936) revolutionized macroeconomics. Post-war developments include econometrics, game theory, behavioral economics, and development economics.",
-    "developmentTimeline": [
-      {
-        "id": "econ-1",
-        "date": "1776",
-        "datePrecision": "year",
-        "type": "publication",
-        "title": "Smith publishes The Wealth of Nations",
-        "description": "Foundational work of classical economics; introduces division of labor, invisible hand, free markets."
-      },
-      {
-        "id": "econ-2",
-        "date": "1817",
-        "datePrecision": "year",
-        "type": "publication",
-        "title": "Ricardo's Principles of Political Economy",
-        "description": "Develops comparative advantage theory of international trade."
-      },
-      {
-        "id": "econ-3",
-        "date": "1871",
-        "datePrecision": "year",
-        "type": "event",
-        "title": "Marginal Revolution (Jevons, Menger, Walras)",
-        "description": "Simultaneous discovery of marginal utility theory; birth of neoclassical economics."
-      },
-      {
-        "id": "econ-4",
-        "date": "1936",
-        "datePrecision": "year",
-        "type": "publication",
-        "title": "Keynes's General Theory",
-        "description": "Revolutionizes macroeconomics; advocates government intervention to manage aggregate demand."
-      },
-      {
-        "id": "econ-5",
-        "date": "1944",
-        "datePrecision": "year",
-        "type": "publication",
-        "title": "von Neumann & Morgenstern's Theory of Games",
-        "description": "Foundational work of game theory; mathematical analysis of strategic interaction."
-      },
-      {
-        "id": "econ-6",
-        "date": "1970s",
-        "datePrecision": "year",
-        "type": "event",
-        "title": "Rational expectations & behavioral economics emerge",
-        "description": "Lucas critique challenges Keynesian models; Kahneman & Tversky launch behavioral economics."
-      }
-    ],
-    "parentFieldId": null,
+    "icon": "chart-line",
+    "parentFieldId": "business-wealth",
     "childFieldIds": [
       "microeconomics",
       "macroeconomics",
@@ -568,12 +404,7 @@
       "behavioral-economics-path",
       "development-economics-path"
     ],
-    "icon": "chart-line",
-    "verificationStatus": "verified",
-    "createdAt": "2024-01-15T00:00:00Z",
-    "updatedAt": "2024-12-04T00:00:00Z",
-    "version": 1,
-    "body": ""
+    "verificationStatus": "verified"
   },
   {
     "id": "neuroscience",
@@ -581,51 +412,8 @@
     "name": "Neuroscience",
     "shortName": "Neuro",
     "description": "Understanding the brain and nervous system — from molecules to mind.",
-    "longDescription": "Neuroscience is the multidisciplinary study of the nervous system, combining biology, chemistry, physics, psychology, computer science, and medicine. It seeks to understand how neural circuits generate behavior, cognition, emotion, and consciousness. From the molecular biology of ion channels to the systems-level organization of brain networks, neuroscience bridges the gap between the physical brain and the subjective mind.",
-    "historicalBackground": "Neuroscience's roots lie in ancient anatomy (Herophilus, Erasistratus) and phrenology (Gall). The neuron doctrine (Cajal, Golgi, 1890s) established neurons as the brain's functional units. Hodgkin & Huxley (1950s) explained the action potential. The cognitive revolution (1950s-60s) and brain imaging (PET, fMRI, 1980s-90s) transformed the field. Modern neuroscience spans molecular, cellular, systems, behavioral, cognitive, and computational levels.",
-    "developmentTimeline": [
-      {
-        "id": "neuro-1",
-        "date": "1890s",
-        "datePrecision": "year",
-        "type": "event",
-        "title": "Neuron doctrine established (Cajal, Golgi)",
-        "description": "Santiago Ramón y Cajal and Camillo Golgi demonstrate neurons are discrete cells, not a continuous network."
-      },
-      {
-        "id": "neuro-2",
-        "date": "1952",
-        "datePrecision": "year",
-        "type": "publication",
-        "title": "Hodgkin & Huxley's action potential model",
-        "description": "Mathematical explanation of how neurons generate electrical signals (Nobel 1963)."
-      },
-      {
-        "id": "neuro-3",
-        "date": "1970s",
-        "datePrecision": "year",
-        "type": "event",
-        "title": "Discovery of neurotransmitter receptors",
-        "description": "Identification of specific receptors for acetylcholine, dopamine, serotonin, GABA — foundation of psychopharmacology."
-      },
-      {
-        "id": "neuro-4",
-        "date": "1990s",
-        "datePrecision": "year",
-        "type": "event",
-        "title": "fMRI revolutionizes human brain mapping",
-        "description": "Functional MRI enables non-invasive observation of brain activity in living humans during cognitive tasks."
-      },
-      {
-        "id": "neuro-5",
-        "date": "2000s",
-        "datePrecision": "year",
-        "type": "event",
-        "title": "Optogenetics and connectomics emerge",
-        "description": "Light-controlled neurons (optogenetics) and comprehensive neural wiring maps (connectomics) transform circuit-level analysis."
-      }
-    ],
-    "parentFieldId": null,
+    "icon": "activity",
+    "parentFieldId": "human-mind",
     "childFieldIds": [
       "molecular-neuroscience",
       "cellular-neuroscience",
@@ -711,12 +499,7 @@
       "consciousness-studies",
       "neuroplasticity-path"
     ],
-    "icon": "activity",
-    "verificationStatus": "verified",
-    "createdAt": "2024-01-15T00:00:00Z",
-    "updatedAt": "2024-12-04T00:00:00Z",
-    "version": 1,
-    "body": ""
+    "verificationStatus": "verified"
   },
   {
     "id": "computer-science",
@@ -724,59 +507,8 @@
     "name": "Computer Science",
     "shortName": "CS",
     "description": "The science of computation, algorithms, and information processing — from theory to systems to AI.",
-    "longDescription": "Computer science is the study of computation, information, and automation. It encompasses theoretical foundations (algorithms, complexity, cryptography), systems (operating systems, networks, databases), software engineering, and applications (AI, graphics, human-computer interaction). From Turing's theoretical machine to modern large language models, computer science has transformed every aspect of modern life.",
-    "historicalBackground": "Theoretical foundations begin with Turing (1936) and Church (lambda calculus). Von Neumann architecture (1945) defines modern computer organization. The invention of transistors (1947), integrated circuits (1958), and microprocessors (1971) enabled exponential growth (Moore's Law). Programming languages evolved from machine code to Fortran, C, Java, Python. The internet (ARPANET 1969, WWW 1990) created global connectivity. AI progressed from symbolic reasoning to machine learning to deep learning.",
-    "developmentTimeline": [
-      {
-        "id": "cs-1",
-        "date": "1936",
-        "datePrecision": "year",
-        "type": "publication",
-        "title": "Turing's On Computable Numbers",
-        "description": "Defines the Turing machine; establishes theoretical limits of computation; solves Entscheidungsproblem."
-      },
-      {
-        "id": "cs-2",
-        "date": "1945",
-        "datePrecision": "year",
-        "type": "event",
-        "title": "Von Neumann architecture",
-        "description": "Stored-program computer architecture becomes standard for all modern computers."
-      },
-      {
-        "id": "cs-3",
-        "date": "1958",
-        "datePrecision": "year",
-        "type": "event",
-        "title": "Integrated circuit invented (Kilby, Noyce)",
-        "description": "Enables exponential scaling of computational power (Moore's Law)."
-      },
-      {
-        "id": "cs-4",
-        "date": "1969",
-        "datePrecision": "year",
-        "type": "event",
-        "title": "ARPANET first message",
-        "description": "First packet-switched network; precursor to the modern internet."
-      },
-      {
-        "id": "cs-5",
-        "date": "1989",
-        "datePrecision": "year",
-        "type": "event",
-        "title": "World Wide Web invented (Berners-Lee)",
-        "description": "HTTP, HTML, URLs create the web as we know it."
-      },
-      {
-        "id": "cs-6",
-        "date": "2012",
-        "datePrecision": "year",
-        "type": "event",
-        "title": "AlexNet wins ImageNet — deep learning breakthrough",
-        "description": "Convolutional neural networks achieve human-level image classification; launches modern AI era."
-      }
-    ],
-    "parentFieldId": null,
+    "icon": "cpu",
+    "parentFieldId": "technology-future",
     "childFieldIds": [
       "algorithms",
       "complexity-theory",
@@ -878,12 +610,7 @@
       "ai-ml-path",
       "systems-programming"
     ],
-    "icon": "cpu",
-    "verificationStatus": "verified",
-    "createdAt": "2024-01-15T00:00:00Z",
-    "updatedAt": "2024-12-04T00:00:00Z",
-    "version": 1,
-    "body": ""
+    "verificationStatus": "verified"
   },
   {
     "id": "history",
@@ -891,59 +618,8 @@
     "name": "History",
     "shortName": "Hist",
     "description": "The study of past human events — understanding how we got here and where we might go.",
-    "longDescription": "History is the systematic study and documentation of the human past. It examines events, societies, cultures, and individuals through surviving evidence — written records, artifacts, oral traditions, and environmental data. Historians seek not only to reconstruct what happened but to understand why, identifying patterns, causes, and contingencies that shape the human trajectory. From ancient civilizations to contemporary global history, the discipline provides essential context for all other human knowledge.",
-    "historicalBackground": "Historical consciousness appears in all ancient civilizations (Egyptian annals, Mesopotamian chronicles, Chinese dynastic histories, Greek Herodotus/Thucydides). Medieval chroniclers and Islamic historians (Ibn Khaldun) developed sophisticated methods. The 19th century professionalized history (Ranke, scientific history). The Annales School (Bloch, Febvre, Braudel) introduced structural history. Post-colonial, feminist, and subaltern studies expanded whose history is told. Digital history and big data open new frontiers.",
-    "developmentTimeline": [
-      {
-        "id": "hist-1",
-        "date": "-440",
-        "datePrecision": "year",
-        "type": "publication",
-        "title": "Herodotus' Histories",
-        "description": "First systematic historical inquiry in Western tradition; 'Father of History'."
-      },
-      {
-        "id": "hist-2",
-        "date": "-400",
-        "datePrecision": "year",
-        "type": "publication",
-        "title": "Thucydides' History of the Peloponnesian War",
-        "description": "First critical, evidence-based history; analyzes power, human nature, and causation."
-      },
-      {
-        "id": "hist-3",
-        "date": "1377",
-        "datePrecision": "year",
-        "type": "publication",
-        "title": "Ibn Khaldun's Muqaddimah",
-        "description": "Pioneering philosophy of history; introduces asabiyyah (social cohesion) and cyclical rise/fall of civilizations."
-      },
-      {
-        "id": "hist-4",
-        "date": "1824",
-        "datePrecision": "year",
-        "type": "event",
-        "title": "Ranke establishes scientific history",
-        "description": "Leopold von Ranke professionalizes history; emphasizes primary sources, objectivity, 'wie es eigentlich gewesen'."
-      },
-      {
-        "id": "hist-5",
-        "date": "1929",
-        "datePrecision": "year",
-        "type": "event",
-        "title": "Annales School founded (Bloch, Febvre)",
-        "description": "Shifts focus from events to structures, mentalités, and the longue durée."
-      },
-      {
-        "id": "hist-6",
-        "date": "1970s",
-        "datePrecision": "year",
-        "type": "event",
-        "title": "Social, cultural, and subaltern history emerge",
-        "description": "History 'from below' — women, workers, colonized peoples, everyday life become central subjects."
-      }
-    ],
-    "parentFieldId": null,
+    "icon": "clock",
+    "parentFieldId": "strategy-society",
     "childFieldIds": [
       "ancient-history",
       "medieval-history",
@@ -1031,12 +707,7 @@
       "historical-method",
       "big-history-path"
     ],
-    "icon": "clock",
-    "verificationStatus": "verified",
-    "createdAt": "2024-01-15T00:00:00Z",
-    "updatedAt": "2024-12-04T00:00:00Z",
-    "version": 1,
-    "body": ""
+    "verificationStatus": "verified"
   },
   {
     "id": "mathematics",
@@ -1044,59 +715,8 @@
     "name": "Mathematics",
     "shortName": "Math",
     "description": "The language of patterns, structures, and change — the foundation of all quantitative science.",
-    "longDescription": "Mathematics is the abstract study of quantity, structure, space, and change. It provides the logical framework and computational tools for all quantitative disciplines — physics, engineering, economics, computer science, statistics. From ancient geometry to modern category theory, mathematics evolves through the discovery of deep patterns and the creation of powerful abstractions. It is both an art (aesthetic beauty of proofs) and a science (rigorous deduction from axioms).",
-    "historicalBackground": "Mathematics begins in ancient Mesopotamia, Egypt, India, and China with practical arithmetic and geometry. Greek mathematics (Thales, Pythagoras, Euclid, Archimedes) introduced deductive proof and axiomatic method. The Islamic Golden Age preserved and extended Greek work (al-Khwarizmi, algebra). The Renaissance brought symbolic algebra and analytic geometry (Descartes, Fermat). Calculus (Newton, Leibniz, 1670s) revolutionized the study of change. The 19th century rigorized analysis (Cauchy, Weierstrass) and abstracted algebra (Galois, groups). The 20th century saw the rise of mathematical logic, topology, and the unification of mathematics (Bourbaki).",
-    "developmentTimeline": [
-      {
-        "id": "math-1",
-        "date": "-300",
-        "datePrecision": "year",
-        "type": "publication",
-        "title": "Euclid's Elements",
-        "description": "Axiomatic geometry; standard textbook for 2000+ years; model of mathematical rigor."
-      },
-      {
-        "id": "math-2",
-        "date": "820",
-        "datePrecision": "year",
-        "type": "publication",
-        "title": "al-Khwarizmi's Al-Kitab al-mukhtasar",
-        "description": "Systematic algebra; introduces algorithm, algebra; solves linear/quadratic equations."
-      },
-      {
-        "id": "math-3",
-        "date": "1637",
-        "datePrecision": "year",
-        "type": "publication",
-        "title": "Descartes' La Géométrie",
-        "description": "Analytic geometry; unites algebra and geometry; coordinate system."
-      },
-      {
-        "id": "math-4",
-        "date": "1687",
-        "datePrecision": "year",
-        "type": "publication",
-        "title": "Newton's Principia / Leibniz's calculus",
-        "description": "Calculus; mathematical language of physics; study of continuous change."
-      },
-      {
-        "id": "math-5",
-        "date": "1830",
-        "datePrecision": "year",
-        "type": "event",
-        "title": "Galois theory / non-Euclidean geometry",
-        "description": "Group theory (symmetry); geometry beyond Euclid; foundations of modern algebra and relativity."
-      },
-      {
-        "id": "math-6",
-        "date": "1931",
-        "datePrecision": "year",
-        "type": "publication",
-        "title": "Gödel's incompleteness theorems",
-        "description": "Any consistent formal system contains unprovable true statements; limits of formalization."
-      }
-    ],
-    "parentFieldId": null,
+    "icon": "function-square",
+    "parentFieldId": "knowledge-science",
     "childFieldIds": [
       "algebra",
       "analysis",
@@ -1191,11 +811,6 @@
       "proof-based-mathematics",
       "modern-mathematics"
     ],
-    "icon": "function-square",
-    "verificationStatus": "verified",
-    "createdAt": "2024-01-15T00:00:00Z",
-    "updatedAt": "2024-12-04T00:00:00Z",
-    "version": 1,
-    "body": ""
+    "verificationStatus": "verified"
   }
 ]

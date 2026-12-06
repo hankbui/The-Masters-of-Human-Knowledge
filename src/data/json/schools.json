@@ -3,14 +3,10 @@
     "id": "analytical-psychology",
     "slug": "analytical-psychology",
     "name": "Analytical Psychology",
-    "shortName": "Jungian Psychology",
-    "description": "The school of depth psychology founded by C.G. Jung, centered on the collective unconscious, archetypes, individuation, and the symbolic life — a comprehensive theory of psyche and a therapeutic method for psychological wholeness.",
-    "longDescription": "Analytical Psychology (also called Jungian Psychology or Complex Psychology) is the school of depth psychology founded by Carl Gustav Jung in the early 20th century. It emerged from Jung's break with Freud in 1913 and his subsequent 'confrontation with the unconscious' (1913-1918), documented in The Red Book. Unlike Freud's emphasis on personal history and sexual drives, Analytical Psychology posits a collective unconscious shared by all humanity, containing universal archetypes that structure human experience. The goal of therapy is not symptom removal but individuation — the lifelong integration of conscious and unconscious elements toward psychological wholeness. Key concepts include the collective unconscious, archetypes (Persona, Shadow, Anima/Animus, Self), psychological types, the individuation process, active imagination, amplification, and synchronicity. The school has profoundly influenced psychology, psychotherapy, literary criticism, religious studies, art therapy, and popular culture.",
-    "origins": "Originated from Jung's theoretical divergence from Freud (1912-1913) over the nature of libido, the unconscious, and religion. The decisive break came in 1913. Jung's subsequent 'creative illness' (1913-1918) — a voluntary confrontation with the unconscious involving active imagination and visionary experiences — generated the core concepts of Analytical Psychology. First systematic presentation in Psychological Types (1921). Institutionalized with the founding of the C.G. Jung Institute Zurich (1948) and the International Association for Analytical Psychology (1955).",
-    "historicalDevelopment": "1913-1918: The Red Book period — core concepts emerge through active imagination. 1921: Psychological Types published — introduces extraversion/introversion and four functions. 1930s: Development of archetype theory, alchemical symbolism. 1940s: Collaboration with Wolfgang Pauli on synchronicity. 1948: C.G. Jung Institute Zurich founded. 1950s: International expansion, training programs established. 1960s-present: Post-Jungian developments (classical, developmental, archetypal schools); integration with neuroscience, trauma theory, and spirituality.",
+    "shortName": "Analytical Psych.",
+    "description": "Founded by Carl Jung, emphasizing the collective unconscious, archetypes, individuation, and psychological types.",
     "fieldIds": [
-      "psychology",
-      "psychiatry"
+      "psychology"
     ],
     "founderIds": [
       "carl-jung"
@@ -18,174 +14,1077 @@
     "majorThinkerIds": [
       "carl-jung",
       "marie-louise-von-franz",
-      "joseph-henderson",
-      "anolie-jaffe",
-      "jolande-jacobi",
-      "erich-neumann",
       "james-hillman",
-      "anthony-stevens",
-      "murray-stein",
-      "john-beebe"
+      "edward-edinger"
     ],
     "corePrinciples": [
       {
-        "id": "cp-1",
-        "name": "The Psyche is Self-Regulating",
-        "description": "The psyche naturally moves toward wholeness and balance; symptoms are meaningful communications, not random pathology.",
-        "sources": [
-          {
-            "id": "src-ap-1",
-            "title": "The Collected Works, Vol. 8",
-            "authors": [
-              "C.G. Jung"
-            ],
-            "year": 1960,
-            "verifiedAt": "2024-12-04T00:00:00Z"
-          }
-        ]
+        "id": "collective-unconscious",
+        "name": "Collective Unconscious",
+        "description": "A deeper layer of the unconscious shared by all humans, containing inherited ancestral memory traces and universal patterns (archetypes)."
       },
       {
-        "id": "cp-2",
-        "name": "The Collective Unconscious Exists",
-        "description": "Beyond the personal unconscious lies a transpersonal layer containing universal archetypes inherited by all humans.",
-        "sources": [
-          {
-            "id": "src-ap-2",
-            "title": "Archetypes and the Collective Unconscious",
-            "authors": [
-              "C.G. Jung"
-            ],
-            "year": 1959,
-            "verifiedAt": "2024-12-04T00:00:00Z"
-          }
-        ]
+        "id": "archetypes",
+        "name": "Archetypes",
+        "description": "Universal, archaic patterns and images that derive from the collective unconscious — the structural forms that shape human experience across cultures."
       },
       {
-        "id": "cp-3",
-        "name": "Individuation is the Goal of Life",
-        "description": "Psychological development aims not at happiness or adaptation but at integrating conscious and unconscious into a unique whole.",
-        "sources": [
-          {
-            "id": "src-ap-3",
-            "title": "The Archetypes and the Collective Unconscious",
-            "authors": [
-              "C.G. Jung"
-            ],
-            "year": 1959,
-            "verifiedAt": "2024-12-04T00:00:00Z"
-          }
-        ]
+        "id": "individuation",
+        "name": "Individuation",
+        "description": "The lifelong psychological process of integrating conscious and unconscious elements to become a whole, unique individual."
       },
       {
-        "id": "cp-4",
-        "name": "Symbols are the Language of the Unconscious",
-        "description": "The unconscious communicates through symbols; understanding them requires amplification (connecting to mythology, religion, art) not just personal association.",
-        "sources": [
-          {
-            "id": "src-ap-4",
-            "title": "Man and His Symbols",
-            "authors": [
-              "C.G. Jung",
-              "et al."
-            ],
-            "year": 1964,
-            "verifiedAt": "2024-12-04T00:00:00Z"
-          }
-        ]
+        "id": "psychological-types",
+        "name": "Psychological Types",
+        "description": "A theory of personality based on two attitudes (extraversion/introversion) and four functions (thinking, feeling, sensation, intuition)."
       },
       {
-        "id": "cp-5",
-        "name": "Therapy Serves Individuation, Not Just Symptom Relief",
-        "description": "The analytic relationship facilitates the analysand's own confrontation with the unconscious; the analyst is a participant, not a detached observer.",
-        "sources": [
-          {
-            "id": "src-ap-5",
-            "title": "The Practice of Psychotherapy",
-            "authors": [
-              "C.G. Jung"
-            ],
-            "year": 1954,
-            "verifiedAt": "2024-12-04T00:00:00Z"
-          }
-        ]
+        "id": "synchronicity",
+        "name": "Synchronicity",
+        "description": "An acausal connecting principle — meaningful coincidences that cannot be explained by cause and effect."
       }
+    ],
+    "importantPublicationIds": [
+      "man-and-his-symbols",
+      "psychological-types",
+      "the-red-book",
+      "archetypes-and-the-collective-unconscious"
+    ],
+    "competingSchoolIds": [
+      "psychoanalysis",
+      "humanistic-psychology",
+      "cognitive-psychology"
     ],
     "keyConceptIds": [
       "collective-unconscious",
       "archetypes",
       "individuation",
       "psychological-types",
-      "synchronicity",
-      "active-imagination",
-      "amplification",
-      "persona",
-      "shadow",
-      "anima-animus",
-      "self-archetype"
-    ],
-    "importantPublicationIds": [
-      "man-and-his-symbols",
-      "psychological-types",
-      "memories-dreams-reflections",
-      "the-red-book",
-      "archetypes-and-the-collective-unconscious",
-      "synchronicity",
-      "psychology-and-alchemy"
+      "synchronicity"
     ],
     "relatedConceptIds": [
       "collective-unconscious",
       "archetypes",
       "individuation",
-      "synchronicity",
-      "active-imagination"
+      "persona",
+      "shadow",
+      "anima-animus",
+      "self-archetype"
     ],
-    "criticism": "Critics argue: 1) Archetypes lack empirical falsifiability and may reflect cultural biases rather than universal structures. 2) Synchronicity as an 'acausal connecting principle' violates scientific causality and lacks reproducible evidence. 3) The Red Book's visionary content blurs line between psychosis and creativity. 4) Post-Jungian fragmentation (classical, developmental, archetypal schools) suggests theoretical instability. 4) Limited outcome research compared to CBT; training is lengthy and costly. 5) Gender essentialism in Anima/Animus theory has been challenged by feminist and queer theory.",
-    "competingSchoolIds": [
-      "psychoanalysis",
-      "humanistic-psychology",
-      "cognitive-psychology",
-      "existential-psychology"
-    ],
+    "criticism": "Critics argue that concepts like the collective unconscious and archetypes lack empirical falsifiability and are difficult to test scientifically.",
     "sources": [
       {
-        "id": "src-ap-s1",
-        "title": "The Collected Works of C.G. Jung (20 vols.)",
-        "type": "book",
+        "id": "src-1",
+        "title": "The Collected Works of C. G. Jung",
         "authors": [
-          "C.G. Jung"
+          "Carl Jung"
         ],
-        "publisher": "Princeton University Press",
         "year": 1953,
-        "verifiedAt": "2024-12-04T00:00:00Z"
+        "publisher": "Princeton University Press",
+        "type": "book"
       },
       {
-        "id": "src-ap-s2",
-        "title": "Analytical Psychology: Its Theory and Practice",
-        "type": "book",
+        "id": "src-2",
+        "title": "Jung: A Biography",
         "authors": [
-          "Joseph L. Henderson"
+          "Deirdre Bair"
         ],
-        "publisher": "Routledge",
-        "year": 1984,
-        "verifiedAt": "2024-12-04T00:00:00Z"
-      },
-      {
-        "id": "src-ap-s3",
-        "title": "The Cambridge Companion to Jung",
-        "type": "book",
-        "authors": [
-          "Polly Young-Eisendrath",
-          "Terence Dawson"
-        ],
-        "publisher": "Cambridge University Press",
-        "year\"": 1997,
-        "verifiedAt": "2024-12-04T00:00:00Z"
+        "year": 2003,
+        "publisher": "Little, Brown",
+        "type": "book"
       }
     ],
-    "verificationStatus": "verified",
-    "createdAt": "2024-01-15T00:00:00Z",
-    "updatedAt": "2024-12-04T00:00:00Z",
-    "version": 1,
-    "body": ""
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "psychoanalysis",
+    "slug": "psychoanalysis",
+    "name": "Psychoanalysis",
+    "shortName": "Psychoanalysis",
+    "description": "Founded by Sigmund Freud, emphasizing the unconscious mind, dream interpretation, psychosexual development, and the structural model (id, ego, superego).",
+    "fieldIds": [
+      "psychology",
+      "psychiatry",
+      "philosophy"
+    ],
+    "founderIds": [
+      "sigmund-freud"
+    ],
+    "majorThinkerIds": [
+      "sigmund-freud",
+      "anna-freud",
+      "melanie-klein",
+      "donald-winnicott",
+      "jacques-lacan"
+    ],
+    "corePrinciples": [
+      {
+        "id": "unconscious-mind",
+        "name": "The Unconscious Mind",
+        "description": "A dynamic reservoir of thoughts, memories, and desires outside conscious awareness that actively influence behavior."
+      },
+      {
+        "id": "dream-interpretation",
+        "name": "Dream Interpretation",
+        "description": "Dreams as \"the royal road to the unconscious\" — disguised fulfillment of repressed wishes."
+      },
+      {
+        "id": "psychosexual-development",
+        "name": "Psychosexual Development",
+        "description": "Five stages (oral, anal, phallic, latency, genital) where libido fixates on erogenous zones."
+      },
+      {
+        "id": "structural-model",
+        "name": "Structural Model (Id, Ego, Superego)",
+        "description": "The psyche as three interacting systems: id (instinctual drives), ego (reality-mediated), superego (internalized moral standards)."
+      },
+      {
+        "id": "defense-mechanisms",
+        "name": "Defense Mechanisms",
+        "description": "Unconscious psychological strategies (repression, projection, displacement, sublimation) that protect ego from anxiety."
+      }
+    ],
+    "importantPublicationIds": [
+      "the-interpretation-of-dreams",
+      "the-psychopathology-of-everyday-life",
+      "three-essays-on-the-theory-of-sexuality",
+      "the-ego-and-the-id"
+    ],
+    "competingSchoolIds": [
+      "analytical-psychology",
+      "behavioral-psychology",
+      "humanistic-psychology"
+    ],
+    "keyConceptIds": [
+      "unconscious",
+      "repression",
+      "dream-interpretation",
+      "id",
+      "ego",
+      "superego",
+      "defense-mechanisms"
+    ],
+    "relatedConceptIds": [
+      "unconscious",
+      "repression",
+      "dream-interpretation",
+      "id",
+      "ego",
+      "superego",
+      "oedipus-complex"
+    ],
+    "criticism": "Critics argue that psychoanalysis lacks empirical support, is unfalsifiable, and overemphasizes sexual drives. Karl Popper called it pseudoscientific.",
+    "sources": [
+      {
+        "id": "src-1",
+        "title": "The Interpretation of Dreams",
+        "authors": [
+          "Sigmund Freud"
+        ],
+        "year": 1900,
+        "publisher": "Franz Deuticke",
+        "type": "book"
+      },
+      {
+        "id": "src-2",
+        "title": "The Standard Edition of the Complete Psychological Works",
+        "authors": [
+          "Sigmund Freud"
+        ],
+        "year": 1953,
+        "publisher": "Hogarth Press",
+        "type": "book"
+      }
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "behavioral-psychology",
+    "slug": "behavioral-psychology",
+    "name": "Behavioral Psychology",
+    "shortName": "Behaviorism",
+    "description": "Focuses on observable behavior, conditioning (classical and operant), and the role of environment in shaping behavior.",
+    "fieldIds": [
+      "psychology"
+    ],
+    "founderIds": [
+      "john-watson",
+      "bf-skinner"
+    ],
+    "majorThinkerIds": [
+      "john-watson",
+      "bf-skinner",
+      "ivan-pavlov",
+      "edward-thorndike",
+      "clark-hull",
+      "albert-bandura"
+    ],
+    "corePrinciples": [
+      {
+        "id": "classical-conditioning",
+        "name": "Classical Conditioning",
+        "description": "Learning through association — neutral stimulus becomes conditioned stimulus eliciting conditioned response (Pavlov)."
+      },
+      {
+        "id": "operant-conditioning",
+        "name": "Operant Conditioning",
+        "description": "Behavior is shaped by consequences — reinforcement increases behavior, punishment decreases it (Skinner)."
+      },
+      {
+        "id": "behavior-modification",
+        "name": "Behavior Modification",
+        "description": "Systematic application of conditioning principles to change behavior in clinical and educational settings."
+      }
+    ],
+    "importantPublicationIds": [
+      "walden-two",
+      "beyond-freedom-and-dignity",
+      "the-behavior-of-organisms"
+    ],
+    "competingSchoolIds": [
+      "psychoanalysis",
+      "cognitive-psychology",
+      "humanistic-psychology"
+    ],
+    "keyConceptIds": [
+      "classical-conditioning",
+      "operant-conditioning",
+      "reinforcement",
+      "punishment",
+      "shaping"
+    ],
+    "relatedConceptIds": [
+      "classical-conditioning",
+      "operant-conditioning",
+      "reinforcement",
+      "punishment",
+      "behavior-modification"
+    ],
+    "criticism": "Critics argue behaviorism ignores internal mental states, cognition, and agency — \"the black box\" problem.",
+    "sources": [
+      {
+        "id": "src-1",
+        "title": "The Behavior of Organisms",
+        "authors": [
+          "B.F. Skinner"
+        ],
+        "year": 1938,
+        "publisher": "Appleton-Century",
+        "type": "book"
+      },
+      {
+        "id": "src-2",
+        "title": "Beyond Freedom and Dignity",
+        "authors": [
+          "B.F. Skinner"
+        ],
+        "year": 1971,
+        "publisher": "Knopf",
+        "type": "book"
+      }
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "cognitive-psychology",
+    "slug": "cognitive-psychology",
+    "name": "Cognitive Psychology",
+    "shortName": "Cognitive Psych.",
+    "description": "Studies mental processes — perception, memory, thinking, language, problem-solving — treating the mind as an information processor.",
+    "fieldIds": [
+      "psychology",
+      "cognitive-science"
+    ],
+    "founderIds": [
+      "george-miller",
+      "ulric-neisser",
+      "herbert-simon"
+    ],
+    "majorThinkerIds": [
+      "george-miller",
+      "ulric-neisser",
+      "herbert-simon",
+      "daniel-kahneman",
+      "amos-tversky",
+      "elizabeth-loftus",
+      "steven-pinker",
+      "noam-chomsky"
+    ],
+    "corePrinciples": [
+      {
+        "id": "information-processing",
+        "name": "Information Processing",
+        "description": "The mind processes information through stages: encoding, storage, retrieval — like a computer."
+      },
+      {
+        "id": "cognitive-architecture",
+        "name": "Cognitive Architecture",
+        "description": "Models of mental structure: working memory, long-term memory, attention, executive control."
+      },
+      {
+        "id": "heuristics-biases",
+        "name": "Heuristics & Biases",
+        "description": "Systematic errors in judgment under uncertainty: availability, representativeness, anchoring (Kahneman & Tversky)."
+      }
+    ],
+    "importantPublicationIds": [
+      "cognitive-psychology",
+      "thinking-fast-and-slow",
+      "heuristics-and-biases"
+    ],
+    "competingSchoolIds": [
+      "behavioral-psychology",
+      "psychoanalysis",
+      "humanistic-psychology"
+    ],
+    "keyConceptIds": [
+      "working-memory",
+      "long-term-memory",
+      "attention",
+      "heuristics",
+      "biases",
+      "cognitive-load"
+    ],
+    "relatedConceptIds": [
+      "working-memory",
+      "long-term-memory",
+      "attention",
+      "heuristics",
+      "biases",
+      "dual-process-theory"
+    ],
+    "criticism": "Early cognitive psychology was criticized for the \"computer metaphor\" oversimplifying human cognition and ignoring emotion, embodiment, and social context.",
+    "sources": [
+      {
+        "id": "src-1",
+        "title": "Cognitive Psychology",
+        "authors": [
+          "Ulric Neisser"
+        ],
+        "year": 1967,
+        "publisher": "Appleton-Century-Crofts",
+        "type": "book"
+      },
+      {
+        "id": "src-2",
+        "title": "Thinking, Fast and Slow",
+        "authors": [
+          "Daniel Kahneman"
+        ],
+        "year": 2011,
+        "publisher": "Farrar, Straus and Giroux",
+        "type": "book"
+      }
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "humanistic-psychology",
+    "slug": "humanistic-psychology",
+    "name": "Humanistic Psychology",
+    "shortName": "Humanistic",
+    "description": "Emphasizes human potential, self-actualization, free will, and subjective experience — the \"third force\" in psychology.",
+    "fieldIds": [
+      "psychology"
+    ],
+    "founderIds": [
+      "carl-rogers",
+      "abraham-maslow"
+    ],
+    "majorThinkerIds": [
+      "carl-rogers",
+      "abraham-maslow",
+      "viktor-frankl",
+      "rollo-may",
+      "charlotte-bucler"
+    ],
+    "corePrinciples": [
+      {
+        "id": "self-actualization",
+        "name": "Self-Actualization",
+        "description": "The innate drive to fulfill one's potential and become the best version of oneself (Maslow)."
+      },
+      {
+        "id": "unconditional-positive-regard",
+        "name": "Unconditional Positive Regard",
+        "description": "Accepting and supporting a person without judgment — essential for therapeutic growth (Rogers)."
+      },
+      {
+        "id": "hierarchy-of-needs",
+        "name": "Hierarchy of Needs",
+        "description": "Five-tier model: physiological, safety, love/belonging, esteem, self-actualization (Maslow)."
+      }
+    ],
+    "importantPublicationIds": [
+      "on-becoming-a-person",
+      "motivation-and-personality",
+      "mans-search-for-meaning",
+      "toward-a-psychology-of-being"
+    ],
+    "competingSchoolIds": [
+      "psychoanalysis",
+      "behavioral-psychology",
+      "cognitive-psychology"
+    ],
+    "keyConceptIds": [
+      "self-actualization",
+      "unconditional-positive-regard",
+      "hierarchy-of-needs",
+      "client-centered-therapy"
+    ],
+    "relatedConceptIds": [
+      "self-actualization",
+      "unconditional-positive-regard",
+      "hierarchy-of-needs",
+      "person-centered-therapy"
+    ],
+    "criticism": "Critics argue humanistic psychology lacks empirical rigor, is overly optimistic about human nature, and is difficult to test scientifically.",
+    "sources": [
+      {
+        "id": "src-1",
+        "title": "On Becoming a Person",
+        "authors": [
+          "Carl Rogers"
+        ],
+        "year": 1961,
+        "publisher": "Houghton Mifflin",
+        "type": "book"
+      },
+      {
+        "id": "src-2",
+        "title": "Motivation and Personality",
+        "authors": [
+          "Abraham Maslow"
+        ],
+        "year": 1954,
+        "publisher": "Harper & Row",
+        "type": "book"
+      }
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "positive-psychology",
+    "slug": "positive-psychology",
+    "name": "Positive Psychology",
+    "shortName": "Positive Psych.",
+    "description": "Scientific study of human flourishing, well-being, strengths, virtues, and optimal functioning.",
+    "fieldIds": [
+      "psychology"
+    ],
+    "founderIds": [
+      "martin-seligman",
+      "mihaly-csikszentmihalyi"
+    ],
+    "majorThinkerIds": [
+      "martin-seligman",
+      "mihaly-csikszentmihalyi",
+      "christopher-peterson",
+      "barbara-fredrickson",
+      "angela-duckworth"
+    ],
+    "corePrinciples": [
+      {
+        "id": "perma",
+        "name": "PERMA Model",
+        "description": "Five elements of well-being: Positive Emotion, Engagement, Relationships, Meaning, Accomplishment (Seligman)."
+      },
+      {
+        "id": "flow",
+        "name": "Flow State",
+        "description": "Optimal experience of deep immersion and focused energy in an activity (Csikszentmihalyi)."
+      },
+      {
+        "id": "signature-strengths",
+        "name": "Signature Strengths",
+        "description": "Identifying and using one's top character strengths for fulfillment and resilience (Seligman)."
+      }
+    ],
+    "importantPublicationIds": [
+      "authentic-happiness",
+      "flourish",
+      "flow",
+      "character-strengths-and-virtues"
+    ],
+    "competingSchoolIds": [
+      "psychoanalysis",
+      "clinical-psychology"
+    ],
+    "keyConceptIds": [
+      "perma",
+      "flow",
+      "signature-strengths",
+      "learned-optimism",
+      "post-traumatic-growth",
+      "gratitude"
+    ],
+    "relatedConceptIds": [
+      "flow",
+      "learned-optimism",
+      "self-compassion",
+      "resilience",
+      "post-traumatic-growth",
+      "gratitude"
+    ],
+    "criticism": "Critics argue positive psychology can promote \"toxic positivity,\" ignores systemic issues, and overemphasizes individual responsibility for well-being.",
+    "sources": [
+      {
+        "id": "src-1",
+        "title": "Authentic Happiness",
+        "authors": [
+          "Martin Seligman"
+        ],
+        "year": 2002,
+        "publisher": "Free Press",
+        "type": "book"
+      },
+      {
+        "id": "src-2",
+        "title": "Flow",
+        "authors": [
+          "Mihaly Csikszentmihalyi"
+        ],
+        "year": 1990,
+        "publisher": "HarperCollins",
+        "type": "book"
+      }
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "classical-economics",
+    "slug": "classical-economics",
+    "name": "Classical Economics",
+    "shortName": "Classical Econ",
+    "description": "The original school of economics from Smith to Mill, emphasizing free markets, competition, and the invisible hand.",
+    "fieldIds": [
+      "economics"
+    ],
+    "founderIds": [
+      "adam-smith",
+      "david-ricardo",
+      "thomas-malthus",
+      "john-stuart-mill"
+    ],
+    "majorThinkerIds": [
+      "adam-smith",
+      "david-ricardo",
+      "thomas-malthus",
+      "john-stuart-mill",
+      "jean-baptiste-say"
+    ],
+    "corePrinciples": [
+      {
+        "id": "invisible-hand",
+        "name": "The Invisible Hand",
+        "description": "Individuals pursuing self-interest unintentionally promote social good through market mechanisms."
+      },
+      {
+        "id": "division-of-labor",
+        "name": "Division of Labor",
+        "description": "Specialization increases productivity dramatically — limited by extent of market (Smith)."
+      },
+      {
+        "id": "labor-theory-of-value",
+        "name": "Labor Theory of Value",
+        "description": "The value of a good is determined by the labor required to produce it (Ricardo/Marx)."
+      }
+    ],
+    "importantPublicationIds": [
+      "the-wealth-of-nations",
+      "principles-of-political-economy",
+      "essays-on-political-economy"
+    ],
+    "competingSchoolIds": [
+      "neoclassical-economics",
+      "keynesian-economics"
+    ],
+    "keyConceptIds": [
+      "invisible-hand",
+      "division-of-labor",
+      "comparative-advantage",
+      "labor-theory-of-value",
+      "free-trade"
+    ],
+    "relatedConceptIds": [
+      "invisible-hand",
+      "division-of-labor",
+      "free-trade",
+      "say-law"
+    ],
+    "criticism": "Classical economics was criticized for ignoring demand-side factors, assuming perfect competition, and the labor theory of value's limitations.",
+    "sources": [
+      {
+        "id": "src-1",
+        "title": "The Wealth of Nations",
+        "authors": [
+          "Adam Smith"
+        ],
+        "year": 1776,
+        "publisher": "W. Strahan & T. Cadell",
+        "type": "book"
+      },
+      {
+        "id": "src-2",
+        "title": "Principles of Political Economy",
+        "authors": [
+          "David Ricardo"
+        ],
+        "year": 1817,
+        "publisher": "John Murray",
+        "type": "book"
+      }
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "keynesian-economics",
+    "slug": "keynesian-economics",
+    "name": "Keynesian Economics",
+    "shortName": "Keynesianism",
+    "description": "Macroeconomic theory advocating government intervention to manage aggregate demand and stabilize economies.",
+    "fieldIds": [
+      "economics"
+    ],
+    "founderIds": [
+      "john-maynard-keynes"
+    ],
+    "majorThinkerIds": [
+      "john-maynard-keynes",
+      "joan-robinson",
+      "alvin-hansen",
+      "paul-samuelson",
+      "james-tobin",
+      "franco-modigliani"
+    ],
+    "corePrinciples": [
+      {
+        "id": "aggregate-demand",
+        "name": "Aggregate Demand Management",
+        "description": "Economic output determined by aggregate demand; government can stimulate via fiscal/monetary policy."
+      },
+      {
+        "id": "multiplier-effect",
+        "name": "Multiplier Effect",
+        "description": "Initial spending creates multiplied income through successive rounds of consumption."
+      },
+      {
+        "id": "animal-spirits",
+        "name": "Animal Spirits",
+        "description": "Human psychology and confidence drive investment decisions beyond rational calculation."
+      }
+    ],
+    "importantPublicationIds": [
+      "general-theory",
+      "treatise-on-money",
+      "essays-in-persuasion"
+    ],
+    "competingSchoolIds": [
+      "classical-economics",
+      "monetarism",
+      "neoclassical-economics"
+    ],
+    "keyConceptIds": [
+      "aggregate-demand",
+      "multiplier",
+      "liquidity-preference",
+      "animal-spirits",
+      "fiscal-policy",
+      "monetary-policy"
+    ],
+    "relatedConceptIds": [
+      "fiscal-policy",
+      "monetary-policy",
+      "aggregate-demand",
+      "animal-spirits",
+      "paradox-of-thrift"
+    ],
+    "criticism": "Critics (monetarists, new classical) argue Keynesian policies cause inflation, crowding out, and ignore rational expectations and supply-side factors.",
+    "sources": [
+      {
+        "id": "src-1",
+        "title": "The General Theory of Employment, Interest and Money",
+        "authors": [
+          "John Maynard Keynes"
+        ],
+        "year": 1936,
+        "publisher": "Macmillan",
+        "type": "book"
+      },
+      {
+        "id": "src-2",
+        "title": "A Treatise on Money",
+        "authors": [
+          "John Maynard Keynes"
+        ],
+        "year": 1930,
+        "publisher": "Macmillan",
+        "type": "book"
+      }
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "monetarism",
+    "slug": "monetarism",
+    "name": "Monetarism",
+    "shortName": "Monetarism",
+    "description": "Economic theory emphasizing the role of money supply in determining inflation and economic activity.",
+    "fieldIds": [
+      "economics",
+      "monetary-economics"
+    ],
+    "founderIds": [
+      "milton-friedman"
+    ],
+    "majorThinkerIds": [
+      "milton-friedman",
+      "anna-schwartz",
+      "karl-brunner",
+      "allan-meltzer",
+      "robert-lucas"
+    ],
+    "corePrinciples": [
+      {
+        "id": "quantity-theory",
+        "name": "Quantity Theory of Money",
+        "description": "Inflation is always and everywhere a monetary phenomenon; stable money growth (k-percent rule) beats discretionary policy."
+      },
+      {
+        "id": "natural-rate",
+        "name": "Natural Rate of Unemployment",
+        "description": "There is a natural rate of unemployment determined by real factors; monetary policy cannot permanently lower it."
+      },
+      {
+        "id": "permanent-income",
+        "name": "Permanent Income Hypothesis",
+        "description": "Consumption depends on expected long-term income, not current income (Friedman)."
+      }
+    ],
+    "importantPublicationIds": [
+      "a-theory-of-the-consumption-function",
+      "monetary-history-of-the-united-states",
+      "capitalism-and-freedom",
+      "free-to-choose"
+    ],
+    "competingSchoolIds": [
+      "keynesian-economics",
+      "austrian-economics",
+      "neoclassical-economics"
+    ],
+    "keyConceptIds": [
+      "quantity-theory",
+      "k-percent-rule",
+      "natural-rate",
+      "permanent-income",
+      "long-run-neutrality"
+    ],
+    "relatedConceptIds": [
+      "quantity-theory",
+      "natural-rate",
+      "monetary-policy",
+      "inflation-targeting"
+    ],
+    "criticism": "Critics argue monetarism oversimplifies the transmission mechanism, ignores fiscal policy, and failed to predict 1980s velocity instability.",
+    "sources": [
+      {
+        "id": "src-1",
+        "title": "A Monetary History of the United States",
+        "authors": [
+          "Milton Friedman",
+          "Anna Schwartz"
+        ],
+        "year": 1963,
+        "publisher": "NBER",
+        "type": "book"
+      },
+      {
+        "id": "src-2",
+        "title": "Capitalism and Freedom",
+        "authors": [
+          "Milton Friedman"
+        ],
+        "year": 1962,
+        "publisher": "University of Chicago Press",
+        "type": "book"
+      }
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "stoicism",
+    "slug": "stoicism",
+    "name": "Stoicism",
+    "shortName": "Stoicism",
+    "description": "Ancient Greco-Roman philosophy teaching virtue, self-control, and acceptance of what we cannot control.",
+    "fieldIds": [
+      "philosophy"
+    ],
+    "founderIds": [
+      "zeno-of-citium"
+    ],
+    "majorThinkerIds": [
+      "zeno-of-citium",
+      "seneca",
+      "epictetus",
+      "marcus-aurelius",
+      "musonius-rufus",
+      "hierocles"
+    ],
+    "corePrinciples": [
+      {
+        "id": "virtue-only-good",
+        "name": "Virtue is the Only Good",
+        "description": "Only virtue (wisdom, courage, justice, temperance) is good; externals are indifferent."
+      },
+      {
+        "id": "dichotomy-of-control",
+        "name": "Dichotomy of Control",
+        "description": "Some things are up to us (judgments, actions), others are not (externals, outcomes, reputation)."
+      },
+      {
+        "id": "live-according-to-nature",
+        "name": "Live According to Nature",
+        "description": "Live in accordance with reason and universal nature — fulfill your rational and social nature."
+      }
+    ],
+    "importantPublicationIds": [
+      "meditations",
+      "discourse-on-method",
+      "letters-from-a-stoic",
+      "enchiridion",
+      "discourses"
+    ],
+    "competingSchoolIds": [
+      "epicureanism",
+      "skepticism",
+      "cynicism"
+    ],
+    "keyConceptIds": [
+      "dichotomy-of-control",
+      "virtue",
+      "indifference",
+      "amor-fati",
+      "premeditatio-malorum"
+    ],
+    "relatedConceptIds": [
+      "dichotomy-of-control",
+      "virtue",
+      "indifference",
+      "amor-fati",
+      "premeditatio-malorum",
+      "logos",
+      "pneuma"
+    ],
+    "criticism": "Critics argue Stoicism can promote emotional suppression, passivity, and acceptance of injustice.",
+    "sources": [
+      {
+        "id": "src-1",
+        "title": "Meditations",
+        "authors": [
+          "Marcus Aurelius"
+        ],
+        "year": 170,
+        "publisher": "Personal writings",
+        "type": "book"
+      },
+      {
+        "id": "src-2",
+        "title": "Letters from a Stoic",
+        "authors": [
+          "Seneca"
+        ],
+        "year": 65,
+        "publisher": "Personal letters",
+        "type": "book"
+      }
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "theoretical-cs",
+    "slug": "theoretical-cs",
+    "name": "Theoretical Computer Science",
+    "shortName": "Theoretical CS",
+    "description": "Foundational theory of computation, algorithms, complexity, and computability.",
+    "fieldIds": [
+      "computer-science"
+    ],
+    "founderIds": [
+      "alan-turing",
+      "john-von-neumann"
+    ],
+    "majorThinkerIds": [
+      "alan-turing",
+      "john-von-neumann",
+      "claude-shannon",
+      "donald-knuth",
+      "richard-karp",
+      "stephen-cook"
+    ],
+    "corePrinciples": [
+      {
+        "id": "turing-machine",
+        "name": "Turing Machine",
+        "description": "Abstract model of computation defining what is computable."
+      },
+      {
+        "id": "von-neumann-architecture",
+        "name": "Von Neumann Architecture",
+        "description": "Stored-program computer architecture — the basis of all modern computers."
+      },
+      {
+        "id": "church-turing-thesis",
+        "name": "Church-Turing Thesis",
+        "description": "Any effectively calculable function can be computed by a Turing machine."
+      },
+      {
+        "id": "p-vs-np",
+        "name": "P vs NP Problem",
+        "description": "The central open problem: can every problem whose solution can be quickly verified also be quickly solved?"
+      }
+    ],
+    "importantPublicationIds": [
+      "on-computable-numbers",
+      "the-art-of-computer-programming",
+      "introduction-to-algorithms"
+    ],
+    "competingSchoolIds": [],
+    "keyConceptIds": [
+      "turing-machine",
+      "computability",
+      "complexity",
+      "algorithms",
+      "p-vs-np"
+    ],
+    "relatedConceptIds": [
+      "computability",
+      "complexity",
+      "algorithms",
+      "p-vs-np",
+      "quantum-computing"
+    ],
+    "criticism": "",
+    "sources": [
+      {
+        "id": "src-1",
+        "title": "On Computable Numbers",
+        "authors": [
+          "Alan Turing"
+        ],
+        "year": 1936,
+        "publisher": "Proceedings of the London Mathematical Society",
+        "type": "book"
+      },
+      {
+        "id": "src-2",
+        "title": "The Art of Computer Programming",
+        "authors": [
+          "Donald Knuth"
+        ],
+        "year": 1968,
+        "publisher": "Addison-Wesley",
+        "type": "book"
+      }
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "deep-learning",
+    "slug": "deep-learning",
+    "name": "Deep Learning",
+    "shortName": "Deep Learning",
+    "description": "Neural networks with many layers that learn hierarchical representations from data.",
+    "fieldIds": [
+      "computer-science",
+      "artificial-intelligence"
+    ],
+    "founderIds": [
+      "geoffrey-hinton",
+      "yann-lecun",
+      "yoshua-bengio"
+    ],
+    "majorThinkerIds": [
+      "geoffrey-hinton",
+      "yann-lecun",
+      "yoshua-bengio",
+      "ian-goodfellow",
+      "ilya-sutskever",
+      "andrew-ng"
+    ],
+    "corePrinciples": [
+      {
+        "id": "backpropagation",
+        "name": "Backpropagation",
+        "description": "Algorithm for training multi-layer networks by computing gradients via chain rule."
+      },
+      {
+        "id": "convolutional-networks",
+        "name": "Convolutional Networks",
+        "description": "Hierarchical feature learning for grid-like data (images, audio) using weight sharing."
+      },
+      {
+        "id": "attention-mechanism",
+        "name": "Attention Mechanism",
+        "description": "Dynamic weighting of input elements enabling long-range dependencies (Transformers)."
+      },
+      {
+        "id": "self-supervised-learning",
+        "name": "Self-Supervised Learning",
+        "description": "Learning representations from unlabeled data by predicting masked or future parts."
+      }
+    ],
+    "importantPublicationIds": [
+      "deep-learning",
+      "attention-is-all-you-need",
+      "bert",
+      "gpt-3"
+    ],
+    "competingSchoolIds": [
+      "symbolic-ai",
+      "classical-ml"
+    ],
+    "keyConceptIds": [
+      "backpropagation",
+      "convolutional-networks",
+      "attention-mechanism",
+      "self-supervised-learning",
+      "transformers"
+    ],
+    "relatedConceptIds": [
+      "neural-networks",
+      "backpropagation",
+      "cnn",
+      "rnn",
+      "transformer",
+      "llm",
+      "generative-ai"
+    ],
+    "criticism": "Critics note data hunger, interpretability challenges, environmental cost, and brittleness to distribution shift.",
+    "sources": [
+      {
+        "id": "src-1",
+        "title": "Deep Learning",
+        "authors": [
+          "Goodfellow",
+          "Bengio",
+          "Courville"
+        ],
+        "year": 2016,
+        "publisher": "MIT Press",
+        "type": "book"
+      },
+      {
+        "id": "src-2",
+        "title": "Attention Is All You Need",
+        "authors": [
+          "Vaswani et al."
+        ],
+        "year": 2017,
+        "publisher": "NeurIPS",
+        "type": "book"
+      }
+    ],
+    "verificationStatus": "verified"
   }
 ]

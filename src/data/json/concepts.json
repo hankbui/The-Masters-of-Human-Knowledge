@@ -4,95 +4,496 @@
     "slug": "collective-unconscious",
     "name": "Collective Unconscious",
     "shortName": "Collective Unconscious",
-    "definition": "A deeper layer of the unconscious mind, shared by all humans, containing inherited ancestral memory traces and universal patterns (archetypes) that structure human experience across cultures and history — distinct from the personal unconscious shaped by individual life experience.",
-    "detailedExplanation": "The collective unconscious is Carl Jung's most original and controversial concept. Unlike Freud's personal unconscious (repressed individual memories), the collective unconscious is transpersonal — it contains the psychological heritage of humanity, inherited biologically like instinctual patterns. Its contents are archetypes: universal, archaic forms that shape perception, emotion, and behavior. These are not fixed images but dynamic organizing principles that manifest in dreams, myths, fairy tales, religious symbolism, and artistic creativity across all cultures and historical periods. Jung hypothesized a biological basis (inherited neural structures), though this remains speculative. The concept challenges strict empiricism and has influenced depth psychology, comparative religion, literary criticism, anthropology, and evolutionary psychology. Key evidence Jung cited: universal mythological motifs, spontaneous mandala drawings in therapy, cross-cultural dream parallels, and the 'objective' reality of archetypal images in psychotic episodes.",
+    "definition": "A deeper layer of the unconscious shared by all humans, containing inherited ancestral memory traces and universal patterns (archetypes) — distinct from the personal unconscious shaped by individual experience.",
+    "shortDefinition": "Shared unconscious layer containing universal archetypes.",
     "fieldIds": [
-      "psychology",
-      "psychiatry",
-      "anthropology",
-      "religious-studies"
+      "psychology"
     ],
     "schoolIds": [
-      "analytical-psychology",
-      "depth-psychology"
+      "analytical-psychology"
     ],
     "masterIds": [
-      "carl-jung",
-      "marie-louise-von-franz",
-      "erich-neumann",
-      "joseph-campbell",
-      "james-hillman",
-      "anthony-stevens"
+      "carl-jung"
     ],
     "bookIds": [
       "man-and-his-symbols",
       "archetypes-and-the-collective-unconscious",
-      "the-red-book",
-      "memories-dreams-reflections",
-      "psychology-and-alchemy",
-      "answer-to-job"
+      "the-red-book"
     ],
     "relatedConceptIds": [
       "archetypes",
       "individuation",
-      "synchronicity",
-      "active-imagination",
-      "amplification",
-      "mandala-symbolism",
-      "mythological-motifs"
+      "personal-unconscious",
+      "persona",
+      "shadow"
     ],
-    "historicalDevelopment": "Jung first distinguished collective from personal unconscious in 1916 (Seven Sermons to the Dead). The concept crystallized during his 'creative illness' (1913-1918) and was systematically presented in 'The Structure of the Unconscious' (1916) and 'On the Concept of the Collective Unconscious' (1936). Post-Jung: Erich Neumann developed archetypal stages of consciousness evolution; Joseph Campbell applied to comparative mythology; Anthony Stevens linked to evolutionary psychology and ethology; neuroscience explores potential neural correlates (mirror neurons, default mode network).",
-    "criticism": "1) Lacks falsifiability — archetypes explain everything post-hoc. 2) Cultural relativists argue 'universal' motifs reflect diffusion or structural similarities, not inheritance. 3) No identified biological mechanism for transgenerational transmission of complex symbolic content. 4) Risks essentialism — treating cultural patterns as biologically fixed. 5) Difficult to distinguish from cultural transmission + universal cognitive architecture. Defenders note: cross-cultural consistency of specific complex motifs (e.g., hero's journey, Great Mother, Wise Old Man) exceeds chance; ethological parallels in fixed action patterns; emerging epigenetics research on transgenerational inheritance.",
-    "sources": [
-      {
-        "id": "src-cu-1",
-        "title": "Archetypes and the Collective Unconscious (Collected Works Vol. 9, Part 1)",
-        "type": "book",
-        "authors": [
-          "C.G. Jung"
-        ],
-        "publisher": "Princeton University Press",
-        "year": 1959,
-        "verifiedAt": "2024-12-04T00:00:00Z"
-      },
-      {
-        "id": "src-cu-2",
-        "title": "The Origins and History of Consciousness",
-        "type": "book",
-        "authors": [
-          "Erich Neumann"
-        ],
-        "publisher": "Princeton University Press",
-        "year": 1954,
-        "verifiedAt": "2024-12-04T00:00:00Z"
-      },
-      {
-        "id": "src-cu-3",
-        "title": "Archetype: A Natural History of the Self",
-        "type": "book",
-        "authors": [
-          "Anthony Stevens"
-        ],
-        "publisher": "Routledge",
-        "year": 1982,
-        "verifiedAt": "2024-12-04T00:00:00Z"
-      },
-      {
-        "id": "src-cu-4",
-        "title": "The Hero with a Thousand Faces",
-        "type": "book",
-        "authors": [
-          "Joseph Campbell"
-        ],
-        "publisher": "Princeton University Press",
-        "year": 1949,
-        "verifiedAt": "2024-12-04T00:00:00Z"
-      }
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "archetypes",
+    "slug": "archetypes",
+    "name": "Archetypes",
+    "shortName": "Archetypes",
+    "definition": "Universal, archaic patterns and images that derive from the collective unconscious — the structural forms that shape human experience across cultures (e.g., Persona, Shadow, Anima/Animus, Self, Hero, Mother, Trickster).",
+    "shortDefinition": "Universal patterns from the collective unconscious.",
+    "fieldIds": [
+      "psychology"
     ],
-    "verificationStatus": "scholarly-interpretation",
-    "createdAt": "2024-01-15T00:00:00Z",
-    "updatedAt": "2024-12-04T00:00:00Z",
-    "version": 1,
-    "body": ""
+    "schoolIds": [
+      "analytical-psychology"
+    ],
+    "masterIds": [
+      "carl-jung"
+    ],
+    "bookIds": [
+      "archetypes-and-the-collective-unconscious",
+      "the-red-book",
+      "four-archetypes"
+    ],
+    "relatedConceptIds": [
+      "collective-unconscious",
+      "persona",
+      "shadow",
+      "anima-animus",
+      "self-archetype",
+      "hero",
+      "mother",
+      "trickster"
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "individuation",
+    "slug": "individuation",
+    "name": "Individuation",
+    "shortName": "Individuation",
+    "definition": "The lifelong psychological process of integrating conscious and unconscious elements to become a whole, unique individual — the central goal of analytical psychology and human development.",
+    "shortDefinition": "Process of psychological integration and wholeness.",
+    "fieldIds": [
+      "psychology"
+    ],
+    "schoolIds": [
+      "analytical-psychology"
+    ],
+    "masterIds": [
+      "carl-jung"
+    ],
+    "bookIds": [
+      "memories-dreams-reflections",
+      "the-red-book",
+      "the-undeveloped-self"
+    ],
+    "relatedConceptIds": [
+      "collective-unconscious",
+      "archetypes",
+      "self-archetype",
+      "shadow-integration",
+      "wholeness"
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "system1-system2",
+    "slug": "system1-system2",
+    "name": "System 1 / System 2 (Dual-Process Theory)",
+    "shortName": "System 1 / System 2",
+    "definition": "Two modes of thought: System 1 (fast, automatic, intuitive, emotional) vs. System 2 (slow, effortful, logical, calculating) — explains why we often think fast when we should think slow.",
+    "shortDefinition": "Fast intuitive vs. slow analytical thinking.",
+    "fieldIds": [
+      "psychology",
+      "behavioral-economics",
+      "cognitive-psychology",
+      "decision-science"
+    ],
+    "schoolIds": [
+      "behavioral-psychology",
+      "cognitive-psychology",
+      "behavioral-economics"
+    ],
+    "masterIds": [
+      "daniel-kahneman"
+    ],
+    "bookIds": [
+      "thinking-fast-and-slow",
+      "heuristics-and-biases",
+      "choices-values-and-frames"
+    ],
+    "relatedConceptIds": [
+      "system-1",
+      "system-2",
+      "dual-process-theory",
+      "cognitive-ease",
+      "cognitive-load"
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "prospect-theory",
+    "slug": "prospect-theory",
+    "name": "Prospect Theory",
+    "shortName": "Prospect Theory",
+    "definition": "People value gains and losses relative to a reference point, not absolute wealth. Losses loom larger than gains (loss aversion ~2:1). Probability weighting distorts decisions.",
+    "shortDefinition": "Losses loom larger than gains; reference-dependent decisions.",
+    "fieldIds": [
+      "behavioral-economics",
+      "economics",
+      "decision-science",
+      "psychology"
+    ],
+    "schoolIds": [
+      "behavioral-economics",
+      "behavioral-psychology"
+    ],
+    "masterIds": [
+      "daniel-kahneman",
+      "amos-tversky"
+    ],
+    "bookIds": [
+      "thinking-fast-and-slow",
+      "choices-values-and-frames",
+      "prospect-theory"
+    ],
+    "relatedConceptIds": [
+      "loss-aversion",
+      "reference-dependence",
+      "probability-weighting",
+      "framing-effects",
+      "endowment-effect"
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "heuristics-biases",
+    "slug": "heuristics-biases",
+    "name": "Heuristics & Biases",
+    "shortName": "Heuristics & Biases",
+    "definition": "Judgment under uncertainty relies on mental shortcuts (heuristics) that produce systematic errors: availability (ease of recall), representativeness (stereotyping), anchoring (insufficient adjustment).",
+    "shortDefinition": "Mental shortcuts causing systematic judgment errors.",
+    "fieldIds": [
+      "psychology",
+      "behavioral-economics",
+      "cognitive-psychology",
+      "decision-science"
+    ],
+    "schoolIds": [
+      "behavioral-psychology",
+      "cognitive-psychology",
+      "behavioral-economics"
+    ],
+    "masterIds": [
+      "daniel-kahneman",
+      "amos-tversky"
+    ],
+    "bookIds": [
+      "thinking-fast-and-slow",
+      "heuristics-and-biases",
+      "choices-values-and-frames"
+    ],
+    "relatedConceptIds": [
+      "availability-heuristic",
+      "representativeness-heuristic",
+      "anchoring-bias",
+      "confirmation-bias",
+      "hindsight-bias",
+      "overconfidence"
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "loss-aversion",
+    "slug": "loss-aversion",
+    "name": "Loss Aversion",
+    "shortName": "Loss Aversion",
+    "definition": "The pain of losing is psychologically ~2x the pleasure of gaining the same amount — explains risk aversion, status quo bias, endowment effect.",
+    "shortDefinition": "Losses hurt ~2x more than equivalent gains please.",
+    "fieldIds": [
+      "behavioral-economics",
+      "psychology",
+      "decision-science"
+    ],
+    "schoolIds": [
+      "behavioral-economics",
+      "behavioral-psychology"
+    ],
+    "masterIds": [
+      "daniel-kahneman",
+      "amos-tversky"
+    ],
+    "bookIds": [
+      "thinking-fast-and-slow",
+      "choices-values-and-frames"
+    ],
+    "relatedConceptIds": [
+      "loss-aversion",
+      "endowment-effect",
+      "status-quo-bias",
+      "risk-aversion",
+      "prospect-theory"
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "invisible-hand",
+    "slug": "invisible-hand",
+    "name": "The Invisible Hand",
+    "shortName": "Invisible Hand",
+    "definition": "Individuals pursuing self-interest unintentionally promote social good through market mechanisms — \"led by an invisible hand to promote an end which was no part of his intention.\"",
+    "shortDefinition": "Self-interest unintentionally promotes social good via markets.",
+    "fieldIds": [
+      "economics",
+      "philosophy"
+    ],
+    "schoolIds": [
+      "classical-economics",
+      "scottish-enlightenment"
+    ],
+    "masterIds": [
+      "adam-smith"
+    ],
+    "bookIds": [
+      "the-wealth-of-nations",
+      "theory-of-moral-sentiments"
+    ],
+    "relatedConceptIds": [
+      "spontaneous-order",
+      "unintended-consequences",
+      "market-mechanism",
+      "division-of-labor",
+      "free-markets"
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "division-of-labor",
+    "slug": "division-of-labor",
+    "name": "Division of Labor",
+    "shortName": "Division of Labor",
+    "definition": "Specialization increases productivity dramatically — pin factory example (18 steps, 4800 pins/day vs. 1 alone). Limited by extent of market.",
+    "shortDefinition": "Specialization dramatically increases productivity.",
+    "fieldIds": [
+      "economics",
+      "management",
+      "sociology"
+    ],
+    "schoolIds": [
+      "classical-economics",
+      "scottish-enlightenment",
+      "industrial-organization"
+    ],
+    "masterIds": [
+      "adam-smith"
+    ],
+    "bookIds": [
+      "the-wealth-of-nations",
+      "theory-of-moral-sentiments"
+    ],
+    "relatedConceptIds": [
+      "specialization",
+      "productivity",
+      "market-extent",
+      "comparative-advantage",
+      "industrial-organization"
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "aggregate-demand",
+    "slug": "aggregate-demand",
+    "name": "Aggregate Demand Management",
+    "shortName": "Aggregate Demand",
+    "definition": "Economic output determined by aggregate demand (consumption + investment + government spending). Insufficient demand causes unemployment; government can stimulate via fiscal/monetary policy.",
+    "shortDefinition": "Managing total demand to stabilize output and employment.",
+    "fieldIds": [
+      "economics",
+      "macroeconomics",
+      "public-policy"
+    ],
+    "schoolIds": [
+      "keynesian-economics"
+    ],
+    "masterIds": [
+      "john-maynard-keynes"
+    ],
+    "bookIds": [
+      "general-theory",
+      "essays-in-persuasion",
+      "treatise-on-money"
+    ],
+    "relatedConceptIds": [
+      "multiplier",
+      "fiscal-policy",
+      "monetary-policy",
+      "animal-spirits",
+      "liquidity-preference",
+      "paradox-of-thrift"
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "monetarism-concept",
+    "slug": "monetarism-concept",
+    "name": "Monetarism",
+    "shortName": "Monetarism",
+    "definition": "Inflation is always and everywhere a monetary phenomenon. Stable money growth (k-percent rule) beats discretionary policy. Long-run neutrality of money.",
+    "shortDefinition": "Money supply determines inflation; stable growth beats discretion.",
+    "fieldIds": [
+      "economics",
+      "monetary-economics"
+    ],
+    "schoolIds": [
+      "monetarism",
+      "chicago-school"
+    ],
+    "masterIds": [
+      "milton-friedman"
+    ],
+    "bookIds": [
+      "capitalism-and-freedom",
+      "free-to-choose",
+      "monetary-history-of-the-united-states"
+    ],
+    "relatedConceptIds": [
+      "quantity-theory",
+      "k-percent-rule",
+      "natural-rate",
+      "long-run-neutrality",
+      "monetary-policy"
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "turing-machine",
+    "slug": "turing-machine",
+    "name": "Turing Machine",
+    "shortName": "Turing Machine",
+    "definition": "Abstract machine with infinite tape, finite states, transition rules — defines what is computable. Universal Turing Machine simulates any other; foundation of stored-program computers.",
+    "shortDefinition": "Abstract model defining computability.",
+    "fieldIds": [
+      "computer-science",
+      "mathematics",
+      "theoretical-cs"
+    ],
+    "schoolIds": [
+      "theoretical-cs",
+      "artificial-intelligence"
+    ],
+    "masterIds": [
+      "alan-turing"
+    ],
+    "bookIds": [
+      "on-computable-numbers",
+      "computing-machinery-and-intelligence",
+      "the-chemical-basis-of-morphogenesis"
+    ],
+    "relatedConceptIds": [
+      "computability",
+      "universal-machine",
+      "church-turing-thesis",
+      "halting-problem",
+      "algorithm",
+      "computational-complexity"
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "neuron-doctrine",
+    "slug": "neuron-doctrine",
+    "name": "Neuron Doctrine",
+    "shortName": "Neuron Doctrine",
+    "definition": "The nervous system is composed of individual cells (neurons) separated by synapses — not a continuous syncytium. Each neuron is a discrete structural, functional, and developmental unit.",
+    "shortDefinition": "Nervous system = discrete neurons + synapses.",
+    "fieldIds": [
+      "neuroscience",
+      "anatomy"
+    ],
+    "schoolIds": [
+      "neuron-doctrine"
+    ],
+    "masterIds": [
+      "santiago-ramon-y-cajal"
+    ],
+    "bookIds": [
+      "texture-of-the-nervous-system",
+      "advice-for-a-young-investigator",
+      "recollections-of-my-life"
+    ],
+    "relatedConceptIds": [
+      "neuron",
+      "synapse",
+      "dynamic-polarization",
+      "neuron-theory",
+      "synaptic-plasticity"
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "synaptic-plasticity",
+    "slug": "synaptic-plasticity",
+    "name": "Synaptic Plasticity",
+    "shortName": "Synaptic Plasticity",
+    "definition": "Short-term memory: transient synaptic strengthening (phosphorylation). Long-term memory: gene expression → new protein synthesis → structural synaptic growth. CREB is the molecular switch.",
+    "shortDefinition": "Synaptic changes underlie memory formation.",
+    "fieldIds": [
+      "neuroscience",
+      "memory-research",
+      "molecular-biology"
+    ],
+    "schoolIds": [
+      "molecular-neuroscience"
+    ],
+    "masterIds": [
+      "eric-kandel"
+    ],
+    "bookIds": [
+      "in-search-of-memory",
+      "principles-of-neural-science",
+      "memory-from-mind-to-molecules"
+    ],
+    "relatedConceptIds": [
+      "synaptic-plasticity",
+      "creb",
+      "long-term-potentiation",
+      "memory-consolidation",
+      "ltp",
+      "ltd"
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "dual-process-theory",
+    "slug": "dual-process-theory",
+    "name": "Dual-Process Theory",
+    "shortName": "Dual-Process Theory",
+    "definition": "Two cognitive systems: System 1 (fast, automatic, intuitive) and System 2 (slow, deliberate, analytical). Explains reasoning errors, biases, and decision-making.",
+    "shortDefinition": "Two cognitive systems: fast/intuitive vs. slow/analytical.",
+    "fieldIds": [
+      "psychology",
+      "cognitive-psychology",
+      "behavioral-economics",
+      "decision-science"
+    ],
+    "schoolIds": [
+      "cognitive-psychology",
+      "behavioral-economics"
+    ],
+    "masterIds": [
+      "daniel-kahneman",
+      "keith-stanovich",
+      "richard-west"
+    ],
+    "bookIds": [
+      "thinking-fast-and-slow",
+      "rationality-and-the-reflective-mind",
+      "dual-process-theories"
+    ],
+    "relatedConceptIds": [
+      "system-1",
+      "system-2",
+      "cognitive-ease",
+      "cognitive-load",
+      "heuristics",
+      "biases"
+    ],
+    "verificationStatus": "verified"
   }
 ]

@@ -12,7 +12,7 @@ const books = await getCollection('books');
 const fields = await getCollection('fields');
 
 // Sort by book count
-collections.sort((a, b) => b.readingOrder.length - a.data.readingOrder.length);
+collections.sort((a, b) => (b.readingOrder?.length || 0) - (a.readingOrder?.length || 0));
 ---
 
 <BaseLayout

@@ -36,7 +36,7 @@ const masterSchools = schools.filter(s => master.schools.includes(s.id));
 // Relationships - find connected masters
 const connectedMasters = new Map<string, { master: any; relationships: any[] }>();
 
-master.relationships.forEach(rel => {
+(master.relationships || []).forEach(rel => {
   if (rel.targetType === 'master') {
     const connected = allMasters.find(m => m.id === rel.targetId);
     if (connected) {

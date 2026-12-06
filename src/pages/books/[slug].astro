@@ -29,15 +29,23 @@ const [masters, fields, schools, allBooks, concepts, collections] = await Promis
   getCollection('collections'),
 ]);
 
-// Get related entities
-const bookAuthors = masters.filter(m => book.authorIds.includes(m.id));
-const bookFields = fields.filter(f => book.fields.includes(f.id));
-const bookSchools = schools.filter(s => book.schools.includes(s.id));
-const relatedBooks = allBooks.filter(b => book.relatedBookIds?.includes(b.id));
-const relatedMasters = masters.filter(m => book.relatedMasterIds?.includes(m.id));
-const relatedSchools = schools.filter(s => book.relatedSchoolIds?.includes(s.id));
+// Get related entities - handle potentially undefined arrays
+const authorIds = book.authorIds || [];
+const fieldIds = book.fields || [];
+const schoolIds = book.schools || [];
+const relatedBookIds = book.relatedBookIds || [];
+const relatedMasterIds = book.relatedMasterIds || [];
+const relatedSchoolIds = book.relatedSchoolIds || [];
+const conceptIds = book.concepts || [];
+
+const bookAuthors = masters.filter(m => authorIds.includes(m.id));
+const bookFields = fields.filter(f => fieldIds.includes(f.id));
+const bookSchools = schools.filter(s => schoolIds.includes(s.id));
+const relatedBooks = allBooks.filter(b => relatedBookIds.includes(b.id));
+const relatedMasters = masters.filter(m => relatedMasterIds.includes(m.id));
+const relatedSchools = schools.filter(s => relatedSchoolIds.includes(s.id));
 const bookCollections = collections.filter(c => c.bookIds.includes(book.id));
-const bookConcepts = concepts.filter(c => book.concepts.includes(c.id));
+const bookConcepts = concepts.filter(c => conceptIds.includes(c.id));
 
 // Primary edition
 const primaryEdition = book.editions?.find((e: any) => e.isPrimaryEdition) || book.editions?.[0];

@@ -11,20 +11,14 @@ from pathlib import Path
 from collections import defaultdict
 import json
 
-# Source folders to scan for ebooks
+# Source folders to scan for ebooks (on Synology NAS at /Volumes/homes)
 SOURCE_FOLDERS = [
-    "/Volumes/home/Drive/ebook up from glaxy to sync",
-    "/Volumes/home/Drive/booksync",
-    "/Volumes/home/Drive/PDF FILES",
-    "/Volumes/home/Drive/MACPRO14 SYNC/EBOOKS",
-    "/Volumes/home/Drive/MACPRO14 SYNC/New eBook",
-    "/Volumes/Datum/Documents",
-    "/Volumes/Datum/Downloads",
-    "/Volumes/Datum/Drivevault",
+    "/Volumes/homes/EBOOKS",
+    "/Volumes/homes/Tbltmct168kkk/Drive/MACPRO14 SYNC",
 ]
 
-# Destination folder
-DEST_FOLDER = Path("/Volumes/home/Drive/Consolidated_Ebooks")
+# Destination folder (on same NAS)
+DEST_FOLDER = Path("/Volumes/homes/Consolidated_Ebooks")
 
 # File extensions to process
 EXTENSIONS = {'.pdf', '.epub', '.PDF', '.EPUB'}
@@ -64,6 +58,8 @@ def scan_ebooks() -> list:
         for ext in EXTENSIONS:
             for filepath in folder_path.rglob(f"*{ext}"):
                 try:
+                    if not filepath.is_file():
+                        continue
                     size = filepath.stat().st_size
                     if MIN_FILE_SIZE <= size <= MAX_FILE_SIZE:
                         ebook_files.append(filepath)

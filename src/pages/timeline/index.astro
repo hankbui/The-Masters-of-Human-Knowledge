@@ -5,100 +5,10 @@
  */
 
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { getCollection } from "../../data/loaders.js";
+import { getTimelineEvents, getCentury, formatCenturyLabel, getAllFields } from '../../lib/data.js';
 
-const masters = await getCollection('masters');
-const books = await getCollection('books');
-const schools = await getCollection('schools');
-const fields = await getCollection('fields');
-
-// Build timeline events from all entities
-interface TimelineEvent {
-  date: string;
-  year: number;
-  type: 'birth' | 'death' | 'publication' | 'founding' | 'event';
-  title: string;
-  description?: string;
-  entityType: 'master' | 'book' | 'school' | 'field';
-  entitySlug: string;
-  entityName: string;
-  fieldIds?: string[];
-  region?: string;
-}
-
-const events: TimelineEvent[] = [];
-
-// Master births and deaths
-masters.forEach(m => {
-  if (m.birthDate) {
-    const year = parseInt(m.birthDate.split('-')[0]);
-    if (!isNaN(year)) {
-      events.push({
-        date: m.birthDate,
-        year,
-        type: 'birth',
-        title: `${m.name} born`,
-        entityType: 'master',
-        entitySlug: m.slug,
-        entityName: m.name,
-        fieldIds: m.fields,
-      });
-    }
-  }
-  if (m.deathDate) {
-    const year = parseInt(m.deathDate.split('-')[0]);
-    if (!isNaN(year)) {
-      events.push({
-        date: m.deathDate,
-        year,
-        type: 'death',
-        title: `${m.name} died`,
-        entityType: 'master',
-        entitySlug: m.slug,
-        entityName: m.name,
-        fieldIds: m.fields,
-      });
-    }
-  }
-});
-
-// Book publications
-books.forEach(b => {
-  events.push({
-    date: `${b.publicationYear}-01-01`,
-    year: b.publicationYear,
-    type: 'publication',
-    title: `"${b.title}" published`,
-    description: `by ${b.authorIds.slice(0, 2).join(', ')}`,
-    entityType: 'book',
-    entitySlug: b.slug,
-    entityName: b.title,
-    fieldIds: b.fields,
-  });
-});
-
-// School foundings (approximate - use earliest master birth in school)
-schools.forEach(s => {
-  const schoolMasters = masters.filter(m => s.majorThinkerIds.includes(m.id));
-  if (schoolMasters.length > 0) {
-    const earliestBirth = Math.min(...schoolMasters.map(m => parseInt(m.birthDate?.split('-')[0] || '9999')));
-    if (earliestBirth < 9999) {
-      events.push({
-        date: `${earliestBirth}-01-01`,
-        year: earliestBirth,
-        type: 'founding',
-        title: `${s.name} founded`,
-        entityType: 'school',
-        entitySlug: s.slug,
-        entityName: s.name,
-        fieldIds: s.fieldIds,
-      });
-    }
-  }
-});
-
-// Sort events by year
-events.sort((a, b) => a.year - b.year);
+const events = await getTimelineEvents();
+const fields = await getAllFields();
 
 // Filters
 const centuryFilter = Astro.url.searchParams.get('century');
@@ -109,7 +19,7 @@ const regionFilter = Astro.url.searchParams.get('region');
 let filteredEvents = events;
 if (centuryFilter) {
   const century = parseInt(centuryFilter);
-  filteredEvents = filteredEvents.filter(e => Math.floor(e.year / 100) * 100 === century);
+  filteredEvents = filteredEvents.filter(e => getCentury(e.year) === century);
 }
 if (fieldFilter) {
   filteredEvents = filteredEvents.filter(e => e.fieldIds?.includes(fieldFilter));
@@ -122,14 +32,19 @@ if (regionFilter) {
 }
 
 // Group by century for display
-const eventsByCentury = new Map<number, TimelineEvent[]>();
+const eventsByCentury = new Map<number, typeof filteredEvents[0][]>();
 filteredEvents.forEach(e => {
-  const century = Math.floor(e.year / 100) * 100;
+  const century = getCentury(e.year);
   if (!eventsByCentury.has(century)) eventsByCentury.set(century, []);
   eventsByCentury.get(century)!.push(e);
 });
 
 const sortedCenturies = [...eventsByCentury.keys()].sort((a, b) => a - b);
+
+// Generate century options for filter dropdown
+const allEvents = await getTimelineEvents();
+const allCenturies = new Set(allEvents.map(e => getCentury(e.year)));
+const centuryOptions = [...allCenturies].sort((a, b) => a - b);
 ---
 
 <BaseLayout
@@ -157,9 +72,9 @@ const sortedCenturies = [...eventsByCentury.keys()].sort((a, b) => a - b);
               class="select-with-arrow"
             >
               <option value="">All Centuries</option>
-              {[-500, -400, -300, -200, -100, 0, 100, 200, 300, 400, 500, 600, 700, 800, 900, 1000, 1100, 1200, 1300, 1400, 1500, 1600, 1700, 1800, 1900, 2000].map(c => (
+              {centuryOptions.map(c => (
                 <option key={c} value={String(c)} selected={centuryFilter === String(c)}>
-                  {c < 0 ? `${Math.abs(c)}th century BCE` : c === 0 ? `1st century CE` : `${c/100}th century`}
+                  {formatCenturyLabel(c)}
                 </option>
               ))}
             </select>
@@ -231,7 +146,7 @@ const sortedCenturies = [...eventsByCentury.keys()].sort((a, b) => a - b);
         <div class="space-y-12" role="list" aria-label="Historical timeline">
           {sortedCenturies.map(century => {
             const centuryEvents = eventsByCentury.get(century)!;
-            const centuryLabel = century < 0 ? `${Math.abs(century)}th Century BCE` : century === 0 ? `1st Century CE` : `${century/100}th Century`;
+            const centuryLabel = formatCenturyLabel(century);
 
             return (
               <section key={century} class="relative" aria-labelledby={`century-${century}`}>

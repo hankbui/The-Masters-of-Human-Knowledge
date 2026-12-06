@@ -262,10 +262,396 @@
       "self-improvement",
       "evidence-based"
     ],
-    "verificationStatus": "verified",
-    "createdAt": "2024-01-15T00:00:00Z",
-    "updatedAt": "2024-12-04T00:00:00Z",
-    "version": 1,
-    "body": ""
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "western-philosophy-classics",
+    "slug": "western-philosophy-classics",
+    "title": "Western Philosophy Classics",
+    "subtitle": "From Socrates to Wittgenstein — The Great Conversation",
+    "description": "A guided journey through the foundational texts of Western philosophy — from the Pre-Socratics to Wittgenstein. Each work builds on its predecessors, creating the \"great conversation\" of Western thought.",
+    "curator": "The Masters Editorial Team",
+    "selectionCriteria": "Core texts that defined major philosophical movements, widely taught in university curricula, and essential for understanding the development of Western thought.",
+    "bookIds": [
+      "the-republic",
+      "nicomachean-ethics",
+      "meditations",
+      "discourse-on-method",
+      "critique-of-pure-reason",
+      "being-and-time",
+      "being-and-nothingness",
+      "the-principles-of-morals",
+      "a-theory-of-justice",
+      "philosophical-investigations",
+      "the-myth-of-sisyphus",
+      "the-second-sex",
+      "discipline-and-punish",
+      "the-history-of-sexuality",
+      "justice-as-fairness",
+      "anarchy-state-and-utopia",
+      "animal-liberation",
+      "the-expanding-circle"
+    ],
+    "readingOrder": [
+      {
+        "bookId": "the-republic",
+        "order": 1,
+        "reason": "Plato's masterwork on justice, the ideal state, and the theory of Forms.",
+        "isOptional": false,
+        "estimatedTimeHours": 12
+      },
+      {
+        "bookId": "nicomachean-ethics",
+        "order": 2,
+        "reason": "Aristotle's virtue ethics — eudaimonia, golden mean, practical wisdom.",
+        "isOptional": false,
+        "estimatedTimeHours": 8
+      },
+      {
+        "bookId": "meditations",
+        "order": 3,
+        "reason": "Marcus Aurelius' Stoic reflections — duty, impermanence, inner freedom.",
+        "isOptional": false,
+        "estimatedTimeHours": 6
+      },
+      {
+        "bookId": "discourse-on-method",
+        "order": 4,
+        "reason": "Descartes' foundation of modern philosophy — doubt, cogito, clear and distinct ideas.",
+        "isOptional": false,
+        "estimatedTimeHours": 6
+      },
+      {
+        "bookId": "critique-of-pure-reason",
+        "order": 5,
+        "reason": "Kant's synthesis of rationalism and empiricism — limits of reason, categories of understanding.",
+        "isOptional": true,
+        "estimatedTimeHours": 20
+      },
+      {
+        "bookId": "being-and-time",
+        "order": 6,
+        "reason": "Heidegger's magnum opus — being-in-the-world, authenticity, temporality.",
+        "isOptional": true,
+        "estimatedTimeHours": 25
+      },
+      {
+        "bookId": "being-and-nothingness",
+        "order": 7,
+        "reason": "Sartre's existentialist masterwork — freedom, bad faith, the look.",
+        "isOptional": true,
+        "estimatedTimeHours": 25
+      },
+      {
+        "bookId": "the-principles-of-morals",
+        "order": 8,
+        "reason": "Hume's moral philosophy — sentiment, sympathy, utility.",
+        "isOptional": true,
+        "estimatedTimeHours": 15
+      },
+      {
+        "bookId": "a-theory-of-justice",
+        "order": 9,
+        "reason": "Rawls' justice as fairness — original position, veil of ignorance, difference principle.",
+        "isOptional": false,
+        "estimatedTimeHours": 15
+      },
+      {
+        "bookId": "philosophical-investigations",
+        "order": 10,
+        "reason": "Wittgenstein's later philosophy — language games, meaning as use, private language argument.",
+        "isOptional": true,
+        "estimatedTimeHours": 15
+      },
+      {
+        "bookId": "the-myth-of-sisyphus",
+        "order": 11,
+        "reason": "Camus on the absurd — revolt, freedom, passion.",
+        "isOptional": false,
+        "estimatedTimeHours": 8
+      },
+      {
+        "bookId": "the-second-sex",
+        "order": 12,
+        "reason": "Beauvoir's feminist existentialism — \"One is not born, but rather becomes, a woman.\"",
+        "isOptional": false,
+        "estimatedTimeHours": 12
+      },
+      {
+        "bookId": "discipline-and-punish",
+        "order": 13,
+        "reason": "Foucault on power, discipline, and the birth of the prison.",
+        "isOptional": true,
+        "estimatedTimeHours": 15
+      },
+      {
+        "bookId": "the-history-of-sexuality",
+        "order": 14,
+        "reason": "Foucault on sexuality, power, and the confession.",
+        "isOptional": true,
+        "estimatedTimeHours": 15
+      },
+      {
+        "bookId": "justice-as-fairness",
+        "order": 15,
+        "reason": "Rawls restated — political liberalism, overlapping consensus.",
+        "isOptional": true,
+        "estimatedTimeHours": 10
+      },
+      {
+        "bookId": "anarchy-state-and-utopia",
+        "order": 16,
+        "reason": "Nozick's libertarian response to Rawls — minimal state, entitlement theory.",
+        "isOptional": true,
+        "estimatedTimeHours": 15
+      },
+      {
+        "bookId": "animal-liberation",
+        "order": 17,
+        "reason": "Singer's utilitarian case for animal rights — speciesism, sentience, equality.",
+        "isOptional": true,
+        "estimatedTimeHours": 10
+      },
+      {
+        "bookId": "the-expanding-circle",
+        "order": 18,
+        "reason": "Singer on the historical expansion of moral concern.",
+        "isOptional": true,
+        "estimatedTimeHours": 8
+      }
+    ],
+    "difficultyLevel": "advanced",
+    "estimatedReadingTimeHours": 200,
+    "prerequisites": [
+      "Comfort with abstract reasoning and dense prose",
+      "Familiarity with basic logic and argument structure",
+      "Willingness to engage with challenging ideas"
+    ],
+    "learningObjectives": [
+      "Trace the development of Western philosophy from antiquity to present",
+      "Understand major positions in ethics, epistemology, metaphysics, and political philosophy",
+      "Evaluate philosophical arguments critically",
+      "See how later philosophers respond to and transform earlier ideas"
+    ],
+    "fieldIds": [
+      "philosophy",
+      "ethics",
+      "political-philosophy",
+      "epistemology",
+      "metaphysics"
+    ],
+    "schoolIds": [
+      "platonism",
+      "aristotelianism",
+      "stoicism",
+      "kantianism",
+      "existentialism",
+      "phenomenology",
+      "analytic-philosophy",
+      "postmodernism"
+    ],
+    "tags": [
+      "reading-path",
+      "curated",
+      "foundational",
+      "comprehensive",
+      "philosophy",
+      "western-philosophy"
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "economics-foundations",
+    "slug": "economics-foundations",
+    "title": "Economics Foundations",
+    "subtitle": "From Smith to Behavioral Economics — Understanding How the World Works",
+    "description": "A curated path through the essential works of economics — from classical foundations to modern behavioral insights. Understand how markets work, why they fail, and what policy can do.",
+    "curator": "The Masters Editorial Team",
+    "selectionCriteria": "Foundational texts plus modern classics that shaped modern economic thought and policy.",
+    "bookIds": [
+      "the-wealth-of-nations",
+      "theory-of-moral-sentiments",
+      "principles-of-political-economy",
+      "general-theory",
+      "capitalism-and-freedom",
+      "monetary-history-of-the-united-states",
+      "thinking-fast-and-slow",
+      "nudge",
+      "misbehaving",
+      "poor-economics",
+      "why-nations-fail",
+      "the-why-axis",
+      "freakonomics",
+      "the-big-short",
+      "too-big-to-fail",
+      "lords-of-finance",
+      "the-great-transformation",
+      "pedagogy-of-the-oppressed"
+    ],
+    "readingOrder": [
+      {
+        "bookId": "the-wealth-of-nations",
+        "order": 1,
+        "reason": "The foundational text of economics — division of labor, invisible hand, free markets.",
+        "isOptional": false,
+        "estimatedTimeHours": 20
+      },
+      {
+        "bookId": "theory-of-moral-sentiments",
+        "order": 2,
+        "reason": "Smith's moral philosophy — sympathy, impartial spectator, foundation for Wealth of Nations.",
+        "isOptional": false,
+        "estimatedTimeHours": 12
+      },
+      {
+        "bookId": "principles-of-political-economy",
+        "order": 3,
+        "reason": "Ricardo's comparative advantage, rent theory, labor value — classical economics matured.",
+        "isOptional": false,
+        "estimatedTimeHours": 15
+      },
+      {
+        "bookId": "general-theory",
+        "order": 4,
+        "reason": "Keynes' revolution — aggregate demand, multiplier, liquidity preference, animal spirits.",
+        "isOptional": false,
+        "estimatedTimeHours": 20
+      },
+      {
+        "bookId": "capitalism-and-freedom",
+        "order": 5,
+        "reason": "Friedman's manifesto — monetary policy, school choice, negative income tax, free markets.",
+        "isOptional": false,
+        "estimatedTimeHours": 10
+      },
+      {
+        "bookId": "monetary-history-of-the-united-states",
+        "order": 6,
+        "reason": "Friedman & Schwartz — Great Depression as monetary failure, not market failure.",
+        "isOptional": true,
+        "estimatedTimeHours": 25
+      },
+      {
+        "bookId": "thinking-fast-and-slow",
+        "order": 7,
+        "reason": "Kahneman — cognitive biases, System 1/2, behavioral economics foundation.",
+        "isOptional": false,
+        "estimatedTimeHours": 10
+      },
+      {
+        "bookId": "nudge",
+        "order": 8,
+        "reason": "Thaler & Sunstein — choice architecture, libertarian paternalism, policy design.",
+        "isOptional": false,
+        "estimatedTimeHours": 6
+      },
+      {
+        "bookId": "misbehaving",
+        "order": 9,
+        "reason": "Thaler's memoir — birth of behavioral economics, mental accounting, nudge theory.",
+        "isOptional": true,
+        "estimatedTimeHours": 10
+      },
+      {
+        "bookId": "poor-economics",
+        "order": 10,
+        "reason": "Banerjee & Duflo — RCT-based development economics, micro-evidence for policy.",
+        "isOptional": false,
+        "estimatedTimeHours": 10
+      },
+      {
+        "bookId": "why-nations-fail",
+        "order": 11,
+        "reason": "Acemoglu & Robinson — institutions, not geography/culture, determine prosperity.",
+        "isOptional": false,
+        "estimatedTimeHours": 15
+      },
+      {
+        "bookId": "the-why-axis",
+        "order": 12,
+        "reason": "Gneezy & List — field experiments in economics, discrimination, incentives.",
+        "isOptional": true,
+        "estimatedTimeHours": 8
+      },
+      {
+        "bookId": "freakonomics",
+        "order": 13,
+        "reason": "Levitt & Dubner — economic thinking applied to everyday puzzles.",
+        "isOptional": true,
+        "estimatedTimeHours": 8
+      },
+      {
+        "bookId": "the-big-short",
+        "order": 14,
+        "reason": "Lewis on 2008 crisis — CDOs, CDS, subprime, Wall Street greed.",
+        "isOptional": true,
+        "estimatedTimeHours": 10
+      },
+      {
+        "bookId": "too-big-to-fail",
+        "order": 15,
+        "reason": "Sorkin on 2008 crisis — behind the scenes, Paulson, Bernanke, Geithner.",
+        "isOptional": true,
+        "estimatedTimeHours": 15
+      },
+      {
+        "bookId": "lords-of-finance",
+        "order": 16,
+        "reason": "Ahamed on Great Depression — central bankers, gold standard, policy failures.",
+        "isOptional": true,
+        "estimatedTimeHours": 15
+      },
+      {
+        "bookId": "the-great-transformation",
+        "order": 17,
+        "reason": "Polanyi — market society, fictitious commodities, double movement.",
+        "isOptional": true,
+        "estimatedTimeHours": 15
+      },
+      {
+        "bookId": "pedagogy-of-the-oppressed",
+        "order": 18,
+        "reason": "Freire — critical pedagogy, banking education, conscientization.",
+        "isOptional": true,
+        "estimatedTimeHours": 10
+      }
+    ],
+    "difficultyLevel": "intermediate",
+    "estimatedReadingTimeHours": 180,
+    "prerequisites": [
+      "Basic mathematical literacy",
+      "Interest in how societies allocate resources",
+      "Willingness to engage with policy debates"
+    ],
+    "learningObjectives": [
+      "Understand the evolution of economic thought from classical to modern",
+      "Evaluate competing macroeconomic theories (classical, Keynesian, monetarist, behavioral)",
+      "Apply economic reasoning to policy questions (inequality, trade, development, crises)",
+      "Distinguish positive economics (what is) from normative economics (what should be)"
+    ],
+    "fieldIds": [
+      "economics",
+      "behavioral-economics",
+      "development-economics",
+      "public-economics",
+      "history"
+    ],
+    "schoolIds": [
+      "classical-economics",
+      "keynesian-economics",
+      "monetarism",
+      "neoclassical-economics",
+      "behavioral-economics",
+      "chicago-school"
+    ],
+    "tags": [
+      "reading-path",
+      "curated",
+      "foundational",
+      "economics",
+      "policy",
+      "behavioral-economics"
+    ],
+    "verificationStatus": "verified"
   }
 ]

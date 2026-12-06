@@ -21,6 +21,7 @@ const collectionMap = {
   books: loadJSON('books.json'),
   masters: loadJSON('masters.json'),
   fields: loadJSON('fields.json'),
+  'parent-fields': loadJSON('parent-fields.json'),
   schools: loadJSON('schools.json'),
   concepts: loadJSON('concepts.json'),
   collections: loadJSON('collections.json'),
